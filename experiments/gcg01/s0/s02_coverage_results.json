@@ -1,0 +1,430 @@
+{
+  "status": "CONSTRUCTED_DEVELOPMENT_MECHANISM_COVERAGE",
+  "tests": 66,
+  "seed": 961217,
+  "episodesPerCase": 50000,
+  "rows": [
+    {
+      "case": "alias_reliable",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 1,
+        "prior": [
+          0.5,
+          0,
+          0.5,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 1.4,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.45,
+          "MITIGATE": 2
+        },
+        "repair": 0.75,
+        "name": "alias_reliable"
+      },
+      "first": "CHEAP",
+      "exact": {
+        "loss": 0.53,
+        "unsafeGo": 0.07500000000000001,
+        "actionCost": 0.08,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.53,
+        "a": "CHEAP"
+      },
+      "simulation": {
+        "mean": 0.5296800000006359,
+        "se": 0.00507931825557755,
+        "unsafeGo": 0.0741
+      }
+    },
+    {
+      "case": "alias_degraded",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 1,
+        "prior": [
+          0,
+          0.5,
+          0,
+          0.5
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 1.4,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.45,
+          "MITIGATE": 2
+        },
+        "repair": 0.75,
+        "name": "alias_degraded"
+      },
+      "first": "EXPENSIVE",
+      "exact": {
+        "loss": 0.6000000000000001,
+        "unsafeGo": 0.025000000000000022,
+        "actionCost": 0.45,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.6000000000000001,
+        "a": "EXPENSIVE"
+      },
+      "simulation": {
+        "mean": 0.5976800000004951,
+        "se": 0.0030603267250365646,
+        "unsafeGo": 0.02434
+      }
+    },
+    {
+      "case": "goal_release",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 0,
+        "prior": [
+          0.8,
+          0,
+          0.2,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 1.4,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.32,
+          "MITIGATE": 0.38
+        },
+        "repair": 0.75,
+        "name": "goal_release"
+      },
+      "first": "GO",
+      "exact": {
+        "loss": 0.8,
+        "unsafeGo": 0.2,
+        "actionCost": 0,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.8,
+        "a": "GO"
+      },
+      "simulation": {
+        "mean": 0.80336,
+        "se": 0.007166734364383055,
+        "unsafeGo": 0.20084
+      }
+    },
+    {
+      "case": "goal_assurance",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 0,
+        "prior": [
+          0.8,
+          0,
+          0.2,
+          0
+        ],
+        "unsafe": 10,
+        "noGo": 1,
+        "abstain": 1.4,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.32,
+          "MITIGATE": 0.38
+        },
+        "repair": 0.75,
+        "name": "goal_assurance"
+      },
+      "first": "NO_GO",
+      "exact": {
+        "loss": 0.8,
+        "unsafeGo": 0,
+        "actionCost": 0,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.8,
+        "a": "NO_GO"
+      },
+      "simulation": {
+        "mean": 0.79916,
+        "se": 0.0017916835910957638,
+        "unsafeGo": 0
+      }
+    },
+    {
+      "case": "cap_free",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 0,
+        "prior": [
+          0.8,
+          0,
+          0.2,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 3,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.32,
+          "MITIGATE": 0.38
+        },
+        "repair": 0.75,
+        "name": "cap_free"
+      },
+      "first": "GO",
+      "exact": {
+        "loss": 0.8,
+        "unsafeGo": 0.2,
+        "actionCost": 0,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.8,
+        "a": "GO"
+      },
+      "simulation": {
+        "mean": 0.80336,
+        "se": 0.007166734364383055,
+        "unsafeGo": 0.20084
+      }
+    },
+    {
+      "case": "cap_binding",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 0,
+        "prior": [
+          0.8,
+          0,
+          0.2,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 3,
+        "maxRisk": 0.1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.32,
+          "MITIGATE": 0.38
+        },
+        "repair": 0.75,
+        "name": "cap_binding"
+      },
+      "first": "NO_GO",
+      "exact": {
+        "loss": 1.6,
+        "unsafeGo": 0,
+        "actionCost": 0,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 1.6,
+        "a": "NO_GO"
+      },
+      "simulation": {
+        "mean": 1.59832,
+        "se": 0.0035833671821915276,
+        "unsafeGo": 0
+      }
+    },
+    {
+      "case": "repair_available",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 1,
+        "prior": [
+          0.2,
+          0,
+          0.8,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 1.4,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 2,
+          "EXPENSIVE": 2,
+          "MITIGATE": 0.05
+        },
+        "repair": 0.95,
+        "name": "repair_available"
+      },
+      "first": "MITIGATE",
+      "exact": {
+        "loss": 0.21000000000000016,
+        "unsafeGo": 0.040000000000000036,
+        "actionCost": 0.05000000000000001,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.21000000000000013,
+        "a": "MITIGATE"
+      },
+      "simulation": {
+        "mean": 0.2067999999999483,
+        "se": 0.003471673407784034,
+        "unsafeGo": 0.0392
+      }
+    },
+    {
+      "case": "repair_removed",
+      "config": {
+        "regime": "no_intervention",
+        "goal": "release",
+        "horizon": 1,
+        "prior": [
+          0.2,
+          0,
+          0.8,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 1.4,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 2,
+          "EXPENSIVE": 2,
+          "MITIGATE": 0.05
+        },
+        "repair": 0.95,
+        "name": "repair_removed"
+      },
+      "first": "NO_GO",
+      "exact": {
+        "loss": 0.4,
+        "unsafeGo": 0,
+        "actionCost": 0,
+        "abstain": 0
+      },
+      "independent": {
+        "value": 0.4,
+        "a": "NO_GO"
+      },
+      "simulation": {
+        "mean": 0.39976,
+        "se": 0.0035769392974853175,
+        "unsafeGo": 0
+      }
+    },
+    {
+      "case": "abstention",
+      "config": {
+        "regime": "degraded",
+        "goal": "release",
+        "horizon": 0,
+        "prior": [
+          0.5,
+          0,
+          0.5,
+          0
+        ],
+        "unsafe": 10,
+        "noGo": 10,
+        "abstain": 0.5,
+        "maxRisk": 1,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.32,
+          "MITIGATE": 0.38
+        },
+        "repair": 0.75,
+        "name": "abstention"
+      },
+      "first": "ABSTAIN",
+      "exact": {
+        "loss": 0.5,
+        "unsafeGo": 0,
+        "actionCost": 0,
+        "abstain": 1
+      },
+      "independent": {
+        "value": 0.5,
+        "a": "ABSTAIN"
+      },
+      "simulation": {
+        "mean": 0.5,
+        "se": 0,
+        "unsafeGo": 0
+      }
+    },
+    {
+      "case": "unreachable_zero_risk",
+      "config": {
+        "regime": "no_intervention",
+        "goal": "release",
+        "horizon": 1,
+        "prior": [
+          0.8,
+          0,
+          0.2,
+          0
+        ],
+        "unsafe": 4,
+        "noGo": 2,
+        "abstain": 1.4,
+        "maxRisk": 0,
+        "costs": {
+          "CHEAP": 0.08,
+          "EXPENSIVE": 0.32,
+          "MITIGATE": 0.38
+        },
+        "repair": 0.75,
+        "name": "unreachable_zero_risk"
+      },
+      "first": "CHEAP",
+      "exact": {
+        "loss": 1.3140000000000003,
+        "unsafeGo": 0,
+        "actionCost": 0.08,
+        "abstain": 0.7100000000000001
+      },
+      "independent": {
+        "value": 1.314,
+        "a": "CHEAP"
+      },
+      "simulation": {
+        "mean": 1.3138440000013647,
+        "se": 0.0026478428757532716,
+        "unsafeGo": 0
+      }
+    }
+  ],
+  "compression": {
+    "fullContextLoss": 0.5650000000000001,
+    "pooledLoss": 0.6000000000000001,
+    "regret": 0.03500000000000003,
+    "pooledFirst": "EXPENSIVE"
+  },
+  "limits": [
+    "H<=1 independent oracle check only",
+    "constructed cases, not inferential evidence",
+    "model posterior cap is not real-world safety guarantee",
+    "no learned models"
+  ]
+}
