@@ -21,3 +21,8 @@ A/B source verified byte-identical to executed local Python: Git blob f2da700cce
 
 ## Parallel rework 5f.3b / 5f.4b
 [Executable source](g34/rework_parallel.py) (verified identical Git blob fcbd88a71938aba88edee8d708f9eff56f410db5), [report](g34/G34C5F3B_4B_REWORK_REPORT.md), [vector figure](explain/g34c5f3b4b_rework.svg). A adds same-budget static/marginal/learned local search and full-neighborhood controls. B adds lightweight exact-belief admissibility, declared goal/audit shifts, context-only control and reliability-pair diagnostics. Keep earlier MILP, Beam8, Greedy, POMDP, MPC, grids, monitoring and learned methods. Exact raw JSON and source bundle exported locally; raw GitHub transfer not completed. No claims promoted.
+
+## Parallel rework 5f.3c / 5f.4c — sequential ranking and decision-sensitive geometry
+- [Executable source](g34/rework2_parallel.py), [report](g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md), [vector figure](explain/g34c5f4c_decision_geometry.svg).
+- A: root proposal with shared memoized exact continuation; immediate cost, MPC1/2, learned, FULL. Retain prior static MILP/Greedy/Beam8 results. B: RAW/Q/JOINT/JOINT_PAIR, same six-coordinate learned bottleneck and matched seeds; three pair contrasts, external exact guard. Pair diagnostic and raw rollout evidence are separate.
+- Executed source verified byte-identical to local (blob 7a1ac808c345258ddfeb27b02bca097b58749bcb). Raw JSON and log available in conversation ZIP GCG01_5f_rework2_parallel.zip, full raw GitHub transfer not completed. No confirmatory evidence; no INTACT or TPUT integration.
