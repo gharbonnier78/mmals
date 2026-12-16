@@ -11,3 +11,6 @@ On veut apprendre à une intelligence non seulement à trouver une action qui at
 4. Bound model-invalidity monitoring and preserve outside-box adverse evidence. Do not claim unconditional safety.
 5. G4 only after a bounded reproducible signal: preregister confirmatory study. TPUT isolated later. H1–H4 unconfirmed. No roadmap change to ED-POMDP/MMALS.
 Decision: CONTINUE with scope constraint; REWORK if learned method does not add value; STOP incremental integration if simple controls dominate.
+
+## Part 2 — methodological checkpoint
+See [French explainer and research discipline](explain/GCG01_EXPLAINER_AND_RESEARCH_DISCIPLINE_FR.md) and its three vector SVG figures. G3.4c.5f tests incremental learned value; no prior preference for ML or hybrid, no mandatory GPU migration. Retain classical solution if sufficient. Thresholds and held-out confirmatory protocol must be frozen before evaluation. No new experiment executed in this checkpoint.
