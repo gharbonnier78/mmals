@@ -1,0 +1,20 @@
+# GCG-01 — Comparative Experiment Package
+2026-12-16 | Part 2 | REWORK & CONTINUE
+
+The package is cumulative: earlier work is retained as reusable teachers, classical decision controls, validators, stress tests, and failure evidence. It is an index of existing executables/reports, not yet a unified importable library. Avoid comparing different model semantics or timings across runtimes without explicit matching. Do not require all methods to be relevant to every task.
+
+| Component | Purpose | Executable / evidence |
+|---|---|---|
+| Initial research and claim boundaries | Definition, related work, S0 exact oracle | [S0 protocol](s0/S03_ORACLE_AND_BASELINE_PROTOCOL.md), [related work](G1_RELATED_WORK_2026-12-16.md) |
+| Neural history encoders / geometry | Earlier predictive/value/typed intent controls | [history latent](g33/history_latent.mjs), [geometry](g33/geometry_pilot.mjs), [typed intent](g33/typed_intent.mjs) |
+| Exact search / pruning | Classical and learned proposal order, certificate | [hybrid control](g34/hybrid_bound_control.mjs), [optimized search](g34/optimized_search.mjs) |
+| Catalogue, evaluator cost, misspecification | Stress cases | [catalogue](g34/catalogue_scale.mjs), [costly evaluator](g34/costly_evaluator.mjs), [misspecification](g34/misspecification.mjs) |
+| Interval and monitoring | Knowledge validity and conditional safeguards | [interval](g34/interval_guard.mjs), [sequential](g34/sequential_monitor.mjs), [controlled](g34/controlled_monitor.mjs), [freshness](g34/freshness_monitor.mjs) |
+| Routing and meta-POMDP | Dynamic routing and knowledge decisions | [shadow](g34/shadow_router.mjs), [closed](g34/closed_router.mjs), [meta-POMDP](g34/meta_pomdp.mjs), [robust](g34/robust_meta_pomdp.mjs) |
+| Classical sequential scales | Exact DP, MPC horizons, grid | [scalability](g34/robust_scalability.mjs), [horizon/budget sweep](g34/classical_limits.mjs) |
+| Coupled static allocation | Enumeration, rank, greedy, pair, Beam8 | [allocation](g34/coupled_allocation.mjs) |
+| Structural exact reference | MILP/HiGHS teacher; Greedy/Beam8 | [MILP](g34/milp_allocation.py) |
+| Parallel A/B | Learned allocation and learned history representations | [source](g34/parallel_pilots.py), [report](g34/G34C5F2_PARALLEL_PILOTS_REPORT.md) |
+| Official upstream INTACT | Separate replication track | [notebook](notebooks/GCG01_NB01_INTACT_Colab.ipynb) |
+
+A/B source verified byte-identical to executed local Python: Git blob f2da700ccea99b383efa4a788e3645f80321b512. Raw JSON bundle exported in conversation; hashes in report. For an executable rerun: Python with numpy, scipy, sklearn, torch, CPU; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python g34/parallel_pilots.py. Timings are machine/load dependent. Future refactoring: shared environment and adapters with tests showing equivalence to original scripts, then common timing/guard/seed manifests; preserve original artifacts intact. No registry promotion or main merge.
