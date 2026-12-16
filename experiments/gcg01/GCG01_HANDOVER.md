@@ -1,0 +1,13 @@
+# GCG-01 — Handover Part 2 — 2026-12-16
+
+Canonical charter: ../../docs/program/GCG_01_GOAL_CONDITIONED_GEOMETRY_RESEARCH_CHARTER_2026-12-16.md. PR #4 remains draft/open; no main merge.
+Last completed development experiment: G3.4c.5e, see g34/G34C5E_ROBUST_SCALABILITY_REPORT.md. Source and paired results archived. MPC3 substantially reduces memo states while preserving conditional covered-model guard in synthetic pilot; not an INTACT result. Outside-box failures remain.
+## En français simple
+On veut apprendre à une intelligence non seulement à trouver une action qui atteint un but, mais à savoir si ses connaissances suffisent pour agir, si elles vieillissent et si une vérification vaut son coût. Le but scientifique initial reste de déterminer si une représentation apprise peut accélérer une décision justifiée, sans perdre les distinctions nécessaires. Les expériences successives ont élargi le périmètre vers la gestion de connaissances et le raisonnement robuste. Ce détour a fourni des contrôles classiques, pas encore la validation de la géométrie apprise. Il faut maintenant revenir à la comparaison initiale.
+## Next
+1. Freeze classical comparator and rerun independently (exact on small cases, MPC3; grid alternative).
+2. G3.4c.5f proposed: learned goal-conditioned proposal with independent admissibility guard, versus strong classical methods; evidence-aware vs predictive-only ablation and matched budgets, including training/fallback. No claim of INTACT fidelity.
+3. In parallel finish official INTACT source fidelity and PushT smoke/evaluation; installation evidence only is currently archived.
+4. Bound model-invalidity monitoring and preserve outside-box adverse evidence. Do not claim unconditional safety.
+5. G4 only after a bounded reproducible signal: preregister confirmatory study. TPUT isolated later. H1–H4 unconfirmed. No roadmap change to ED-POMDP/MMALS.
+Decision: CONTINUE with scope constraint; REWORK if learned method does not add value; STOP incremental integration if simple controls dominate.
