@@ -24,3 +24,6 @@ Classical structural reformulation solves larger instances than enumerator. This
 - milp_allocation_results_rounded.json (43e8b653db558b3295ac872515c3e7ef38e64cb5)
 - Run: OPENBLAS_NUM_THREADS=1 python milp_allocation.py > rerun.json
 - Figure: ../explain/g34c5f1c_milp_comparison.svg
+
+## Rectification de gouvernance (2026-12-16)
+Le mainteneur a corrigé la consigne de continuation : la pertinence demeure un critère de décision. Les passages ci-dessus indiquant une poursuite inconditionnelle sont supersédés. STOP si la piste n'est plus pertinente; REWORK & CONTINUE lorsqu'une voie prometteuse nécessite une correction. Les résultats expérimentaux ne sont pas modifiés. Décision actuelle: recentrer sur la question de représentation et de décision; ne pas multiplier les variantes d'optimisation statique sans justification.
