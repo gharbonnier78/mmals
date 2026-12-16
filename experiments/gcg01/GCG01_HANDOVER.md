@@ -17,3 +17,6 @@ See [French explainer and research discipline](explain/GCG01_EXPLAINER_AND_RESEA
 
 ## G3.4c.5f.1a — 2026-12-16
 Executed horizon/budget sweep, [report](g34/G34C5F1A_CLASSICAL_LIMITS_REPORT.md), [figure](explain/g34c5f1a_classical_limits.svg). Exact capped at H16+ B6; MPC1/3 complete all cases; long horizon with fixed budget largely HOLD. No ML necessity established. Next bounded 5f.1b: coupled knowledge objects/action scale, proportional budget sensitivity, simple decomposed controls; stop/narrow if no useful gap. H1–H4 unconfirmed; no G4 or merge.
+
+## G3.4c.5f.1b — application and novelty checkpoint
+Executed coupled allocation pilot, [report](g34/G34C5F1B_COUPLED_ALLOCATION_REPORT.md), [figure](explain/g34c5f1b_coupled_allocation.svg). Classical beam/greedy strong; exact MILP reformulation identified, not run. [Application and prior-art checkpoint](explain/GCG01_APPLICATION_NOVELTY_CHECK_FR.md): known problems, novelty unestablished. Next gate: realistic decision contract, strong classical MILP and targeted prior-art gap; stop/rework if no credible benefit. Do not launch ML merely to fulfill roadmap. H1–H4 unconfirmed.
