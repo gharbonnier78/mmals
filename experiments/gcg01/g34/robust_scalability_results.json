@@ -1,0 +1,6973 @@
+{
+  "seed": 202612180,
+  "checks": 49316,
+  "cases": [
+    [
+      4,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      12,
+      6
+    ]
+  ],
+  "summary": [
+    {
+      "H": 4,
+      "B": 6,
+      "mode": "EXACT",
+      "n": 8,
+      "rootMs": 1.375,
+      "totalMs": 1.5,
+      "rootStates": 351.25,
+      "states": 351.25,
+      "matched": {
+        "cost": 1.471428500373263,
+        "violation": 0,
+        "go": 2.8549753847879242
+      },
+      "inside": {
+        "cost": 1.5860938632534232,
+        "violation": 0,
+        "go": 2.8040120591836146
+      },
+      "outside": {
+        "cost": 2.114771093145594,
+        "violation": 0.23549488130850085,
+        "go": 2.557729161750542
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "mode": "MPC3",
+      "n": 8,
+      "rootMs": 0.5,
+      "totalMs": 1.125,
+      "rootStates": 96.25,
+      "states": 201.875,
+      "matched": {
+        "cost": 1.4753789201955436,
+        "violation": 0,
+        "go": 2.831914500123081
+      },
+      "inside": {
+        "cost": 1.6063018848327293,
+        "violation": 0,
+        "go": 2.7677356904413046
+      },
+      "outside": {
+        "cost": 2.172083632810082,
+        "violation": 0.23956029867808712,
+        "go": 2.4900705839616215
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "mode": "GRID10",
+      "n": 8,
+      "rootMs": 0.5,
+      "totalMs": 1,
+      "rootStates": 187,
+      "states": 216.25,
+      "matched": {
+        "cost": 1.6100263519485025,
+        "violation": 0,
+        "go": 2.6043504969900004
+      },
+      "inside": {
+        "cost": 1.7074842694632122,
+        "violation": 0,
+        "go": 2.519675112284323
+      },
+      "outside": {
+        "cost": 2.116516823420925,
+        "violation": 0.13353067217379716,
+        "go": 2.209912427644235
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "mode": "GRID20",
+      "n": 8,
+      "rootMs": 0.75,
+      "totalMs": 1,
+      "rootStates": 238.875,
+      "states": 276.125,
+      "matched": {
+        "cost": 1.5748629785621853,
+        "violation": 0,
+        "go": 2.7170187700841826
+      },
+      "inside": {
+        "cost": 1.6696828034332962,
+        "violation": 0,
+        "go": 2.6708537597984705
+      },
+      "outside": {
+        "cost": 2.1094820540196597,
+        "violation": 0.19653077954021564,
+        "go": 2.4567082025908
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "mode": "GRID40",
+      "n": 8,
+      "rootMs": 1,
+      "totalMs": 1.25,
+      "rootStates": 274.875,
+      "states": 326.125,
+      "matched": {
+        "cost": 1.553355187097737,
+        "violation": 0,
+        "go": 2.6361934670075247
+      },
+      "inside": {
+        "cost": 1.6676552035740508,
+        "violation": 0,
+        "go": 2.559745156588263
+      },
+      "outside": {
+        "cost": 2.142089904278658,
+        "violation": 0.16660346229543765,
+        "go": 2.269472356903875
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "mode": "EXACT",
+      "n": 8,
+      "rootMs": 10.875,
+      "totalMs": 11.25,
+      "rootStates": 2794,
+      "states": 2794,
+      "matched": {
+        "cost": 2.355268234116264,
+        "violation": 0,
+        "go": 3.7808941693856006
+      },
+      "inside": {
+        "cost": 2.5394969347357845,
+        "violation": 0,
+        "go": 3.651695909094482
+      },
+      "outside": {
+        "cost": 3.3409024492267694,
+        "violation": 0.23539511334220453,
+        "go": 3.1521774894957604
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "mode": "MPC3",
+      "n": 8,
+      "rootMs": 0.625,
+      "totalMs": 1.625,
+      "rootStates": 96.25,
+      "states": 405,
+      "matched": {
+        "cost": 2.3738636239471567,
+        "violation": 0,
+        "go": 3.6679215287220437
+      },
+      "inside": {
+        "cost": 2.5684598233024745,
+        "violation": 0,
+        "go": 3.5227937297444574
+      },
+      "outside": {
+        "cost": 3.347479712124881,
+        "violation": 0.21075642468720868,
+        "go": 2.9940618203956646
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "mode": "GRID10",
+      "n": 8,
+      "rootMs": 2.375,
+      "totalMs": 3.125,
+      "rootStates": 542.5,
+      "states": 626.375,
+      "matched": {
+        "cost": 2.587677842302962,
+        "violation": 0,
+        "go": 3.17912153284494
+      },
+      "inside": {
+        "cost": 2.726032084142348,
+        "violation": 0,
+        "go": 3.0224656646263406
+      },
+      "outside": {
+        "cost": 3.2650127242130154,
+        "violation": 0.11123805051228983,
+        "go": 2.5119453563191194
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "mode": "GRID20",
+      "n": 8,
+      "rootMs": 4.125,
+      "totalMs": 5,
+      "rootStates": 1007,
+      "states": 1146.625,
+      "matched": {
+        "cost": 2.4882544567152074,
+        "violation": 0,
+        "go": 3.4205206351699635
+      },
+      "inside": {
+        "cost": 2.6323003900350646,
+        "violation": 0,
+        "go": 3.3069912359422906
+      },
+      "outside": {
+        "cost": 3.2699971089574706,
+        "violation": 0.19313471895496537,
+        "go": 2.8645990421056258
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "mode": "GRID40",
+      "n": 8,
+      "rootMs": 6,
+      "totalMs": 6.875,
+      "rootStates": 1458.5,
+      "states": 1633,
+      "matched": {
+        "cost": 2.4084031061134663,
+        "violation": 0,
+        "go": 3.691279845660602
+      },
+      "inside": {
+        "cost": 2.5828373513956926,
+        "violation": 0,
+        "go": 3.573952607043674
+      },
+      "outside": {
+        "cost": 3.3470198908080615,
+        "violation": 0.2250104128455665,
+        "go": 3.121469575529174
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "mode": "EXACT",
+      "n": 8,
+      "rootMs": 56,
+      "totalMs": 56.5,
+      "rootStates": 15513.75,
+      "states": 15513.75,
+      "matched": {
+        "cost": 3.3110258909874264,
+        "violation": 0,
+        "go": 4.365214492187986
+      },
+      "inside": {
+        "cost": 3.561155075294175,
+        "violation": 0,
+        "go": 4.146374295292621
+      },
+      "outside": {
+        "cost": 4.536531294002523,
+        "violation": 0.2078188377258341,
+        "go": 3.3946491090219886
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "mode": "MPC3",
+      "n": 8,
+      "rootMs": 0.375,
+      "totalMs": 2.75,
+      "rootStates": 96.25,
+      "states": 609.375,
+      "matched": {
+        "cost": 3.36345861500227,
+        "violation": 0,
+        "go": 4.13442612652211
+      },
+      "inside": {
+        "cost": 3.589016228371808,
+        "violation": 0,
+        "go": 3.9319276753532613
+      },
+      "outside": {
+        "cost": 4.467030784363684,
+        "violation": 0.18812718425434863,
+        "go": 3.2142464192280746
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "mode": "GRID10",
+      "n": 8,
+      "rootMs": 4,
+      "totalMs": 5,
+      "rootStates": 994.125,
+      "states": 1156.125,
+      "matched": {
+        "cost": 3.608174247325664,
+        "violation": 0,
+        "go": 3.4940458312854434
+      },
+      "inside": {
+        "cost": 3.764629492750536,
+        "violation": 0,
+        "go": 3.291302067121725
+      },
+      "outside": {
+        "cost": 4.37545963810319,
+        "violation": 0.12398975153224481,
+        "go": 2.667832067747851
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "mode": "GRID20",
+      "n": 8,
+      "rootMs": 9.875,
+      "totalMs": 11.625,
+      "rootStates": 2269.125,
+      "states": 2550.75,
+      "matched": {
+        "cost": 3.486358349897773,
+        "violation": 0,
+        "go": 3.865774042946699
+      },
+      "inside": {
+        "cost": 3.6607865944182065,
+        "violation": 0,
+        "go": 3.6967246979159167
+      },
+      "outside": {
+        "cost": 4.397323174425245,
+        "violation": 0.1649274823516445,
+        "go": 3.0718399747176117
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "mode": "GRID40",
+      "n": 8,
+      "rootMs": 17.875,
+      "totalMs": 20.125,
+      "rootStates": 4364.75,
+      "states": 4765.375,
+      "matched": {
+        "cost": 3.399200009689472,
+        "violation": 0,
+        "go": 4.13630989474274
+      },
+      "inside": {
+        "cost": 3.618312738129851,
+        "violation": 0,
+        "go": 3.930845162115397
+      },
+      "outside": {
+        "cost": 4.486577316192733,
+        "violation": 0.18880794021946848,
+        "go": 3.2332470742386104
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "mode": "EXACT",
+      "n": 8,
+      "rootMs": 307.625,
+      "totalMs": 308.25,
+      "rootStates": 71331.5,
+      "states": 71331.5,
+      "matched": {
+        "cost": 3.037606207552212,
+        "violation": 0,
+        "go": 5.348763208077905
+      },
+      "inside": {
+        "cost": 3.3074540785110513,
+        "violation": 0,
+        "go": 5.194534851252607
+      },
+      "outside": {
+        "cost": 4.553575262631057,
+        "violation": 0.28592051037614297,
+        "go": 4.55792508965272
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "mode": "MPC3",
+      "n": 8,
+      "rootMs": 0.375,
+      "totalMs": 6.125,
+      "rootStates": 119.25,
+      "states": 1154.875,
+      "matched": {
+        "cost": 3.1099202260639442,
+        "violation": 0,
+        "go": 5.00277948149831
+      },
+      "inside": {
+        "cost": 3.3749948509046357,
+        "violation": 0,
+        "go": 4.802198705422175
+      },
+      "outside": {
+        "cost": 4.499947265178078,
+        "violation": 0.22591869181471896,
+        "go": 4.0629242119149565
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "mode": "GRID10",
+      "n": 8,
+      "rootMs": 10.125,
+      "totalMs": 12.75,
+      "rootStates": 1615.25,
+      "states": 1842.5,
+      "matched": {
+        "cost": 3.3707376098917234,
+        "violation": 0,
+        "go": 4.5046289834392805
+      },
+      "inside": {
+        "cost": 3.5882969498723205,
+        "violation": 0,
+        "go": 4.27822622779675
+      },
+      "outside": {
+        "cost": 4.464995098878958,
+        "violation": 0.1559908107949235,
+        "go": 3.5919732021823334
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "mode": "GRID20",
+      "n": 8,
+      "rootMs": 24,
+      "totalMs": 27.125,
+      "rootStates": 3973.625,
+      "states": 4321.5,
+      "matched": {
+        "cost": 3.2439998458244927,
+        "violation": 0,
+        "go": 4.89218762592313
+      },
+      "inside": {
+        "cost": 3.460958216261772,
+        "violation": 0,
+        "go": 4.746549653044395
+      },
+      "outside": {
+        "cost": 4.471003029549502,
+        "violation": 0.22656845374476048,
+        "go": 4.16150229277271
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "mode": "GRID40",
+      "n": 8,
+      "rootMs": 46.5,
+      "totalMs": 50.5,
+      "rootStates": 8431,
+      "states": 8891.625,
+      "matched": {
+        "cost": 3.1289878819684356,
+        "violation": 0,
+        "go": 5.218577316924017
+      },
+      "inside": {
+        "cost": 3.3813077991739853,
+        "violation": 0,
+        "go": 5.076619899573185
+      },
+      "outside": {
+        "cost": 4.57518209589894,
+        "violation": 0.284311405242756,
+        "go": 4.525757488272662
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "mode": "MPC3",
+      "n": 8,
+      "rootMs": 0.125,
+      "totalMs": 3.625,
+      "rootStates": 96.25,
+      "states": 964.75,
+      "matched": {
+        "cost": 5.503397474229624,
+        "violation": 0,
+        "go": 4.532924444877786
+      },
+      "inside": {
+        "cost": 5.751456988710211,
+        "violation": 0,
+        "go": 4.259569976693643
+      },
+      "outside": {
+        "cost": 6.689757700646409,
+        "violation": 0.13305657146572095,
+        "go": 3.340821263676494
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "mode": "GRID10",
+      "n": 8,
+      "rootMs": 8.625,
+      "totalMs": 10.375,
+      "rootStates": 1885.875,
+      "states": 2250.875,
+      "matched": {
+        "cost": 5.779148427165576,
+        "violation": 0,
+        "go": 3.6366994585373202
+      },
+      "inside": {
+        "cost": 5.958715283431442,
+        "violation": 0,
+        "go": 3.384999963133567
+      },
+      "outside": {
+        "cost": 6.606655442879908,
+        "violation": 0.08471013114302894,
+        "go": 2.68544770575926
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "mode": "GRID20",
+      "n": 8,
+      "rootMs": 27.25,
+      "totalMs": 31.375,
+      "rootStates": 5374.5,
+      "states": 6055.125,
+      "matched": {
+        "cost": 5.616674337600751,
+        "violation": 0,
+        "go": 4.260317107125728
+      },
+      "inside": {
+        "cost": 5.812029455445376,
+        "violation": 0,
+        "go": 4.032158351354708
+      },
+      "outside": {
+        "cost": 6.625816362861235,
+        "violation": 0.13532822671073882,
+        "go": 3.2648156364163907
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "mode": "GRID40",
+      "n": 8,
+      "rootMs": 70.125,
+      "totalMs": 75.75,
+      "rootStates": 14024.375,
+      "states": 14990.5,
+      "matched": {
+        "cost": 5.519526833504292,
+        "violation": 0,
+        "go": 4.659992170990561
+      },
+      "inside": {
+        "cost": 5.7619508090258105,
+        "violation": 0,
+        "go": 4.395834986482726
+      },
+      "outside": {
+        "cost": 6.731138995135275,
+        "violation": 0.15696784125541746,
+        "go": 3.522515017719484
+      }
+    }
+  ],
+  "records": [
+    {
+      "H": 4,
+      "B": 6,
+      "family": 0,
+      "mode": "EXACT",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 363,
+      "states": 363,
+      "results": {
+        "matched": {
+          "cost": 1.1877045302295057,
+          "violation": 0,
+          "go": 2.288388665134007,
+          "audits": 1.652775956798458,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.258223288576216,
+          "violation": 0,
+          "go": 2.2897285199044393,
+          "audits": 1.6655202847702086,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.6324532078370046,
+          "violation": 0.30303814622667746,
+          "go": 1.820721313415413,
+          "audits": 1.608568728508703,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 0,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 100,
+      "states": 256,
+      "results": {
+        "matched": {
+          "cost": 1.1877045302295057,
+          "violation": 0,
+          "go": 2.288388665134007,
+          "audits": 1.652775956798458,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.258223288576216,
+          "violation": 0,
+          "go": 2.2897285199044393,
+          "audits": 1.6655202847702086,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.6324532078370046,
+          "violation": 0.30303814622667746,
+          "go": 1.820721313415413,
+          "audits": 1.608568728508703,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID10",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 158,
+      "states": 187,
+      "results": {
+        "matched": {
+          "cost": 1.2578833610272293,
+          "violation": 0,
+          "go": 1.9259259283043815,
+          "audits": 2.5870395332582232,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.2894221577991039,
+          "violation": 0,
+          "go": 1.898203551650341,
+          "audits": 2.5790836340957326,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.4713140658904904,
+          "violation": 0,
+          "go": 1.2710061956041674,
+          "audits": 2.159324621607796,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID20",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 225,
+      "states": 287,
+      "results": {
+        "matched": {
+          "cost": 1.2203970095278098,
+          "violation": 0,
+          "go": 2.0831762296985064,
+          "audits": 2.1691912399025646,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.2679509578705384,
+          "violation": 0,
+          "go": 2.0649327952068903,
+          "audits": 2.1762940457469138,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.5366001447104445,
+          "violation": 0.13073683235354577,
+          "go": 1.483210734999067,
+          "audits": 1.960263405584884,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 280,
+      "states": 349,
+      "results": {
+        "matched": {
+          "cost": 1.2251128056611567,
+          "violation": 0,
+          "go": 2.004887826613882,
+          "audits": 2.1691912399025646,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.2657563144950712,
+          "violation": 0,
+          "go": 1.981873222444551,
+          "audits": 2.1762940457469138,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.4915868488885011,
+          "violation": 0.049765304005728025,
+          "go": 1.3583858376307083,
+          "audits": 1.960263405584884,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 1,
+      "mode": "EXACT",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 382,
+      "states": 382,
+      "results": {
+        "matched": {
+          "cost": 1.0234643823015959,
+          "violation": 0,
+          "go": 4,
+          "audits": 0.9999999999999999,
+          "refreshes": 0.2937732628831142
+        },
+        "inside": {
+          "cost": 1.0694972630224902,
+          "violation": 0,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.33850364717562154
+        },
+        "outside": {
+          "cost": 1.4257236230332724,
+          "violation": 0.25,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.46727365712212576
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 1,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 103,
+      "states": 206,
+      "results": {
+        "matched": {
+          "cost": 1.0234643823015959,
+          "violation": 0,
+          "go": 4,
+          "audits": 0.9999999999999999,
+          "refreshes": 0.2937732628831142
+        },
+        "inside": {
+          "cost": 1.0694972630224902,
+          "violation": 0,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.33850364717562154
+        },
+        "outside": {
+          "cost": 1.4257236230332724,
+          "violation": 0.25,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.46727365712212576
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID10",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 202,
+      "states": 225,
+      "results": {
+        "matched": {
+          "cost": 1.0234643823015959,
+          "violation": 0,
+          "go": 4,
+          "audits": 0.9999999999999999,
+          "refreshes": 0.2937732628831142
+        },
+        "inside": {
+          "cost": 1.0694972630224902,
+          "violation": 0,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.33850364717562154
+        },
+        "outside": {
+          "cost": 1.4257236230332724,
+          "violation": 0.25,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.46727365712212576
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID20",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 256,
+      "states": 291,
+      "results": {
+        "matched": {
+          "cost": 1.0234643823015959,
+          "violation": 0,
+          "go": 4,
+          "audits": 0.9999999999999999,
+          "refreshes": 0.2937732628831142
+        },
+        "inside": {
+          "cost": 1.0694972630224902,
+          "violation": 0,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.33850364717562154
+        },
+        "outside": {
+          "cost": 1.4257236230332724,
+          "violation": 0.25,
+          "go": 4,
+          "audits": 1,
+          "refreshes": 0.46727365712212576
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 307,
+      "states": 351,
+      "results": {
+        "matched": {
+          "cost": 1.0259769250214132,
+          "violation": 0,
+          "go": 3.929566947182786,
+          "audits": 1.2504895917988281,
+          "refreshes": 0.2504895917988282
+        },
+        "inside": {
+          "cost": 1.0881082899883734,
+          "violation": 0,
+          "go": 3.904327676700469,
+          "audits": 1.2963490612708117,
+          "refreshes": 0.29634906127081173
+        },
+        "outside": {
+          "cost": 1.4668456473127849,
+          "violation": 0.25,
+          "go": 3.8019322381051235,
+          "audits": 1.401623722518996,
+          "refreshes": 0.40162372251899603
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 2,
+      "mode": "EXACT",
+      "rootMs": 2,
+      "totalMs": 2,
+      "rootStates": 382,
+      "states": 382,
+      "results": {
+        "matched": {
+          "cost": 1.607069129607268,
+          "violation": 0,
+          "go": 3.4867509929340583,
+          "audits": 2.918999687320014,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 1.9420553826217706,
+          "violation": 0,
+          "go": 3.392569702330756,
+          "audits": 2.9093134545537707,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 2.9921805778442825,
+          "violation": 0.4447850976319131,
+          "go": 3.040095915439671,
+          "audits": 2.849092848852167,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 2,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 103,
+      "states": 220,
+      "results": {
+        "matched": {
+          "cost": 1.607069129607268,
+          "violation": 0,
+          "go": 3.4867509929340583,
+          "audits": 2.918999687320014,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 1.9420553826217706,
+          "violation": 0,
+          "go": 3.392569702330756,
+          "audits": 2.9093134545537707,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 2.9921805778442825,
+          "violation": 0.4447850976319131,
+          "go": 3.040095915439671,
+          "audits": 2.849092848852167,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID10",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 193,
+      "states": 218,
+      "results": {
+        "matched": {
+          "cost": 1.8826099363552047,
+          "violation": 0,
+          "go": 2.9653895513496047,
+          "audits": 2.4464611435107666,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 2.1018725980053685,
+          "violation": 0,
+          "go": 2.780054542067262,
+          "audits": 2.3434049697631645,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.8370052965964048,
+          "violation": 0.13759897372013746,
+          "go": 2.1635327655939474,
+          "audits": 1.966766721436283,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID20",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 269,
+      "states": 334,
+      "results": {
+        "matched": {
+          "cost": 1.7623018772211003,
+          "violation": 0,
+          "go": 3.0300635613160862,
+          "audits": 2.918568356060457,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 2.0238007035797914,
+          "violation": 0,
+          "go": 2.9308343297321926,
+          "audits": 2.908460924592003,
+          "refreshes": 0.5266055228894725
+        },
+        "outside": {
+          "cost": 2.8833841425934734,
+          "violation": 0.3176983226553116,
+          "go": 2.5317488155332653,
+          "audits": 2.8453315601931055,
+          "refreshes": 0.6334547804781925
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 288,
+      "states": 304,
+      "results": {
+        "matched": {
+          "cost": 1.7803428959502265,
+          "violation": 0,
+          "go": 3.3272415712921535,
+          "audits": 1.742246031247673,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 2.0620713524484398,
+          "violation": 0,
+          "go": 3.195562481897824,
+          "audits": 1.691452389005209,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.978440120478712,
+          "violation": 0.45609471128005874,
+          "go": 2.824378845120235,
+          "audits": 1.5381625940899557,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 3,
+      "mode": "EXACT",
+      "rootMs": 2,
+      "totalMs": 2,
+      "rootStates": 382,
+      "states": 382,
+      "results": {
+        "matched": {
+          "cost": 0.8623244026847866,
+          "violation": 0,
+          "go": 3.0797390491174825,
+          "audits": 3.3494015366640038,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 0.9663301924300362,
+          "violation": 0,
+          "go": 2.9011563327183354,
+          "audits": 3.30688234875417,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 1.3557460173149267,
+          "violation": 0.022068948408661894,
+          "go": 2.47767919387796,
+          "audits": 3.232524391011193,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 3,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 103,
+      "states": 220,
+      "results": {
+        "matched": {
+          "cost": 0.8623244026847866,
+          "violation": 0,
+          "go": 3.0797390491174825,
+          "audits": 3.3494015366640038,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 0.9663301924300362,
+          "violation": 0,
+          "go": 2.9011563327183354,
+          "audits": 3.30688234875417,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 1.3557460173149267,
+          "violation": 0.022068948408661894,
+          "go": 2.47767919387796,
+          "audits": 3.232524391011193,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID10",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 201,
+      "states": 252,
+      "results": {
+        "matched": {
+          "cost": 0.8635338361312134,
+          "violation": 0,
+          "go": 3.0869818843359544,
+          "audits": 3.181432910422497,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 0.9680560774517107,
+          "violation": 0,
+          "go": 2.9103239072091935,
+          "audits": 3.103710929160904,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 1.3632858854883239,
+          "violation": 0,
+          "go": 2.4981248817943316,
+          "audits": 2.957914805024944,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID20",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 241,
+      "states": 287,
+      "results": {
+        "matched": {
+          "cost": 0.8635338361312134,
+          "violation": 0,
+          "go": 3.0869818843359544,
+          "audits": 3.181432910422497,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 0.9680560774517107,
+          "violation": 0,
+          "go": 2.9103239072091935,
+          "audits": 3.103710929160904,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 1.3632858854883239,
+          "violation": 0,
+          "go": 2.4981248817943316,
+          "audits": 2.957914805024944,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 292,
+      "states": 392,
+      "results": {
+        "matched": {
+          "cost": 0.8632107885267155,
+          "violation": 0,
+          "go": 2.9007946707472643,
+          "audits": 3.4136100138717143,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 0.9661103443190105,
+          "violation": 0,
+          "go": 2.6967994220049807,
+          "audits": 3.380850515969491,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 1.3383199101123868,
+          "violation": 0.022068948408661894,
+          "go": 2.213081940548919,
+          "audits": 3.31579700756692,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 4,
+      "mode": "EXACT",
+      "rootMs": 2,
+      "totalMs": 2,
+      "rootStates": 382,
+      "states": 382,
+      "results": {
+        "matched": {
+          "cost": 1.60709979193252,
+          "violation": 0,
+          "go": 3.6164959065749,
+          "audits": 2,
+          "refreshes": 0.646039321278461
+        },
+        "inside": {
+          "cost": 1.750426516047373,
+          "violation": 0,
+          "go": 3.56990362947141,
+          "audits": 2,
+          "refreshes": 0.6813570567960705
+        },
+        "outside": {
+          "cost": 2.5229659970248606,
+          "violation": 0.1667673596170689,
+          "go": 3.334138876936551,
+          "audits": 2,
+          "refreshes": 0.781717262451559
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 4,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 103,
+      "states": 220,
+      "results": {
+        "matched": {
+          "cost": 1.60709979193252,
+          "violation": 0,
+          "go": 3.6164959065749,
+          "audits": 2,
+          "refreshes": 0.646039321278461
+        },
+        "inside": {
+          "cost": 1.750426516047373,
+          "violation": 0,
+          "go": 3.56990362947141,
+          "audits": 2,
+          "refreshes": 0.6813570567960705
+        },
+        "outside": {
+          "cost": 2.5229659970248606,
+          "violation": 0.1667673596170689,
+          "go": 3.334138876936551,
+          "audits": 2,
+          "refreshes": 0.781717262451559
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID10",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 194,
+      "states": 239,
+      "results": {
+        "matched": {
+          "cost": 1.6392037563037327,
+          "violation": 0,
+          "go": 3.445184511601144,
+          "audits": 2.153201359302338,
+          "refreshes": 0.646039321278461
+        },
+        "inside": {
+          "cost": 1.7894030080487344,
+          "violation": 0,
+          "go": 3.335640960791059,
+          "audits": 2.1818535161840718,
+          "refreshes": 0.6813570567960705
+        },
+        "outside": {
+          "cost": 2.486129798063698,
+          "violation": 0.11552026689859547,
+          "go": 2.868456390363059,
+          "audits": 2.25144599520553,
+          "refreshes": 0.781717262451559
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID20",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 263,
+      "states": 321,
+      "results": {
+        "matched": {
+          "cost": 1.6353453846583919,
+          "violation": 0,
+          "go": 3.5359284853229145,
+          "audits": 2.353960678721539,
+          "refreshes": 0.7419902687220057
+        },
+        "inside": {
+          "cost": 1.78216975130595,
+          "violation": 0,
+          "go": 3.4607390462394907,
+          "audits": 2.3186429432039297,
+          "refreshes": 0.7856271442617511
+        },
+        "outside": {
+          "cost": 2.510788533937476,
+          "violation": 0.12381108131286765,
+          "go": 3.140581188399735,
+          "audits": 2.218282737548441,
+          "refreshes": 0.8990065155341055
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 286,
+      "states": 334,
+      "results": {
+        "matched": {
+          "cost": 1.6080516929388442,
+          "violation": 0,
+          "go": 3.6164959065749,
+          "audits": 2,
+          "refreshes": 0.6849187468500922
+        },
+        "inside": {
+          "cost": 1.7599780096820645,
+          "violation": 0,
+          "go": 3.5699036294714093,
+          "audits": 2,
+          "refreshes": 0.7164831865984829
+        },
+        "outside": {
+          "cost": 2.519341628308849,
+          "violation": 0.09342867442355202,
+          "go": 3.334138876936551,
+          "audits": 2,
+          "refreshes": 0.8236260080200968
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 5,
+      "mode": "EXACT",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 382,
+      "states": 382,
+      "results": {
+        "matched": {
+          "cost": 1.2753807452886587,
+          "violation": 0,
+          "go": 4,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 1.407502533204094,
+          "violation": 0,
+          "go": 4,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 2.209358731927855,
+          "violation": 0.25,
+          "go": 4,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 5,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 103,
+      "states": 220,
+      "results": {
+        "matched": {
+          "cost": 1.3069841038669023,
+          "violation": 0,
+          "go": 3.8155129226812527,
+          "audits": 2.95380327404881,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 1.5691667058385448,
+          "violation": 0,
+          "go": 3.709789050061522,
+          "audits": 2.929502314907295,
+          "refreshes": 0.9999999999999999
+        },
+        "outside": {
+          "cost": 2.667859049243759,
+          "violation": 0.28252333895669013,
+          "go": 3.4587313776886335,
+          "audits": 2.8725328370790937,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID10",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 194,
+      "states": 226,
+      "results": {
+        "matched": {
+          "cost": 1.3950349501003307,
+          "violation": 0,
+          "go": 3.411322100328918,
+          "audits": 2.965614212968889,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 1.6031379103464936,
+          "violation": 0,
+          "go": 3.2331779365567317,
+          "audits": 2.945632775695165,
+          "refreshes": 0.9999999999999998
+        },
+        "outside": {
+          "cost": 2.40196054782878,
+          "violation": 0.0651261367716445,
+          "go": 2.878179187798371,
+          "audits": 2.8939553977303736,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID20",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 242,
+      "states": 242,
+      "results": {
+        "matched": {
+          "cost": 1.2753807452886587,
+          "violation": 0,
+          "go": 4,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 1.407502533204094,
+          "violation": 0,
+          "go": 4,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 2.209358731927855,
+          "violation": 0.25,
+          "go": 4,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 267,
+      "states": 362,
+      "results": {
+        "matched": {
+          "cost": 1.3263914458788666,
+          "violation": 0,
+          "go": 3.654941473080944,
+          "audits": 2.965614212968889,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 1.5633207367159443,
+          "violation": 0,
+          "go": 3.499013049426592,
+          "audits": 2.9456327756951657,
+          "refreshes": 0.9999999999999998
+        },
+        "outside": {
+          "cost": 2.488989327715075,
+          "violation": 0.09148528307851121,
+          "go": 3.143922008221506,
+          "audits": 2.8939553977303736,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 6,
+      "mode": "EXACT",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 260,
+      "states": 260,
+      "results": {
+        "matched": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 6,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 76,
+      "states": 152,
+      "results": {
+        "matched": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID10",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 177,
+      "states": 205,
+      "results": {
+        "matched": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID20",
+      "rootMs": 0,
+      "totalMs": 0,
+      "rootStates": 205,
+      "states": 236,
+      "results": {
+        "matched": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 236,
+      "states": 251,
+      "results": {
+        "matched": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 1.9150695965625344,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 7,
+      "mode": "EXACT",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 277,
+      "states": 277,
+      "results": {
+        "matched": {
+          "cost": 2.2933154243792355,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 2.37964613356287,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.8646709936200176,
+          "violation": 0.4472994985836855,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 7,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 79,
+      "states": 121,
+      "results": {
+        "matched": {
+          "cost": 2.2933154243792355,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 2.37964613356287,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.8646709936200176,
+          "violation": 0.4472994985836855,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID10",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 177,
+      "states": 178,
+      "results": {
+        "matched": {
+          "cost": 2.903410996806178,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 2.92341554446926,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 3.0316457739038976,
+          "violation": 0.5,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID20",
+      "rootMs": 0,
+      "totalMs": 0,
+      "rootStates": 210,
+      "states": 211,
+      "results": {
+        "matched": {
+          "cost": 2.903410996806178,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 2.92341554446926,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 3.0316457739038976,
+          "violation": 0.5,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 4,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID40",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 243,
+      "states": 266,
+      "results": {
+        "matched": {
+          "cost": 2.6826853462421383,
+          "violation": 0,
+          "go": 1.6556193405682635,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 2.72082698438097,
+          "violation": 0,
+          "go": 1.630481770760281,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.9381261548504236,
+          "violation": 0.36998477716698924,
+          "go": 1.479939108667957,
+          "audits": 1,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 0,
+      "mode": "EXACT",
+      "rootMs": 11,
+      "totalMs": 11,
+      "rootStates": 2844,
+      "states": 2844,
+      "results": {
+        "matched": {
+          "cost": 1.7892311348789929,
+          "violation": 0,
+          "go": 3.0410169491969405,
+          "audits": 2.1441943325670034,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.8864974463020996,
+          "violation": 0,
+          "go": 2.9909404856965276,
+          "audits": 2.1448642599522194,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.3844988904723765,
+          "violation": 0.2480489720311386,
+          "go": 2.0968625606955347,
+          "audits": 1.9103606567077063,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 0,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 100,
+      "states": 593,
+      "results": {
+        "matched": {
+          "cost": 1.7892311348789929,
+          "violation": 0,
+          "go": 3.0410169491969405,
+          "audits": 2.1441943325670034,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.8864974463020996,
+          "violation": 0,
+          "go": 2.9909404856965276,
+          "audits": 2.1448642599522194,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.3844988904723765,
+          "violation": 0.2480489720311386,
+          "go": 2.0968625606955347,
+          "audits": 1.9103606567077063,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID10",
+      "rootMs": 3,
+      "totalMs": 4,
+      "rootStates": 424,
+      "states": 527,
+      "results": {
+        "matched": {
+          "cost": 1.8910321768631755,
+          "violation": 0,
+          "go": 2.4238579522486248,
+          "audits": 3.2008379197698282,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.9303984124657119,
+          "violation": 0,
+          "go": 2.351886737809702,
+          "audits": 3.1512332680153463,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.147264151847889,
+          "violation": 0,
+          "go": 1.3682548109420858,
+          "audits": 2.3334259043572123,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID20",
+      "rootMs": 3,
+      "totalMs": 5,
+      "rootStates": 884,
+      "states": 1097,
+      "results": {
+        "matched": {
+          "cost": 1.8244497632911774,
+          "violation": 0,
+          "go": 2.7246829768291727,
+          "audits": 2.5667609465943997,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.8899422549008844,
+          "violation": 0,
+          "go": 2.6569945229269907,
+          "audits": 2.554159034230185,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.2376313141835884,
+          "violation": 0.11694949903359975,
+          "go": 1.6619603997864822,
+          "audits": 2.131516057922886,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID40",
+      "rootMs": 6,
+      "totalMs": 7,
+      "rootStates": 1363,
+      "states": 1630,
+      "results": {
+        "matched": {
+          "cost": 1.8244497632911774,
+          "violation": 0,
+          "go": 2.7246829768291727,
+          "audits": 2.5667609465943997,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 1.8899422549008844,
+          "violation": 0,
+          "go": 2.6569945229269907,
+          "audits": 2.554159034230185,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.2376313141835884,
+          "violation": 0.11694949903359975,
+          "go": 1.6619603997864822,
+          "audits": 2.131516057922886,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 1,
+      "mode": "EXACT",
+      "rootMs": 13,
+      "totalMs": 13,
+      "rootStates": 3059,
+      "states": 3059,
+      "results": {
+        "matched": {
+          "cost": 1.6522695443461466,
+          "violation": 0,
+          "go": 5.830238444777013,
+          "audits": 1.9999999999999996,
+          "refreshes": 0.4884667091892244
+        },
+        "inside": {
+          "cost": 1.7566418637584809,
+          "violation": 0,
+          "go": 5.776521992664757,
+          "audits": 2,
+          "refreshes": 0.559333136745686
+        },
+        "outside": {
+          "cost": 2.4689865629168235,
+          "violation": 0.2937155835019049,
+          "go": 5.524587002022859,
+          "audits": 2,
+          "refreshes": 0.7385131982917315
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 1,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 103,
+      "states": 426,
+      "results": {
+        "matched": {
+          "cost": 1.6522695443461466,
+          "violation": 0,
+          "go": 5.830238444777013,
+          "audits": 1.9999999999999996,
+          "refreshes": 0.4884667091892244
+        },
+        "inside": {
+          "cost": 1.7566418637584809,
+          "violation": 0,
+          "go": 5.776521992664757,
+          "audits": 2,
+          "refreshes": 0.559333136745686
+        },
+        "outside": {
+          "cost": 2.4689865629168235,
+          "violation": 0.2937155835019049,
+          "go": 5.524587002022859,
+          "audits": 2,
+          "refreshes": 0.7385131982917315
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID10",
+      "rootMs": 2,
+      "totalMs": 3,
+      "rootStates": 553,
+      "states": 641,
+      "results": {
+        "matched": {
+          "cost": 1.7287953557639766,
+          "violation": 0,
+          "go": 5.644425475371728,
+          "audits": 2.7062267371168853,
+          "refreshes": 0.4568133097712671
+        },
+        "inside": {
+          "cost": 1.8393338034308737,
+          "violation": 0,
+          "go": 5.565280952236714,
+          "audits": 2.6614963528243787,
+          "refreshes": 0.531146193074072
+        },
+        "outside": {
+          "cost": 2.5204853646892635,
+          "violation": 0.2049278596889259,
+          "go": 5.25558169909524,
+          "audits": 2.532726342877874,
+          "refreshes": 0.7100481565046446
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID20",
+      "rootMs": 4,
+      "totalMs": 5,
+      "rootStates": 997,
+      "states": 1170,
+      "results": {
+        "matched": {
+          "cost": 1.6522695443461466,
+          "violation": 0,
+          "go": 5.830238444777013,
+          "audits": 1.9999999999999996,
+          "refreshes": 0.4884667091892244
+        },
+        "inside": {
+          "cost": 1.7566418637584809,
+          "violation": 0,
+          "go": 5.776521992664757,
+          "audits": 2,
+          "refreshes": 0.559333136745686
+        },
+        "outside": {
+          "cost": 2.4689865629168235,
+          "violation": 0.2937155835019049,
+          "go": 5.524587002022859,
+          "audits": 2,
+          "refreshes": 0.7385131982917315
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID40",
+      "rootMs": 6,
+      "totalMs": 8,
+      "rootStates": 1510,
+      "states": 1757,
+      "results": {
+        "matched": {
+          "cost": 1.6522695443461466,
+          "violation": 0,
+          "go": 5.830238444777013,
+          "audits": 1.9999999999999996,
+          "refreshes": 0.4884667091892244
+        },
+        "inside": {
+          "cost": 1.7566418637584809,
+          "violation": 0,
+          "go": 5.776521992664757,
+          "audits": 2,
+          "refreshes": 0.559333136745686
+        },
+        "outside": {
+          "cost": 2.4689865629168235,
+          "violation": 0.2937155835019049,
+          "go": 5.524587002022859,
+          "audits": 2,
+          "refreshes": 0.7385131982917315
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 2,
+      "mode": "EXACT",
+      "rootMs": 13,
+      "totalMs": 13,
+      "rootStates": 3059,
+      "states": 3059,
+      "results": {
+        "matched": {
+          "cost": 2.6926837312958876,
+          "violation": 0,
+          "go": 4.345951210928941,
+          "audits": 2.3272415712921535,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.1560387079899788,
+          "violation": 0,
+          "go": 4.039452070074169,
+          "audits": 2.195562481897824,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 4.45448173748461,
+          "violation": 0.374682018053568,
+          "go": 3.248092108321408,
+          "audits": 1.824378845120235,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 2,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 103,
+      "states": 417,
+      "results": {
+        "matched": {
+          "cost": 2.699514404286197,
+          "violation": 0,
+          "go": 4.045889241210382,
+          "audits": 3.2749195552187165,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 3.133300467999771,
+          "violation": 0,
+          "go": 3.848749426534603,
+          "audits": 3.2263115496960983,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 4.38707875137253,
+          "violation": 0.32761264969273435,
+          "go": 3.226631423068425,
+          "audits": 3.033404476212369,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID10",
+      "rootMs": 3,
+      "totalMs": 3,
+      "rootStates": 510,
+      "states": 581,
+      "results": {
+        "matched": {
+          "cost": 3.2126655101706842,
+          "violation": 0,
+          "go": 2.9653895513496047,
+          "audits": 2.4464611435107666,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.4319281718208483,
+          "violation": 0,
+          "go": 2.780054542067262,
+          "audits": 2.3434049697631645,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 4.167060870411885,
+          "violation": 0.09173264914675831,
+          "go": 2.1635327655939474,
+          "audits": 1.966766721436283,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID20",
+      "rootMs": 5,
+      "totalMs": 6,
+      "rootStates": 968,
+      "states": 1162,
+      "results": {
+        "matched": {
+          "cost": 2.887289282162777,
+          "violation": 0,
+          "go": 3.5386351538800933,
+          "audits": 3.5873765298037537,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 3.2394243857368115,
+          "violation": 0,
+          "go": 3.336279454379328,
+          "audits": 3.4938551894155134,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 4.308245100344209,
+          "violation": 0.29786068808184474,
+          "go": 2.6756203978369135,
+          "audits": 3.1480205143105744,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID40",
+      "rootMs": 7,
+      "totalMs": 8,
+      "rootStates": 1490,
+      "states": 1582,
+      "results": {
+        "matched": {
+          "cost": 2.6926837312958876,
+          "violation": 0,
+          "go": 4.345951210928941,
+          "audits": 2.3272415712921535,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.1560387079899788,
+          "violation": 0,
+          "go": 4.039452070074169,
+          "audits": 2.195562481897824,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 4.45448173748461,
+          "violation": 0.374682018053568,
+          "go": 3.248092108321408,
+          "audits": 1.824378845120235,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 3,
+      "mode": "EXACT",
+      "rootMs": 13,
+      "totalMs": 14,
+      "rootStates": 3059,
+      "states": 3059,
+      "results": {
+        "matched": {
+          "cost": 1.3124704185159919,
+          "violation": 0,
+          "go": 3.7930508133648315,
+          "audits": 4.08678431164139,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 1.4541642132635564,
+          "violation": 0,
+          "go": 3.4091122457696605,
+          "audits": 3.9618994090623283,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 1.9460277845581273,
+          "violation": 0.047844149484184306,
+          "go": 2.523924553710803,
+          "audits": 3.6819350869712557,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 3,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 3,
+      "rootStates": 103,
+      "states": 443,
+      "results": {
+        "matched": {
+          "cost": 1.3171799103081103,
+          "violation": 0,
+          "go": 4.202440833490804,
+          "audits": 3.9063519892030074,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 1.474368736000969,
+          "violation": 0,
+          "go": 3.899889737591516,
+          "audits": 3.758632012772143,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 2.100680923914816,
+          "violation": 0.07905584695917689,
+          "go": 3.1819112567565453,
+          "audits": 3.4696858725087822,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID10",
+      "rootMs": 3,
+      "totalMs": 4,
+      "rootStates": 597,
+      "states": 677,
+      "results": {
+        "matched": {
+          "cost": 1.345735068015495,
+          "violation": 0,
+          "go": 4.052405902569952,
+          "audits": 2.5999089208751025,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 1.4765753311636083,
+          "violation": 0,
+          "go": 3.7165162702161334,
+          "audits": 2.5403166057379694,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.024606931083423,
+          "violation": 0.0549341767862094,
+          "go": 2.821044860326833,
+          "audits": 2.3690373413106287,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID20",
+      "rootMs": 3,
+      "totalMs": 5,
+      "rootStates": 991,
+      "states": 1249,
+      "results": {
+        "matched": {
+          "cost": 1.3139861797763372,
+          "violation": 0,
+          "go": 3.71889809663101,
+          "audits": 3.878503847161449,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 1.4511966787406057,
+          "violation": 0,
+          "go": 3.319287156362758,
+          "audits": 3.703005947186335,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 1.9119260023227216,
+          "violation": 0.03148208888157387,
+          "go": 2.42575219009514,
+          "audits": 3.322890773577784,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID40",
+      "rootMs": 7,
+      "totalMs": 9,
+      "rootStates": 1559,
+      "states": 1993,
+      "results": {
+        "matched": {
+          "cost": 1.3124704185159919,
+          "violation": 0,
+          "go": 3.7930508133648315,
+          "audits": 4.08678431164139,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 1.4541642132635564,
+          "violation": 0,
+          "go": 3.4091122457696605,
+          "audits": 3.9618994090623283,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 1.9460277845581273,
+          "violation": 0.047844149484184306,
+          "go": 2.523924553710803,
+          "audits": 3.6819350869712557,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 4,
+      "mode": "EXACT",
+      "rootMs": 11,
+      "totalMs": 12,
+      "rootStates": 3059,
+      "states": 3059,
+      "results": {
+        "matched": {
+          "cost": 2.4643293093013323,
+          "violation": 0,
+          "go": 4.868467472274135,
+          "audits": 2.80824795328745,
+          "refreshes": 0.7985009862510389
+        },
+        "inside": {
+          "cost": 2.6972868823013925,
+          "violation": 0,
+          "go": 4.718802189506766,
+          "audits": 2.784951814735705,
+          "refreshes": 0.834583281827596
+        },
+        "outside": {
+          "cost": 3.81352596656047,
+          "violation": 0.12067051794438349,
+          "go": 4.034755696880737,
+          "audits": 2.6670694384682756,
+          "refreshes": 0.9393660982851194
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 4,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 103,
+      "states": 427,
+      "results": {
+        "matched": {
+          "cost": 2.472039522240605,
+          "violation": 0,
+          "go": 4.879854628561471,
+          "audits": 2.80824795328745,
+          "refreshes": 0.7704830344850911
+        },
+        "inside": {
+          "cost": 2.696923835531101,
+          "violation": 0,
+          "go": 4.728757365121441,
+          "audits": 2.784951814735705,
+          "refreshes": 0.8095657753024541
+        },
+        "outside": {
+          "cost": 3.836382407214292,
+          "violation": 0.14915231573443632,
+          "go": 4.063068121290408,
+          "audits": 2.667069438468275,
+          "refreshes": 0.9183374286901453
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID10",
+      "rootMs": 2,
+      "totalMs": 3,
+      "rootStates": 556,
+      "states": 672,
+      "results": {
+        "matched": {
+          "cost": 2.5942047117295983,
+          "violation": 0,
+          "go": 4.449338308261948,
+          "audits": 2.8075504206269706,
+          "refreshes": 0.7985009862510389
+        },
+        "inside": {
+          "cost": 2.812821468865022,
+          "violation": 0,
+          "go": 4.285654590386927,
+          "audits": 2.783874706436248,
+          "refreshes": 0.834583281827596
+        },
+        "outside": {
+          "cost": 3.8089125773860655,
+          "violation": 0.07205110791190515,
+          "go": 3.609509359896407,
+          "audits": 2.663303486148823,
+          "refreshes": 0.9393660982851193
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID20",
+      "rootMs": 6,
+      "totalMs": 7,
+      "rootStates": 1212,
+      "states": 1381,
+      "results": {
+        "matched": {
+          "cost": 2.556220048121299,
+          "violation": 0,
+          "go": 4.551710409242418,
+          "audits": 3.2019677168510565,
+          "refreshes": 0.7419902687220057
+        },
+        "inside": {
+          "cost": 2.7773637974288543,
+          "violation": 0,
+          "go": 4.3668467612044894,
+          "audits": 3.1333906114359524,
+          "refreshes": 0.7856271442617511
+        },
+        "outside": {
+          "cost": 3.81336739404169,
+          "violation": 0.13840322547413306,
+          "go": 3.628872347103612,
+          "audits": 2.8850714829016186,
+          "refreshes": 0.8990065155341055
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID40",
+      "rootMs": 6,
+      "totalMs": 7,
+      "rootStates": 1493,
+      "states": 1642,
+      "results": {
+        "matched": {
+          "cost": 2.4648197350038656,
+          "violation": 0,
+          "go": 5.180695978816595,
+          "audits": 2.5071620380238766,
+          "refreshes": 0.7985009862510389
+        },
+        "inside": {
+          "cost": 2.6993845561637753,
+          "violation": 0,
+          "go": 5.079058254153532,
+          "audits": 2.5004964593880015,
+          "refreshes": 0.834583281827596
+        },
+        "outside": {
+          "cost": 3.935877914269196,
+          "violation": 0.2202355345799487,
+          "go": 4.533253431723882,
+          "audits": 2.4697287327539708,
+          "refreshes": 0.9393660982851194
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 5,
+      "mode": "EXACT",
+      "rootMs": 10,
+      "totalMs": 11,
+      "rootStates": 3059,
+      "states": 3059,
+      "results": {
+        "matched": {
+          "cost": 2.183784847994582,
+          "violation": 0,
+          "go": 6,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 2.5316387684899553,
+          "violation": 0,
+          "go": 6,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 4.340966195983784,
+          "violation": 0.5,
+          "go": 6,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 5,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 103,
+      "states": 405,
+      "results": {
+        "matched": {
+          "cost": 2.3132975889200234,
+          "violation": 0,
+          "go": 4.975503667996795,
+          "audits": 2.95380327404881,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 2.7662386410465616,
+          "violation": 0,
+          "go": 4.65875254130284,
+          "audits": 2.929502314907295,
+          "refreshes": 0.9999999999999999
+        },
+        "outside": {
+          "cost": 4.2834777052702515,
+          "violation": 0.29026636385582133,
+          "go": 4.070236204996801,
+          "audits": 2.8725328370790937,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID10",
+      "rootMs": 2,
+      "totalMs": 3,
+      "rootStates": 543,
+      "states": 663,
+      "results": {
+        "matched": {
+          "cost": 2.5715174568566472,
+          "violation": 0,
+          "go": 3.8975550729576667,
+          "audits": 4.253483113489669,
+          "refreshes": 0.4709372829723014
+        },
+        "inside": {
+          "cost": 2.9397224787055194,
+          "violation": 0,
+          "go": 3.4803322242939894,
+          "audits": 3.898221018586468,
+          "refreshes": 0.5752180694075983
+        },
+        "outside": {
+          "cost": 3.9660646621637596,
+          "violation": 0.1329252772311866,
+          "go": 2.8776393546984433,
+          "audits": 3.3893524703100537,
+          "refreshes": 0.7359838511666088
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID20",
+      "rootMs": 4,
+      "totalMs": 4,
+      "rootStates": 1026,
+      "states": 1026,
+      "results": {
+        "matched": {
+          "cost": 2.314348376999802,
+          "violation": 0,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 2.5663571330276773,
+          "violation": 0,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 3.9341132617288936,
+          "violation": 0.3333333333333333,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID40",
+      "rootMs": 7,
+      "totalMs": 7,
+      "rootStates": 1552,
+      "states": 1588,
+      "results": {
+        "matched": {
+          "cost": 2.183784847994582,
+          "violation": 0,
+          "go": 6,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 2.5316387684899553,
+          "violation": 0,
+          "go": 6,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 4.340966195983784,
+          "violation": 0.5,
+          "go": 6,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 6,
+      "mode": "EXACT",
+      "rootMs": 8,
+      "totalMs": 8,
+      "rootStates": 2049,
+      "states": 2049,
+      "results": {
+        "matched": {
+          "cost": 2.872604394843801,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 6,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 1,
+      "rootStates": 76,
+      "states": 285,
+      "results": {
+        "matched": {
+          "cost": 2.872604394843801,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID10",
+      "rootMs": 2,
+      "totalMs": 3,
+      "rootStates": 608,
+      "states": 695,
+      "results": {
+        "matched": {
+          "cost": 2.872604394843801,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID20",
+      "rootMs": 4,
+      "totalMs": 4,
+      "rootStates": 947,
+      "states": 1051,
+      "results": {
+        "matched": {
+          "cost": 2.872604394843801,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID40",
+      "rootMs": 5,
+      "totalMs": 5,
+      "rootStates": 1261,
+      "states": 1342,
+      "results": {
+        "matched": {
+          "cost": 2.872604394843801,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.872604394843802,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 7,
+      "mode": "EXACT",
+      "rootMs": 8,
+      "totalMs": 8,
+      "rootStates": 2164,
+      "states": 2164,
+      "results": {
+        "matched": {
+          "cost": 3.874772491753375,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.96110320093701,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 4.446128060994158,
+          "violation": 0.298199665722457,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 7,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 79,
+      "states": 244,
+      "results": {
+        "matched": {
+          "cost": 3.874772491753375,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.96110320093701,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 4.446128060994158,
+          "violation": 0.298199665722457,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID10",
+      "rootMs": 2,
+      "totalMs": 2,
+      "rootStates": 549,
+      "states": 555,
+      "results": {
+        "matched": {
+          "cost": 4.4848680641803185,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 4.504872611843401,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 4.613102841278038,
+          "violation": 0.3333333333333333,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID20",
+      "rootMs": 4,
+      "totalMs": 4,
+      "rootStates": 1031,
+      "states": 1037,
+      "results": {
+        "matched": {
+          "cost": 4.4848680641803185,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 4.504872611843401,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 4.613102841278038,
+          "violation": 0.3333333333333333,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 6,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID40",
+      "rootMs": 4,
+      "totalMs": 4,
+      "rootStates": 1440,
+      "states": 1530,
+      "results": {
+        "matched": {
+          "cost": 4.264142413616278,
+          "violation": 0,
+          "go": 1.6556193405682635,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 4.30228405175511,
+          "violation": 0,
+          "go": 1.630481770760281,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 4.519583222224564,
+          "violation": 0.24665651811132616,
+          "go": 1.479939108667957,
+          "audits": 1,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 0,
+      "mode": "EXACT",
+      "rootMs": 55,
+      "totalMs": 55,
+      "rootStates": 15638,
+      "states": 15638,
+      "results": {
+        "matched": {
+          "cost": 2.404190166408445,
+          "violation": 0,
+          "go": 3.6184350616956067,
+          "audits": 2.5205084745984703,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.522835524253471,
+          "violation": 0,
+          "go": 3.505282630278341,
+          "audits": 2.4954702428482634,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.0891123939532474,
+          "violation": 0.20122765287018518,
+          "go": 2.218389951470184,
+          "audits": 2.048431280347767,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 0,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 4,
+      "rootStates": 100,
+      "states": 981,
+      "results": {
+        "matched": {
+          "cost": 2.404190166408445,
+          "violation": 0,
+          "go": 3.6184350616956067,
+          "audits": 2.5205084745984703,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.522835524253471,
+          "violation": 0,
+          "go": 3.505282630278341,
+          "audits": 2.4954702428482634,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.0891123939532474,
+          "violation": 0.20122765287018518,
+          "go": 2.218389951470184,
+          "audits": 2.048431280347767,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID10",
+      "rootMs": 3,
+      "totalMs": 4,
+      "rootStates": 735,
+      "states": 918,
+      "results": {
+        "matched": {
+          "cost": 2.5711695978981592,
+          "violation": 0,
+          "go": 2.2694924827337983,
+          "audits": 3.069938407738335,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.6197274879357373,
+          "violation": 0,
+          "go": 2.1583116930234043,
+          "audits": 2.98641802521548,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.856696503910599,
+          "violation": 0.06367882178235693,
+          "go": 1.1751157953500455,
+          "audits": 2.1549609163454466,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID20",
+      "rootMs": 8,
+      "totalMs": 11,
+      "rootStates": 1905,
+      "states": 2342,
+      "results": {
+        "matched": {
+          "cost": 2.4637026483775664,
+          "violation": 0,
+          "go": 3.171794404218442,
+          "audits": 3.1349524630117753,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.5391961337749787,
+          "violation": 0,
+          "go": 3.0490469801441695,
+          "audits": 3.069958863031051,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.916777926898063,
+          "violation": 0.09560650807236773,
+          "go": 1.7251154701638256,
+          "audits": 2.262703162525088,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID40",
+      "rootMs": 17,
+      "totalMs": 20,
+      "rootStates": 3689,
+      "states": 4147,
+      "results": {
+        "matched": {
+          "cost": 2.439416169406196,
+          "violation": 0,
+          "go": 3.3852487753384333,
+          "audits": 2.8447105712065284,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.5332831688121895,
+          "violation": 0,
+          "go": 3.2694223230408324,
+          "audits": 2.79571696598689,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.9868578166964457,
+          "violation": 0.17244532049049577,
+          "go": 1.9881312924326693,
+          "audits": 2.1440935198707907,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 1,
+      "mode": "EXACT",
+      "rootMs": 63,
+      "totalMs": 63,
+      "rootStates": 16748,
+      "states": 16748,
+      "results": {
+        "matched": {
+          "cost": 2.3438038941028116,
+          "violation": 0,
+          "go": 7.4345201798607725,
+          "audits": 2.915119222388506,
+          "refreshes": 0.6268848668974735
+        },
+        "inside": {
+          "cost": 2.524810122073979,
+          "violation": 0,
+          "go": 7.257489291957076,
+          "audits": 2.8882609963323778,
+          "refreshes": 0.705724047203183
+        },
+        "outside": {
+          "cost": 3.594186395008788,
+          "violation": 0.3280603136583341,
+          "go": 6.525500034450823,
+          "audits": 2.76229350101143,
+          "refreshes": 0.877237222464454
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 1,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 3,
+      "rootStates": 103,
+      "states": 659,
+      "results": {
+        "matched": {
+          "cost": 2.3556594129480866,
+          "violation": 0,
+          "go": 7.480461936376228,
+          "audits": 2.9151192223885056,
+          "refreshes": 0.6326224742766022
+        },
+        "inside": {
+          "cost": 2.5311533346893906,
+          "violation": 0,
+          "go": 7.32043982625071,
+          "audits": 2.8882609963323778,
+          "refreshes": 0.7116307397505025
+        },
+        "outside": {
+          "cost": 3.5981515823616137,
+          "violation": 0.37574837817129514,
+          "go": 6.652297981845045,
+          "audits": 2.76229350101143,
+          "refreshes": 0.8840174554632557
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID10",
+      "rootMs": 4,
+      "totalMs": 5,
+      "rootStates": 954,
+      "states": 1148,
+      "results": {
+        "matched": {
+          "cost": 2.3438038941028116,
+          "violation": 0,
+          "go": 7.4345201798607725,
+          "audits": 2.915119222388506,
+          "refreshes": 0.6268848668974735
+        },
+        "inside": {
+          "cost": 2.524810122073979,
+          "violation": 0,
+          "go": 7.257489291957076,
+          "audits": 2.8882609963323778,
+          "refreshes": 0.705724047203183
+        },
+        "outside": {
+          "cost": 3.594186395008788,
+          "violation": 0.3280603136583341,
+          "go": 6.525500034450823,
+          "audits": 2.76229350101143,
+          "refreshes": 0.877237222464454
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID20",
+      "rootMs": 10,
+      "totalMs": 12,
+      "rootStates": 2088,
+      "states": 2518,
+      "results": {
+        "matched": {
+          "cost": 2.3438038941028116,
+          "violation": 0,
+          "go": 7.4345201798607725,
+          "audits": 2.915119222388506,
+          "refreshes": 0.6268848668974735
+        },
+        "inside": {
+          "cost": 2.524810122073979,
+          "violation": 0,
+          "go": 7.257489291957076,
+          "audits": 2.8882609963323778,
+          "refreshes": 0.705724047203183
+        },
+        "outside": {
+          "cost": 3.594186395008788,
+          "violation": 0.3280603136583341,
+          "go": 6.525500034450823,
+          "audits": 2.76229350101143,
+          "refreshes": 0.877237222464454
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID40",
+      "rootMs": 18,
+      "totalMs": 23,
+      "rootStates": 4163,
+      "states": 5019,
+      "results": {
+        "matched": {
+          "cost": 2.3438038941028116,
+          "violation": 0,
+          "go": 7.4345201798607725,
+          "audits": 2.915119222388506,
+          "refreshes": 0.6268848668974735
+        },
+        "inside": {
+          "cost": 2.524810122073979,
+          "violation": 0,
+          "go": 7.257489291957076,
+          "audits": 2.8882609963323778,
+          "refreshes": 0.705724047203183
+        },
+        "outside": {
+          "cost": 3.594186395008788,
+          "violation": 0.3280603136583341,
+          "go": 6.525500034450823,
+          "audits": 2.76229350101143,
+          "refreshes": 0.877237222464454
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 2,
+      "mode": "EXACT",
+      "rootMs": 59,
+      "totalMs": 60,
+      "rootStates": 16748,
+      "states": 16748,
+      "results": {
+        "matched": {
+          "cost": 3.8789289476271236,
+          "violation": 0,
+          "go": 4.4161201285195,
+          "audits": 3.7615863299797594,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 4.387357625970651,
+          "violation": 0,
+          "go": 4.111963321985946,
+          "audits": 3.6074240628375196,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 5.750566734894073,
+          "violation": 0.25375843060287295,
+          "go": 3.2910229697350024,
+          "audits": 3.170285463486302,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 2,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 3,
+      "rootStates": 103,
+      "states": 659,
+      "results": {
+        "matched": {
+          "cost": 3.8789289476271236,
+          "violation": 0,
+          "go": 4.4161201285195,
+          "audits": 3.7615863299797594,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 4.387357625970651,
+          "violation": 0,
+          "go": 4.111963321985946,
+          "audits": 3.6074240628375196,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 5.750566734894073,
+          "violation": 0.25375843060287295,
+          "go": 3.2910229697350024,
+          "audits": 3.170285463486302,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID10",
+      "rootMs": 4,
+      "totalMs": 5,
+      "rootStates": 909,
+      "states": 1036,
+      "results": {
+        "matched": {
+          "cost": 4.542721083986165,
+          "violation": 0,
+          "go": 2.9653895513496047,
+          "audits": 2.4464611435107666,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 4.7619837456363285,
+          "violation": 0,
+          "go": 2.780054542067262,
+          "audits": 2.3434049697631645,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 5.497116444227367,
+          "violation": 0.06879948686006873,
+          "go": 2.1635327655939474,
+          "audits": 1.966766721436283,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID20",
+      "rootMs": 9,
+      "totalMs": 12,
+      "rootStates": 1948,
+      "states": 2370,
+      "results": {
+        "matched": {
+          "cost": 4.06312330033673,
+          "violation": 0,
+          "go": 3.8974731639455333,
+          "audits": 3.811586922821865,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 4.490647895284143,
+          "violation": 0,
+          "go": 3.588376534167259,
+          "audits": 3.6641371069989903,
+          "refreshes": 0.5266055228894725
+        },
+        "outside": {
+          "cost": 5.672784250748494,
+          "violation": 0.22928717316273825,
+          "go": 2.722753654647751,
+          "audits": 3.196630081098325,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID40",
+      "rootMs": 19,
+      "totalMs": 20,
+      "rootStates": 4324,
+      "states": 4514,
+      "results": {
+        "matched": {
+          "cost": 4.022739305111367,
+          "violation": 0,
+          "go": 4.345951210928941,
+          "audits": 2.3272415712921535,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 4.48609428180546,
+          "violation": 0,
+          "go": 4.039452070074169,
+          "audits": 2.195562481897824,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 5.78453731130009,
+          "violation": 0.281011513540176,
+          "go": 3.248092108321408,
+          "audits": 1.824378845120235,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 3,
+      "mode": "EXACT",
+      "rootMs": 68,
+      "totalMs": 69,
+      "rootStates": 16748,
+      "states": 16748,
+      "results": {
+        "matched": {
+          "cost": 1.802875290466652,
+          "violation": 0,
+          "go": 4.288506423109853,
+          "audits": 4.069522488214677,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 1.9670228059625117,
+          "violation": 0,
+          "go": 3.803806434058977,
+          "audits": 3.9477993184376756,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 2.5272298746321304,
+          "violation": 0.04587390847715245,
+          "go": 2.6966600634573386,
+          "audits": 3.673284886526135,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 3,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 3,
+      "rootStates": 103,
+      "states": 724,
+      "results": {
+        "matched": {
+          "cost": 1.8146696869139636,
+          "violation": 0,
+          "go": 4.557308141159502,
+          "audits": 3.9063519892030074,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 1.988542825743815,
+          "violation": 0,
+          "go": 4.159534697104554,
+          "audits": 3.758632012772143,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 2.6509637056407565,
+          "violation": 0.06734512642200442,
+          "go": 3.2675279710748004,
+          "audits": 3.4696858725087822,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID10",
+      "rootMs": 6,
+      "totalMs": 7,
+      "rootStates": 1096,
+      "states": 1226,
+      "results": {
+        "matched": {
+          "cost": 1.8411027851362831,
+          "violation": 0,
+          "go": 4.682451156594529,
+          "audits": 2.5999089208751025,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 1.9977490978373529,
+          "violation": 0,
+          "go": 4.181860621570089,
+          "audits": 2.5403166057379694,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 2.598723440178705,
+          "violation": 0.059397456121315084,
+          "go": 2.9666194485800976,
+          "audits": 2.3690373413106287,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID20",
+      "rootMs": 10,
+      "totalMs": 13,
+      "rootStates": 2192,
+      "states": 2739,
+      "results": {
+        "matched": {
+          "cost": 1.8115360714287434,
+          "violation": 0,
+          "go": 4.139040087495197,
+          "audits": 3.812646755799661,
+          "refreshes": 0.5013992893973677
+        },
+        "inside": {
+          "cost": 1.9714774264791286,
+          "violation": 0,
+          "go": 3.635197150623859,
+          "audits": 3.643381542753804,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 2.5098033361695435,
+          "violation": 0.03437048512648025,
+          "go": 2.514557922871161,
+          "audits": 3.2783454981076603,
+          "refreshes": 0.5145877527054836
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID40",
+      "rootMs": 21,
+      "totalMs": 26,
+      "rootStates": 4796,
+      "states": 5676,
+      "results": {
+        "matched": {
+          "cost": 1.8057472038164712,
+          "violation": 0,
+          "go": 4.219726187619485,
+          "audits": 4.072309673677046,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 1.9674781143090203,
+          "violation": 0,
+          "go": 3.7389940077512476,
+          "audits": 3.944123338470007,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 2.5126289129537223,
+          "violation": 0.049719200139404195,
+          "go": 2.651955649965587,
+          "audits": 3.6617319004378923,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 4,
+      "mode": "EXACT",
+      "rootMs": 77,
+      "totalMs": 78,
+      "rootStates": 16748,
+      "states": 16748,
+      "results": {
+        "matched": {
+          "cost": 3.4217689928165056,
+          "violation": 0,
+          "go": 6.3841290351616875,
+          "audits": 2.775773074518526,
+          "refreshes": 0.8203777319945287
+        },
+        "inside": {
+          "cost": 3.7363558659888496,
+          "violation": 0,
+          "go": 6.205644411774791,
+          "audits": 2.7544892680926125,
+          "refreshes": 0.8524159702200385
+        },
+        "outside": {
+          "cost": 5.3526103685496915,
+          "violation": 0.27292892119261924,
+          "go": 5.327008791276753,
+          "audits": 2.635739930291579,
+          "refreshes": 0.9481572450093706
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 4,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 5,
+      "rootStates": 103,
+      "states": 598,
+      "results": {
+        "matched": {
+          "cost": 3.5117671336292773,
+          "violation": 0,
+          "go": 5.659151611886298,
+          "audits": 3.0377649188023588,
+          "refreshes": 0.7704830344850911
+        },
+        "inside": {
+          "cost": 3.8005151825156975,
+          "violation": 0,
+          "go": 5.420710096859725,
+          "audits": 2.9753860394332508,
+          "refreshes": 0.8095657753024541
+        },
+        "outside": {
+          "cost": 5.163462599977503,
+          "violation": 0.16558836378472266,
+          "go": 4.425298280368024,
+          "audits": 2.74873200977813,
+          "refreshes": 0.9183374286901453
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID10",
+      "rootMs": 4,
+      "totalMs": 6,
+      "rootStates": 1024,
+      "states": 1251,
+      "results": {
+        "matched": {
+          "cost": 3.7533695045678526,
+          "violation": 0,
+          "go": 4.703305939418082,
+          "audits": 3.0079026613953452,
+          "refreshes": 0.7985009862510388
+        },
+        "inside": {
+          "cost": 4.008274009317741,
+          "violation": 0,
+          "go": 4.473034331457206,
+          "audits": 2.9475594034272388,
+          "refreshes": 0.834583281827596
+        },
+        "outside": {
+          "cost": 5.102874897553073,
+          "violation": 0.12247086524489502,
+          "go": 3.635712257968664,
+          "audits": 2.719685104856759,
+          "refreshes": 0.9393660982851193
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID20",
+      "rootMs": 16,
+      "totalMs": 18,
+      "rootStates": 2914,
+      "states": 3106,
+      "results": {
+        "matched": {
+          "cost": 3.65510095193835,
+          "violation": 0,
+          "go": 5.283364508053649,
+          "audits": 3.1191043902689874,
+          "refreshes": 0.8011747460252953
+        },
+        "inside": {
+          "cost": 3.9345479410444795,
+          "violation": 0,
+          "go": 5.04368762643497,
+          "audits": 3.0550895193817396,
+          "refreshes": 0.8383430858925685
+        },
+        "outside": {
+          "cost": 5.183433891752278,
+          "violation": 0.1320953787932356,
+          "go": 4.086792715607332,
+          "audits": 2.800481484112359,
+          "refreshes": 0.9447560011840224
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID40",
+      "rootMs": 21,
+      "totalMs": 23,
+      "rootStates": 4513,
+      "states": 4813,
+      "results": {
+        "matched": {
+          "cost": 3.4233897438124616,
+          "violation": 0,
+          "go": 6.320796814801933,
+          "audits": 2.775773074518526,
+          "refreshes": 0.8203777319945287
+        },
+        "inside": {
+          "cost": 3.734691767448407,
+          "violation": 0,
+          "go": 6.127043385569994,
+          "audits": 2.7544892680926125,
+          "refreshes": 0.8524159702200385
+        },
+        "outside": {
+          "cost": 5.319086110530482,
+          "violation": 0.2538205097326092,
+          "go": 5.225984060612259,
+          "audits": 2.635739930291579,
+          "refreshes": 0.9481572450093706
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 5,
+      "mode": "EXACT",
+      "rootMs": 57,
+      "totalMs": 57,
+      "rootStates": 16748,
+      "states": 16748,
+      "results": {
+        "matched": {
+          "cost": 3.3502710842252883,
+          "violation": 0,
+          "go": 6.4115766446135245,
+          "audits": 2.7422851466063864,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.978159196667715,
+          "violation": 0,
+          "go": 6.008069983241866,
+          "audits": 2.6666133361086954,
+          "refreshes": 0.9999999999999998
+        },
+        "outside": {
+          "cost": 6.120820263488881,
+          "violation": 0.33705172571366604,
+          "go": 5.309413067451068,
+          "audits": 2.527499269414099,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 5,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 2,
+      "rootStates": 103,
+      "states": 510,
+      "results": {
+        "matched": {
+          "cost": 3.6560848202386773,
+          "violation": 0,
+          "go": 4.975503667996795,
+          "audits": 2.95380327404881,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 4.109025872365214,
+          "violation": 0,
+          "go": 4.65875254130284,
+          "audits": 2.929502314907295,
+          "refreshes": 0.9999999999999999
+        },
+        "outside": {
+          "cost": 5.626264936588905,
+          "violation": 0.21769977289186598,
+          "go": 4.070236204996801,
+          "audits": 2.8725328370790937,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID10",
+      "rootMs": 4,
+      "totalMs": 5,
+      "rootStates": 1011,
+      "states": 1261,
+      "results": {
+        "matched": {
+          "cost": 3.916762788234509,
+          "violation": 0,
+          "go": 3.897207340326759,
+          "audits": 4.253483113489669,
+          "refreshes": 0.4709372829723014
+        },
+        "inside": {
+          "cost": 4.288022606860536,
+          "violation": 0,
+          "go": 3.479666056898763,
+          "audits": 3.898221018586468,
+          "refreshes": 0.5752180694075983
+        },
+        "outside": {
+          "cost": 5.329380322169737,
+          "violation": 0.09951106859098854,
+          "go": 2.8761762400392312,
+          "audits": 3.3893524703100537,
+          "refreshes": 0.7359838511666088
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID20",
+      "rootMs": 10,
+      "totalMs": 10,
+      "rootStates": 2274,
+      "states": 2277,
+      "results": {
+        "matched": {
+          "cost": 3.6571356083184545,
+          "violation": 0,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 3.909144364346329,
+          "violation": 0,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 5.276900493047546,
+          "violation": 0.25,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID40",
+      "rootMs": 18,
+      "totalMs": 19,
+      "rootStates": 4851,
+      "states": 4993,
+      "results": {
+        "matched": {
+          "cost": 3.48276508715098,
+          "violation": 0,
+          "go": 5.728616648824092,
+          "audits": 2.934494845134426,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.98626413833543,
+          "violation": 0,
+          "go": 5.383878447769575,
+          "audits": 2.899634755601394,
+          "refreshes": 0.9999999999999999
+        },
+        "outside": {
+          "cost": 5.764142500328557,
+          "violation": 0.24041427561123396,
+          "go": 4.746374339458184,
+          "audits": 2.8173475622138224,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 6,
+      "mode": "EXACT",
+      "rootMs": 35,
+      "totalMs": 35,
+      "rootStates": 12081,
+      "states": 12081,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 6,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 76,
+      "states": 396,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID10",
+      "rootMs": 4,
+      "totalMs": 5,
+      "rootStates": 1220,
+      "states": 1391,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID20",
+      "rootMs": 8,
+      "totalMs": 9,
+      "rootStates": 2254,
+      "states": 2464,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID40",
+      "rootMs": 13,
+      "totalMs": 13,
+      "rootStates": 3701,
+      "states": 3915,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 7,
+      "mode": "EXACT",
+      "rootMs": 34,
+      "totalMs": 35,
+      "rootStates": 12651,
+      "states": 12651,
+      "results": {
+        "matched": {
+          "cost": 5.456229559127517,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 5.542560268311152,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 6.027585128368298,
+          "violation": 0.22364974929184275,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 7,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 79,
+      "states": 348,
+      "results": {
+        "matched": {
+          "cost": 5.456229559127517,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 5.542560268311152,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 6.027585128368298,
+          "violation": 0.22364974929184275,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID10",
+      "rootMs": 3,
+      "totalMs": 3,
+      "rootStates": 1004,
+      "states": 1018,
+      "results": {
+        "matched": {
+          "cost": 6.066325131554459,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 6.086329679217541,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 6.194559908652178,
+          "violation": 0.25,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID20",
+      "rootMs": 8,
+      "totalMs": 8,
+      "rootStates": 2578,
+      "states": 2590,
+      "results": {
+        "matched": {
+          "cost": 6.066325131554459,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 6.086329679217541,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 6.194559908652178,
+          "violation": 0.25,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID40",
+      "rootMs": 16,
+      "totalMs": 17,
+      "rootStates": 4881,
+      "states": 5046,
+      "results": {
+        "matched": {
+          "cost": 5.845599480990417,
+          "violation": 0,
+          "go": 1.6556193405682635,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 5.88374111912925,
+          "violation": 0,
+          "go": 1.630481770760281,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 6.101040289598705,
+          "violation": 0.18499238858349462,
+          "go": 1.479939108667957,
+          "audits": 1,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 0,
+      "mode": "EXACT",
+      "rootMs": 253,
+      "totalMs": 253,
+      "rootStates": 69584,
+      "states": 69584,
+      "results": {
+        "matched": {
+          "cost": 2.404190166408445,
+          "violation": 0,
+          "go": 3.6184350616956067,
+          "audits": 2.5205084745984703,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.522835524253471,
+          "violation": 0,
+          "go": 3.505282630278341,
+          "audits": 2.4954702428482634,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.0891123939532474,
+          "violation": 0.20122765287018518,
+          "go": 2.218389951470184,
+          "audits": 2.048431280347767,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 0,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 8,
+      "rootStates": 126,
+      "states": 1468,
+      "results": {
+        "matched": {
+          "cost": 2.404190166408445,
+          "violation": 0,
+          "go": 3.6184350616956067,
+          "audits": 2.5205084745984703,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.522835524253471,
+          "violation": 0,
+          "go": 3.505282630278341,
+          "audits": 2.4954702428482634,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.0891123939532474,
+          "violation": 0.20122765287018518,
+          "go": 2.218389951470184,
+          "audits": 2.048431280347767,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 0,
+      "mode": "GRID10",
+      "rootMs": 5,
+      "totalMs": 7,
+      "rootStates": 1189,
+      "states": 1394,
+      "results": {
+        "matched": {
+          "cost": 2.533392146123822,
+          "violation": 0,
+          "go": 2.751554650265648,
+          "audits": 3.604781524317584,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.5784606871884472,
+          "violation": 0,
+          "go": 2.6371971663419296,
+          "audits": 3.511009200960709,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.8123399473985495,
+          "violation": 0,
+          "go": 1.398498883615456,
+          "audits": 2.3876744684623663,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 0,
+      "mode": "GRID20",
+      "rootMs": 13,
+      "totalMs": 17,
+      "rootStates": 3307,
+      "states": 3764,
+      "results": {
+        "matched": {
+          "cost": 2.4637026483775664,
+          "violation": 0,
+          "go": 3.171794404218442,
+          "audits": 3.1349524630117753,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.5391961337749787,
+          "violation": 0,
+          "go": 3.0490469801441695,
+          "audits": 3.069958863031051,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.916777926898063,
+          "violation": 0.09560650807236773,
+          "go": 1.7251154701638256,
+          "audits": 2.262703162525088,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 0,
+      "mode": "GRID40",
+      "rootMs": 31,
+      "totalMs": 35,
+      "rootStates": 6908,
+      "states": 7369,
+      "results": {
+        "matched": {
+          "cost": 2.439416169406196,
+          "violation": 0,
+          "go": 3.3852487753384333,
+          "audits": 2.8447105712065284,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 2.5332831688121895,
+          "violation": 0,
+          "go": 3.2694223230408324,
+          "audits": 2.79571696598689,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 2.9868578166964457,
+          "violation": 0.17244532049049577,
+          "go": 1.9881312924326693,
+          "audits": 2.1440935198707907,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 1,
+      "mode": "EXACT",
+      "rootMs": 347,
+      "totalMs": 347,
+      "rootStates": 85294,
+      "states": 85294,
+      "results": {
+        "matched": {
+          "cost": 2.2276236801094633,
+          "violation": 0,
+          "go": 7.951077865458049,
+          "audits": 2.9999999999999996,
+          "refreshes": 0.8247439993555936
+        },
+        "inside": {
+          "cost": 2.3770135190950885,
+          "violation": 0,
+          "go": 7.926521095452728,
+          "audits": 3,
+          "refreshes": 0.9652403975570246
+        },
+        "outside": {
+          "cost": 3.5062216480434696,
+          "violation": 0.4192387607402897,
+          "go": 7.7544710948924855,
+          "audits": 3,
+          "refreshes": 1.376780706250471
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 1,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 7,
+      "rootStates": 129,
+      "states": 1152,
+      "results": {
+        "matched": {
+          "cost": 2.3090197406926225,
+          "violation": 0,
+          "go": 7.668035890902392,
+          "audits": 3.4202581879792837,
+          "refreshes": 0.7714172437677258
+        },
+        "inside": {
+          "cost": 2.4952707885473786,
+          "violation": 0,
+          "go": 7.556140480975393,
+          "audits": 3.4429401010869722,
+          "refreshes": 0.9133846344219259
+        },
+        "outside": {
+          "cost": 3.6250707263072277,
+          "violation": 0.3606785870297197,
+          "go": 7.134668870458119,
+          "audits": 3.3981663024979167,
+          "refreshes": 1.3016777689726649
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 1,
+      "mode": "GRID10",
+      "rootMs": 10,
+      "totalMs": 12,
+      "rootStates": 1502,
+      "states": 1729,
+      "results": {
+        "matched": {
+          "cost": 2.3600383264262303,
+          "violation": 0,
+          "go": 7.701213530293989,
+          "audits": 4.088714881965109,
+          "refreshes": 0.848688360413433
+        },
+        "inside": {
+          "cost": 2.5174003488347685,
+          "violation": 0,
+          "go": 7.633348355537257,
+          "audits": 3.939797900304061,
+          "refreshes": 0.9998836106589386
+        },
+        "outside": {
+          "cost": 3.58097804779362,
+          "violation": 0.29977995771244115,
+          "go": 7.356658910138172,
+          "audits": 3.569615416538978,
+          "refreshes": 1.3936501977404254
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 1,
+      "mode": "GRID20",
+      "rootMs": 23,
+      "totalMs": 26,
+      "rootStates": 3654,
+      "states": 4126,
+      "results": {
+        "matched": {
+          "cost": 2.2276236801094633,
+          "violation": 0,
+          "go": 7.951077865458049,
+          "audits": 2.9999999999999996,
+          "refreshes": 0.8247439993555936
+        },
+        "inside": {
+          "cost": 2.3770135190950885,
+          "violation": 0,
+          "go": 7.926521095452728,
+          "audits": 3,
+          "refreshes": 0.9652403975570246
+        },
+        "outside": {
+          "cost": 3.5062216480434696,
+          "violation": 0.4192387607402897,
+          "go": 7.7544710948924855,
+          "audits": 3,
+          "refreshes": 1.376780706250471
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 1,
+      "mode": "GRID40",
+      "rootMs": 51,
+      "totalMs": 58,
+      "rootStates": 8413,
+      "states": 9421,
+      "results": {
+        "matched": {
+          "cost": 2.2276236801094633,
+          "violation": 0,
+          "go": 7.951077865458049,
+          "audits": 2.9999999999999996,
+          "refreshes": 0.8247439993555936
+        },
+        "inside": {
+          "cost": 2.3770135190950885,
+          "violation": 0,
+          "go": 7.926521095452728,
+          "audits": 3,
+          "refreshes": 0.9652403975570246
+        },
+        "outside": {
+          "cost": 3.5062216480434696,
+          "violation": 0.4192387607402897,
+          "go": 7.7544710948924855,
+          "audits": 3,
+          "refreshes": 1.376780706250471
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 2,
+      "mode": "EXACT",
+      "rootMs": 388,
+      "totalMs": 389,
+      "rootStates": 85294,
+      "states": 85294,
+      "results": {
+        "matched": {
+          "cost": 3.290912306264745,
+          "violation": 0,
+          "go": 6.224894255686158,
+          "audits": 5.140548644015871,
+          "refreshes": 0.8561897202548069
+        },
+        "inside": {
+          "cost": 4.018750439340573,
+          "violation": 0,
+          "go": 5.834227639674649,
+          "audits": 4.966757760600262,
+          "refreshes": 0.9194258616202992
+        },
+        "outside": {
+          "cost": 6.073810277825159,
+          "violation": 0.3770111511820675,
+          "go": 4.5889575188234195,
+          "audits": 4.340032750780799,
+          "refreshes": 1.1003663885402974
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 2,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 9,
+      "rootStates": 129,
+      "states": 1601,
+      "results": {
+        "matched": {
+          "cost": 3.349365212883506,
+          "violation": 0,
+          "go": 6.003298756026425,
+          "audits": 5.330850801800261,
+          "refreshes": 0.8332256220761186
+        },
+        "inside": {
+          "cost": 4.03014110787821,
+          "violation": 0,
+          "go": 5.603713075221259,
+          "audits": 5.107983470801571,
+          "refreshes": 0.8941724135999104
+        },
+        "outside": {
+          "cost": 5.9887251066809855,
+          "violation": 0.33675390774247743,
+          "go": 4.412044694165105,
+          "audits": 4.374503230014128,
+          "refreshes": 1.0905126877914602
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 2,
+      "mode": "GRID10",
+      "rootMs": 8,
+      "totalMs": 10,
+      "rootStates": 1414,
+      "states": 1679,
+      "results": {
+        "matched": {
+          "cost": 3.9675271611742557,
+          "violation": 0,
+          "go": 4.746363660487271,
+          "audits": 4.229443614593707,
+          "refreshes": 1.3552478426324943
+        },
+        "inside": {
+          "cost": 4.4150062338089855,
+          "violation": 0,
+          "go": 4.40083325299414,
+          "audits": 3.9502060914276544,
+          "refreshes": 1.4211849326488728
+        },
+        "outside": {
+          "cost": 5.859439937469282,
+          "violation": 0.23513518575794187,
+          "go": 3.4942183567769325,
+          "audits": 3.194643062720372,
+          "refreshes": 1.6463701492771143
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 2,
+      "mode": "GRID20",
+      "rootMs": 20,
+      "totalMs": 25,
+      "rootStates": 3310,
+      "states": 3908,
+      "results": {
+        "matched": {
+          "cost": 3.5072558500219806,
+          "violation": 0,
+          "go": 5.648771166416698,
+          "audits": 5.053435432045134,
+          "refreshes": 0.8570097655125003
+        },
+        "inside": {
+          "cost": 4.128740495598852,
+          "violation": 0,
+          "go": 5.311399069373053,
+          "audits": 4.923823592237066,
+          "refreshes": 0.9210052352590609
+        },
+        "outside": {
+          "cost": 5.9768895678818925,
+          "violation": 0.31753360707971123,
+          "go": 4.119434857901018,
+          "audits": 4.340363518809427,
+          "refreshes": 1.1066640804367427
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 2,
+      "mode": "GRID40",
+      "rootMs": 51,
+      "totalMs": 53,
+      "rootStates": 8940,
+      "states": 9215,
+      "results": {
+        "matched": {
+          "cost": 3.531800229007713,
+          "violation": 0,
+          "go": 6.0235763538547245,
+          "audits": 3.7191184455128132,
+          "refreshes": 1.4150044599555196
+        },
+        "inside": {
+          "cost": 4.193403092623705,
+          "violation": 0,
+          "go": 5.66644683935294,
+          "audits": 3.5032525355454496,
+          "refreshes": 1.4958899071073848
+        },
+        "outside": {
+          "cost": 6.16062844179198,
+          "violation": 0.38259544587789796,
+          "go": 4.774547315992905,
+          "audits": 3.010461591034823,
+          "refreshes": 1.7137837489697207
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 3,
+      "mode": "EXACT",
+      "rootMs": 396,
+      "totalMs": 398,
+      "rootStates": 85294,
+      "states": 85294,
+      "results": {
+        "matched": {
+          "cost": 1.6941628616026867,
+          "violation": 0,
+          "go": 5.348487393220071,
+          "audits": 5.724327581474709,
+          "refreshes": 0.8113224439958258
+        },
+        "inside": {
+          "cost": 1.8915805046310727,
+          "violation": 0,
+          "go": 4.832760137272825,
+          "audits": 5.486217245278677,
+          "refreshes": 0.8621024687778334
+        },
+        "outside": {
+          "cost": 2.632854404652552,
+          "violation": 0.04557357967588551,
+          "go": 3.5072173002790166,
+          "audits": 4.900390016398985,
+          "refreshes": 0.9474237177911355
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 3,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 11,
+      "rootStates": 129,
+      "states": 1782,
+      "results": {
+        "matched": {
+          "cost": 1.7056298326099393,
+          "violation": 0,
+          "go": 5.542791796015799,
+          "audits": 5.572281814913879,
+          "refreshes": 0.9792910702373331
+        },
+        "inside": {
+          "cost": 1.9070776718111064,
+          "violation": 0,
+          "go": 5.071864722100836,
+          "audits": 5.2990104491446814,
+          "refreshes": 1.0652738883710988
+        },
+        "outside": {
+          "cost": 2.6798159251145846,
+          "violation": 0.048865019295372424,
+          "go": 3.8728708817985256,
+          "audits": 4.693783762185145,
+          "refreshes": 1.222033303777384
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 3,
+      "mode": "GRID10",
+      "rootMs": 15,
+      "totalMs": 17,
+      "rootStates": 1919,
+      "states": 2102,
+      "results": {
+        "matched": {
+          "cost": 1.7675528368672104,
+          "violation": 0,
+          "go": 5.659957077749544,
+          "audits": 4.154780096076542,
+          "refreshes": 1.4859390011203433
+        },
+        "inside": {
+          "cost": 1.9563613866174345,
+          "violation": 0,
+          "go": 5.238446770867412,
+          "audits": 3.854133779964533,
+          "refreshes": 1.5724633719602834
+        },
+        "outside": {
+          "cost": 2.771924043303713,
+          "violation": 0.050206601360854954,
+          "go": 4.139446989180742,
+          "audits": 3.169690639735694,
+          "refreshes": 1.7630614393581197
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 3,
+      "mode": "GRID20",
+      "rootMs": 28,
+      "totalMs": 36,
+      "rootStates": 3980,
+      "states": 4754,
+      "results": {
+        "matched": {
+          "cost": 1.7003479607117535,
+          "violation": 0,
+          "go": 5.210826242184219,
+          "audits": 5.681494861661312,
+          "refreshes": 0.7790974547186901
+        },
+        "inside": {
+          "cost": 1.893869380474726,
+          "violation": 0,
+          "go": 4.687917383815542,
+          "audits": 5.416627611596775,
+          "refreshes": 0.8324464406631449
+        },
+        "outside": {
+          "cost": 2.601297485059087,
+          "violation": 0.042442003008837575,
+          "go": 3.3899837246661075,
+          "audits": 4.782711008747081,
+          "refreshes": 0.9324416690003302
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 3,
+      "mode": "GRID40",
+      "rootMs": 57,
+      "totalMs": 70,
+      "rootStates": 9831,
+      "states": 10947,
+      "results": {
+        "matched": {
+          "cost": 1.6994121316362887,
+          "violation": 0,
+          "go": 5.294163930215661,
+          "audits": 5.720125154507981,
+          "refreshes": 0.7790974547186901
+        },
+        "inside": {
+          "cost": 1.8998326741149574,
+          "violation": 0,
+          "go": 4.794777761563392,
+          "audits": 5.457618357883814,
+          "refreshes": 0.8324464406631449
+        },
+        "outside": {
+          "cost": 2.6595013231239295,
+          "violation": 0.04894138786776795,
+          "go": 3.5368570472122203,
+          "audits": 4.812084976131052,
+          "refreshes": 0.9324416690003302
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 4,
+      "mode": "EXACT",
+      "rootMs": 384,
+      "totalMs": 385,
+      "rootStates": 85294,
+      "states": 85294,
+      "results": {
+        "matched": {
+          "cost": 3.1314937483474266,
+          "violation": 0,
+          "go": 7.655245854944956,
+          "audits": 3.315081253149908,
+          "refreshes": 1.278373006428244
+        },
+        "inside": {
+          "cost": 3.4707467546409396,
+          "violation": 0,
+          "go": 7.586208885899795,
+          "audits": 3.2835168134015182,
+          "refreshes": 1.3597357799382084
+        },
+        "outside": {
+          "cost": 5.512157916060906,
+          "violation": 0.3399087367504991,
+          "go": 7.159131237434922,
+          "audits": 3.1763739919799034,
+          "refreshes": 1.6558956085731864
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 4,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 6,
+      "rootStates": 129,
+      "states": 1307,
+      "results": {
+        "matched": {
+          "cost": 3.237815852765206,
+          "violation": 0,
+          "go": 6.90639142363619,
+          "audits": 3.8163359631665013,
+          "refreshes": 1.2247046549798593
+        },
+        "inside": {
+          "cost": 3.5529668834623,
+          "violation": 0,
+          "go": 6.7470431453817765,
+          "audits": 3.7283837486961384,
+          "refreshes": 1.3095682020745747
+        },
+        "outside": {
+          "cost": 5.302337930447175,
+          "violation": 0.20393187108728392,
+          "go": 6.050514658087519,
+          "audits": 3.430609921257081,
+          "refreshes": 1.5863278657843902
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 4,
+      "mode": "GRID10",
+      "rootMs": 10,
+      "totalMs": 13,
+      "rootStates": 1634,
+      "states": 2014,
+      "results": {
+        "matched": {
+          "cost": 3.330430401071871,
+          "violation": 0,
+          "go": 6.407416752686368,
+          "audits": 4.0102807578156625,
+          "refreshes": 1.249976580820003
+        },
+        "inside": {
+          "cost": 3.6461549779639064,
+          "violation": 0,
+          "go": 6.159040303345846,
+          "audits": 3.9177111921057444,
+          "refreshes": 1.3329594121385397
+        },
+        "outside": {
+          "cost": 5.174284278871213,
+          "violation": 0.09834257269255446,
+          "go": 5.196003789687041,
+          "audits": 3.542419669229321,
+          "refreshes": 1.6084922690287276
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 4,
+      "mode": "GRID20",
+      "rootMs": 39,
+      "totalMs": 42,
+      "rootStates": 5216,
+      "states": 5471,
+      "results": {
+        "matched": {
+          "cost": 3.3191434110481737,
+          "violation": 0,
+          "go": 7.155031329107629,
+          "audits": 3.7049926484543754,
+          "refreshes": 1.6405057044727083
+        },
+        "inside": {
+          "cost": 3.6023774550221566,
+          "violation": 0,
+          "go": 6.997512695569676,
+          "audits": 3.5744966270148657,
+          "refreshes": 1.7179677683729417
+        },
+        "outside": {
+          "cost": 5.283801931378626,
+          "violation": 0.18772675105687747,
+          "go": 6.303013194558243,
+          "audits": 3.2486301579277854,
+          "refreshes": 1.889075284085381
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 4,
+      "mode": "GRID40",
+      "rootMs": 55,
+      "totalMs": 58,
+      "rootStates": 8918,
+      "states": 9275,
+      "results": {
+        "matched": {
+          "cost": 3.144615853259975,
+          "violation": 0,
+          "go": 7.710436480041284,
+          "audits": 3.315081253149908,
+          "refreshes": 1.2809217493233305
+        },
+        "inside": {
+          "cost": 3.481714806255299,
+          "violation": 0,
+          "go": 7.658944849839584,
+          "audits": 3.283516813401518,
+          "refreshes": 1.3635136095252292
+        },
+        "outside": {
+          "cost": 5.5614040610207125,
+          "violation": 0.4003041343022874,
+          "go": 7.344323614344543,
+          "audits": 3.1763739919799034,
+          "refreshes": 1.6618705448463738
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 5,
+      "mode": "EXACT",
+      "rootMs": 405,
+      "totalMs": 405,
+      "rootStates": 85294,
+      "states": 85294,
+      "results": {
+        "matched": {
+          "cost": 2.8454400000240216,
+          "violation": 0,
+          "go": 8,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "inside": {
+          "cost": 3.3270947679065186,
+          "violation": 0,
+          "go": 8,
+          "audits": 0,
+          "refreshes": 2.999999999999999
+        },
+        "outside": {
+          "cost": 5.93126635832078,
+          "violation": 0.5,
+          "go": 8,
+          "audits": 0,
+          "refreshes": 3
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 5,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 4,
+      "rootStates": 129,
+      "states": 917,
+      "results": {
+        "matched": {
+          "cost": 3.1663141054909247,
+          "violation": 0,
+          "go": 6.2913176900916685,
+          "audits": 3,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 3.64005571306387,
+          "violation": 0,
+          "go": 6.062267167977274,
+          "audits": 3,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 5.631336936729059,
+          "violation": 0.25148829470249645,
+          "go": 5.579671025018468,
+          "audits": 3.0000000000000004,
+          "refreshes": 2.0000000000000004
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 5,
+      "mode": "GRID10",
+      "rootMs": 11,
+      "totalMs": 19,
+      "rootStates": 1553,
+      "states": 1921,
+      "results": {
+        "matched": {
+          "cost": 3.249006630365358,
+          "violation": 0,
+          "go": 5.770526196031428,
+          "audits": 5.481179761188622,
+          "refreshes": 1.0951387032271582
+        },
+        "inside": {
+          "cost": 3.8082183580787525,
+          "violation": 0,
+          "go": 5.156943973287416,
+          "audits": 5.1957254466024105,
+          "refreshes": 1.1517706779419223
+        },
+        "outside": {
+          "cost": 5.558954827271687,
+          "violation": 0.18946216883559558,
+          "go": 4.150958688060322,
+          "audits": 4.5816242870112385,
+          "refreshes": 1.2911574972308428
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 5,
+      "mode": "GRID20",
+      "rootMs": 21,
+      "totalMs": 21,
+      "rootStates": 3829,
+      "states": 3829,
+      "results": {
+        "matched": {
+          "cost": 2.975971839221966,
+          "violation": 0,
+          "go": 7,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "inside": {
+          "cost": 3.3616951396420984,
+          "violation": 0,
+          "go": 7,
+          "audits": 0,
+          "refreshes": 2.999999999999999
+        },
+        "outside": {
+          "cost": 5.520995968211271,
+          "violation": 0.375,
+          "go": 7,
+          "audits": 0,
+          "refreshes": 3
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 5,
+      "mode": "GRID40",
+      "rootMs": 48,
+      "totalMs": 48,
+      "rootStates": 8474,
+      "states": 8546,
+      "results": {
+        "matched": {
+          "cost": 2.8454400000240216,
+          "violation": 0,
+          "go": 8,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "inside": {
+          "cost": 3.3270947679065186,
+          "violation": 0,
+          "go": 8,
+          "audits": 0,
+          "refreshes": 2.999999999999999
+        },
+        "outside": {
+          "cost": 5.93126635832078,
+          "violation": 0.5,
+          "go": 8,
+          "audits": 0,
+          "refreshes": 3
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 6,
+      "mode": "EXACT",
+      "rootMs": 114,
+      "totalMs": 114,
+      "rootStates": 32809,
+      "states": 32809,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 6,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 1,
+      "rootStates": 87,
+      "states": 447,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 6,
+      "mode": "GRID10",
+      "rootMs": 13,
+      "totalMs": 14,
+      "rootStates": 2012,
+      "states": 2193,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 6,
+      "mode": "GRID20",
+      "rootMs": 23,
+      "totalMs": 25,
+      "rootStates": 3809,
+      "states": 4027,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 6,
+      "mode": "GRID40",
+      "rootMs": 38,
+      "totalMs": 40,
+      "rootStates": 6771,
+      "states": 7003,
+      "results": {
+        "matched": {
+          "cost": 3.830139193125068,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 3.8301391931250697,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 7,
+      "mode": "EXACT",
+      "rootMs": 174,
+      "totalMs": 175,
+      "rootStates": 41789,
+      "states": 41789,
+      "results": {
+        "matched": {
+          "cost": 4.876887704535841,
+          "violation": 0,
+          "go": 3.9919652336183984,
+          "audits": 3.4699837800082105,
+          "refreshes": 1.7174994016981888
+        },
+        "inside": {
+          "cost": 5.021471925095678,
+          "violation": 0,
+          "go": 3.8712784214425215,
+          "audits": 3.3702436910610154,
+          "refreshes": 1.749302986678418
+        },
+        "outside": {
+          "cost": 5.853039909067271,
+          "violation": 0.40440420179021647,
+          "go": 3.2352336143217317,
+          "audits": 2.8739135102298454,
+          "refreshes": 1.9066764253095003
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 7,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 3,
+      "rootStates": 96,
+      "states": 565,
+      "results": {
+        "matched": {
+          "cost": 4.876887704535841,
+          "violation": 0,
+          "go": 3.9919652336183984,
+          "audits": 3.4699837800082105,
+          "refreshes": 1.7174994016981888
+        },
+        "inside": {
+          "cost": 5.021471925095678,
+          "violation": 0,
+          "go": 3.8712784214425215,
+          "audits": 3.3702436910610154,
+          "refreshes": 1.749302986678418
+        },
+        "outside": {
+          "cost": 5.853039909067271,
+          "violation": 0.40440420179021647,
+          "go": 3.2352336143217317,
+          "audits": 2.8739135102298454,
+          "refreshes": 1.9066764253095003
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 7,
+      "mode": "GRID10",
+      "rootMs": 9,
+      "totalMs": 10,
+      "rootStates": 1699,
+      "states": 1708,
+      "results": {
+        "matched": {
+          "cost": 5.927814183979973,
+          "violation": 0,
+          "go": 3,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "inside": {
+          "cost": 5.954634413361202,
+          "violation": 0,
+          "go": 3,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "outside": {
+          "cost": 6.1319005157985345,
+          "violation": 0.375,
+          "go": 3,
+          "audits": 0,
+          "refreshes": 3
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 7,
+      "mode": "GRID20",
+      "rootMs": 25,
+      "totalMs": 25,
+      "rootStates": 4684,
+      "states": 4693,
+      "results": {
+        "matched": {
+          "cost": 5.927814183979973,
+          "violation": 0,
+          "go": 3,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "inside": {
+          "cost": 5.954634413361202,
+          "violation": 0,
+          "go": 3,
+          "audits": 0,
+          "refreshes": 3
+        },
+        "outside": {
+          "cost": 6.1319005157985345,
+          "violation": 0.375,
+          "go": 3,
+          "audits": 0,
+          "refreshes": 3
+        }
+      }
+    },
+    {
+      "H": 8,
+      "B": 9,
+      "family": 7,
+      "mode": "GRID40",
+      "rootMs": 41,
+      "totalMs": 42,
+      "rootStates": 9193,
+      "states": 9357,
+      "results": {
+        "matched": {
+          "cost": 5.3134557991787625,
+          "violation": 0,
+          "go": 3.3841151304839854,
+          "audits": 2.0945961196141076,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 5.407981171459051,
+          "violation": 0,
+          "go": 3.296846327336007,
+          "audits": 2.0379746107859105,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 5.965437925069129,
+          "violation": 0.35096619266330875,
+          "go": 2.80772954130647,
+          "audits": 1.7066748427196314,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 0,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 7,
+      "rootStates": 100,
+      "states": 1868,
+      "results": {
+        "matched": {
+          "cost": 3.663135309220454,
+          "violation": 0,
+          "go": 4.401533742134038,
+          "audits": 3.0307605267899564,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.812690630020867,
+          "violation": 0,
+          "go": 4.159792325310253,
+          "audits": 2.941374828726414,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 4.438259975291874,
+          "violation": 0.14038052100938433,
+          "go": 2.2931349806213137,
+          "audits": 2.1353960373729635,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID10",
+      "rootMs": 6,
+      "totalMs": 8,
+      "rootStates": 1343,
+      "states": 1719,
+      "results": {
+        "matched": {
+          "cost": 3.9040420499582504,
+          "violation": 0,
+          "go": 2.2007668710670187,
+          "audits": 3.0307605267899564,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.9575326465093634,
+          "violation": 0,
+          "go": 2.0798961626551264,
+          "audits": 2.941374828726414,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 4.1874709856162005,
+          "violation": 0.044833230150162856,
+          "go": 1.1465674903106573,
+          "audits": 2.1353960373729635,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID20",
+      "rootMs": 19,
+      "totalMs": 25,
+      "rootStates": 4330,
+      "states": 5370,
+      "results": {
+        "matched": {
+          "cost": 3.7595390295207842,
+          "violation": 0,
+          "go": 3.371467688755669,
+          "audits": 3.1349524630117753,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.843747917228887,
+          "violation": 0,
+          "go": 3.2213304724205334,
+          "audits": 3.069958863031051,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 4.242230081994627,
+          "violation": 0.06551623856231588,
+          "go": 1.7464582683326744,
+          "audits": 2.262703162525088,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 0,
+      "mode": "GRID40",
+      "rootMs": 49,
+      "totalMs": 60,
+      "rootStates": 10680,
+      "states": 12561,
+      "results": {
+        "matched": {
+          "cost": 3.7574365005509938,
+          "violation": 0,
+          "go": 3.589877096687909,
+          "audits": 3.4471623734610137,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 3.85073568079363,
+          "violation": 0,
+          "go": 3.4237127901118796,
+          "audits": 3.398256685806766,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 4.303855938267905,
+          "violation": 0.07529952949623148,
+          "go": 1.8638577595396617,
+          "audits": 2.693620086497539,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 1,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 3,
+      "rootStates": 103,
+      "states": 1000,
+      "results": {
+        "matched": {
+          "cost": 4.370685096323181,
+          "violation": 0,
+          "go": 9.159395063380318,
+          "audits": 2.9151192223885056,
+          "refreshes": 0.9999999999999998
+        },
+        "inside": {
+          "cost": 4.648884746803902,
+          "violation": 0,
+          "go": 8.713009951271056,
+          "audits": 2.8882609963323778,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 6.04425294733132,
+          "violation": 0.29905043641572976,
+          "go": 7.350898738000186,
+          "audits": 2.76229350101143,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID10",
+      "rootMs": 10,
+      "totalMs": 12,
+      "rootStates": 1724,
+      "states": 2220,
+      "results": {
+        "matched": {
+          "cost": 4.5094256613417905,
+          "violation": 0,
+          "go": 8.378588865225721,
+          "audits": 3.5609031759372733,
+          "refreshes": 0.6268848668974735
+        },
+        "inside": {
+          "cost": 4.820698364287917,
+          "violation": 0,
+          "go": 7.913840043987803,
+          "audits": 3.37921936759765,
+          "refreshes": 0.705724047203183
+        },
+        "outside": {
+          "cost": 6.114132093449227,
+          "violation": 0.2322628607828512,
+          "go": 6.688171854578363,
+          "audits": 2.9411724173415545,
+          "refreshes": 0.877237222464454
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID20",
+      "rootMs": 23,
+      "totalMs": 31,
+      "rootStates": 4709,
+      "states": 5921,
+      "results": {
+        "matched": {
+          "cost": 4.258638364881407,
+          "violation": 0,
+          "go": 9.501165224937559,
+          "audits": 2.9001309839468394,
+          "refreshes": 0.9999999999999998
+        },
+        "inside": {
+          "cost": 4.517214638700459,
+          "violation": 0,
+          "go": 9.11011505023708,
+          "audits": 2.871472664391959,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 5.980146632748688,
+          "violation": 0.3996240450869393,
+          "go": 7.795488541043268,
+          "audits": 2.725613741618542,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 1,
+      "mode": "GRID40",
+      "rootMs": 58,
+      "totalMs": 73,
+      "rootStates": 12122,
+      "states": 14797,
+      "results": {
+        "matched": {
+          "cost": 4.252269055619821,
+          "violation": 0,
+          "go": 9.507610992337554,
+          "audits": 2.9018026373843258,
+          "refreshes": 0.9999999999999998
+        },
+        "inside": {
+          "cost": 4.508202430848029,
+          "violation": 0,
+          "go": 9.118285688744567,
+          "audits": 2.8736243223468816,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 5.945658897024953,
+          "violation": 0.40136326638271186,
+          "go": 7.816359196592542,
+          "audits": 2.7316066845605316,
+          "refreshes": 0.9999999999999998
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 2,
+      "mode": "MPC3",
+      "rootMs": 1,
+      "totalMs": 5,
+      "rootStates": 103,
+      "states": 1162,
+      "results": {
+        "matched": {
+          "cost": 6.469811649068038,
+          "violation": 0,
+          "go": 4.579253365205737,
+          "audits": 3.7615863299797594,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 7.016438578883412,
+          "violation": 0,
+          "go": 4.222154566397791,
+          "audits": 3.6074240628375196,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 8.420047040238302,
+          "violation": 0.1709038131691671,
+          "go": 3.311801282942024,
+          "audits": 3.170285463486302,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID10",
+      "rootMs": 8,
+      "totalMs": 9,
+      "rootStates": 1777,
+      "states": 2053,
+      "results": {
+        "matched": {
+          "cost": 7.202832231617128,
+          "violation": 0,
+          "go": 2.9653895513496047,
+          "audits": 2.4464611435107666,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 7.422094893267292,
+          "violation": 0,
+          "go": 2.780054542067262,
+          "audits": 2.3434049697631645,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 8.15722759185833,
+          "violation": 0.04586632457337916,
+          "go": 2.1635327655939474,
+          "audits": 1.966766721436283,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID20",
+      "rootMs": 22,
+      "totalMs": 27,
+      "rootStates": 4404,
+      "states": 5428,
+      "results": {
+        "matched": {
+          "cost": 6.726705609766815,
+          "violation": 0,
+          "go": 3.895702116166344,
+          "audits": 3.810703580160488,
+          "refreshes": 0.5146012941931226
+        },
+        "inside": {
+          "cost": 7.156466323001695,
+          "violation": 0,
+          "go": 3.585893041112251,
+          "audits": 3.6629085257621012,
+          "refreshes": 0.5266055228894726
+        },
+        "outside": {
+          "cost": 8.343574498236729,
+          "violation": 0.15265592785959498,
+          "go": 2.720327403660985,
+          "audits": 3.195352539657676,
+          "refreshes": 0.6334547804781926
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 2,
+      "mode": "GRID40",
+      "rootMs": 66,
+      "totalMs": 68,
+      "rootStates": 13527,
+      "states": 13899,
+      "results": {
+        "matched": {
+          "cost": 6.682850452742327,
+          "violation": 0,
+          "go": 4.345951210928941,
+          "audits": 2.3272415712921535,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 7.146205429436423,
+          "violation": 0,
+          "go": 4.039452070074169,
+          "audits": 2.195562481897824,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 8.44464845893105,
+          "violation": 0.187341009026784,
+          "go": 3.248092108321408,
+          "audits": 1.824378845120235,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 3,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 5,
+      "rootStates": 103,
+      "states": 1163,
+      "results": {
+        "matched": {
+          "cost": 2.8564764510796743,
+          "violation": 0,
+          "go": 4.694632699965706,
+          "audits": 3.9063519892030074,
+          "refreshes": 0.6505984633359961
+        },
+        "inside": {
+          "cost": 3.03496124745535,
+          "violation": 0,
+          "go": 4.2525673704750435,
+          "audits": 3.758632012772143,
+          "refreshes": 0.69311765124583
+        },
+        "outside": {
+          "cost": 3.702802843384179,
+          "violation": 0.04668263348080642,
+          "go": 3.288958561468442,
+          "audits": 3.4696858725087822,
+          "refreshes": 0.7674756089888072
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID10",
+      "rootMs": 10,
+      "totalMs": 11,
+      "rootStates": 2131,
+      "states": 2368,
+      "results": {
+        "matched": {
+          "cost": 2.8839876078848836,
+          "violation": 0,
+          "go": 4.682451156594529,
+          "audits": 2.5999089208751025,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 3.040633920585953,
+          "violation": 0,
+          "go": 4.181860621570089,
+          "audits": 2.5403166057379694,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 3.641608262927304,
+          "violation": 0.03959830408087672,
+          "go": 2.9666194485800976,
+          "audits": 2.3690373413106287,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID20",
+      "rootMs": 25,
+      "totalMs": 34,
+      "rootStates": 4934,
+      "states": 6153,
+      "results": {
+        "matched": {
+          "cost": 2.8375315353352115,
+          "violation": 0,
+          "go": 4.707326549587662,
+          "audits": 3.756676964349637,
+          "refreshes": 0.5013992893973677
+        },
+        "inside": {
+          "cost": 3.0307181827860967,
+          "violation": 0,
+          "go": 4.06153555662189,
+          "audits": 3.5928519054618118,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 3.6694214620565306,
+          "violation": 0.03679536346226675,
+          "go": 2.722950348256313,
+          "audits": 3.23835683763168,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 3,
+      "mode": "GRID40",
+      "rootMs": 91,
+      "totalMs": 97,
+      "rootStates": 16417,
+      "states": 17368,
+      "results": {
+        "matched": {
+          "cost": 2.8378768499140827,
+          "violation": 0,
+          "go": 4.979513485390756,
+          "audits": 3.850396433192706,
+          "refreshes": 0.5013992893973678
+        },
+        "inside": {
+          "cost": 3.0438211621574687,
+          "violation": 0,
+          "go": 4.382434616986125,
+          "audits": 3.7276408090951865,
+          "refreshes": 0.5127578599533201
+        },
+        "outside": {
+          "cost": 3.7358121449817667,
+          "violation": 0.05902972556210909,
+          "go": 3.1095179192840385,
+          "audits": 3.4494327694033005,
+          "refreshes": 0.5145877527054835
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 4,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 3,
+      "rootStates": 103,
+      "states": 769,
+      "results": {
+        "matched": {
+          "cost": 5.961059521706261,
+          "violation": 0,
+          "go": 6.084648555796747,
+          "audits": 2.80824795328745,
+          "refreshes": 0.9999999999999999
+        },
+        "inside": {
+          "cost": 6.253397178768605,
+          "violation": 0,
+          "go": 5.791544769748189,
+          "audits": 2.784951814735705,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 7.665151346895197,
+          "violation": 0.1132021528615408,
+          "go": 4.622342347048442,
+          "audits": 2.667069438468275,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID10",
+      "rootMs": 10,
+      "totalMs": 14,
+      "rootStates": 1999,
+      "states": 2556,
+      "results": {
+        "matched": {
+          "cost": 6.152655606114016,
+          "violation": 0,
+          "go": 4.969681201088943,
+          "audits": 3.218717474626389,
+          "refreshes": 0.7985009862510388
+        },
+        "inside": {
+          "cost": 6.4539945476789935,
+          "violation": 0,
+          "go": 4.645494094356164,
+          "audits": 3.0995517881322496,
+          "refreshes": 0.834583281827596
+        },
+        "outside": {
+          "cost": 7.620670768070414,
+          "violation": 0.08219904913307349,
+          "go": 3.64354703061303,
+          "audits": 2.7432523219887783,
+          "refreshes": 0.9393660982851193
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID20",
+      "rootMs": 42,
+      "totalMs": 45,
+      "rootStates": 7215,
+      "states": 7599,
+      "results": {
+        "matched": {
+          "cost": 6.0338220343556905,
+          "violation": 0,
+          "go": 5.606875277558595,
+          "audits": 3.2376081505679757,
+          "refreshes": 0.8011747460252953
+        },
+        "inside": {
+          "cost": 6.358917151208819,
+          "violation": 0,
+          "go": 5.278392690445907,
+          "audits": 3.118485518073542,
+          "refreshes": 0.8383430858925685
+        },
+        "outside": {
+          "cost": 7.70600043908039,
+          "violation": 0.09470090538146049,
+          "go": 4.133300530037885,
+          "audits": 2.7751350116111886,
+          "refreshes": 0.9447560011840224
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 4,
+      "mode": "GRID40",
+      "rootMs": 87,
+      "totalMs": 90,
+      "rootStates": 14923,
+      "states": 15373,
+      "results": {
+        "matched": {
+          "cost": 5.703719853992522,
+          "violation": 0,
+          "go": 7.472748593186969,
+          "audits": 2.775773074518526,
+          "refreshes": 0.9999999999999999
+        },
+        "inside": {
+          "cost": 6.08293912443306,
+          "violation": 0,
+          "go": 7.188434507415208,
+          "audits": 2.754489268092612,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 7.960256344876084,
+          "violation": 0.24910475677901758,
+          "go": 5.915979709892083,
+          "audits": 2.635739930291579,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 5,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 2,
+      "rootStates": 103,
+      "states": 642,
+      "results": {
+        "matched": {
+          "cost": 6.341659282875981,
+          "violation": 0,
+          "go": 4.975503667996795,
+          "audits": 2.95380327404881,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 6.79460033500252,
+          "violation": 0,
+          "go": 4.65875254130284,
+          "audits": 2.929502314907295,
+          "refreshes": 0.9999999999999999
+        },
+        "outside": {
+          "cost": 8.31183939922621,
+          "violation": 0.14513318192791066,
+          "go": 4.070236204996801,
+          "audits": 2.8725328370790937,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID10",
+      "rootMs": 8,
+      "totalMs": 11,
+      "rootStates": 1979,
+      "states": 2567,
+      "results": {
+        "matched": {
+          "cost": 6.605796204418201,
+          "violation": 0,
+          "go": 3.8967180229727463,
+          "audits": 4.253483113489669,
+          "refreshes": 0.4709372829723014
+        },
+        "inside": {
+          "cost": 6.980315291468593,
+          "violation": 0,
+          "go": 3.478854240432094,
+          "audits": 3.898221018586468,
+          "refreshes": 0.5752180694075983
+        },
+        "outside": {
+          "cost": 8.029451008029726,
+          "violation": 0.06625461375722153,
+          "go": 2.875143056397982,
+          "audits": 3.3893524703100537,
+          "refreshes": 0.7359838511666088
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID20",
+      "rootMs": 27,
+      "totalMs": 27,
+      "rootStates": 5356,
+      "states": 5377,
+      "results": {
+        "matched": {
+          "cost": 6.34271007095576,
+          "violation": 0,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 6.594718826983634,
+          "violation": 0,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 1.9999999999999996
+        },
+        "outside": {
+          "cost": 7.9624749556848515,
+          "violation": 0.16666666666666666,
+          "go": 5,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 5,
+      "mode": "GRID40",
+      "rootMs": 77,
+      "totalMs": 80,
+      "rootStates": 15504,
+      "states": 15780,
+      "results": {
+        "matched": {
+          "cost": 6.1683395497882865,
+          "violation": 0,
+          "go": 5.728616648824092,
+          "audits": 2.934494845134426,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 6.671838600972741,
+          "violation": 0,
+          "go": 5.383878447769575,
+          "audits": 2.899634755601394,
+          "refreshes": 0.9999999999999999
+        },
+        "outside": {
+          "cost": 8.449716962965862,
+          "violation": 0.16027618374082264,
+          "go": 4.746374339458184,
+          "audits": 2.8173475622138224,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 6,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 2,
+      "rootStates": 76,
+      "states": 558,
+      "results": {
+        "matched": {
+          "cost": 5.745208789687603,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID10",
+      "rootMs": 9,
+      "totalMs": 10,
+      "rootStates": 2341,
+      "states": 2699,
+      "results": {
+        "matched": {
+          "cost": 5.745208789687603,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID20",
+      "rootMs": 24,
+      "totalMs": 26,
+      "rootStates": 5686,
+      "states": 6208,
+      "results": {
+        "matched": {
+          "cost": 5.745208789687603,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 6,
+      "mode": "GRID40",
+      "rootMs": 51,
+      "totalMs": 55,
+      "rootStates": 11822,
+      "states": 12626,
+      "results": {
+        "matched": {
+          "cost": 5.745208789687603,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "inside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        },
+        "outside": {
+          "cost": 5.745208789687605,
+          "violation": 0,
+          "go": 0,
+          "audits": 0,
+          "refreshes": 0
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 7,
+      "mode": "MPC3",
+      "rootMs": 0,
+      "totalMs": 2,
+      "rootStates": 79,
+      "states": 556,
+      "results": {
+        "matched": {
+          "cost": 8.619143693875802,
+          "violation": 0,
+          "go": 2.368428464542943,
+          "audits": 2.0859278662411316,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 8.705474403059428,
+          "violation": 0,
+          "go": 2.2787382890439742,
+          "audits": 2.0280412757223925,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 9.190499263116585,
+          "violation": 0.1490998328612285,
+          "go": 1.789197994334742,
+          "audits": 1.6958744196442423,
+          "refreshes": 1
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID10",
+      "rootMs": 8,
+      "totalMs": 8,
+      "rootStates": 1793,
+      "states": 1825,
+      "results": {
+        "matched": {
+          "cost": 9.229239266302736,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 9.24924381396582,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 9.357474043400458,
+          "violation": 0.16666666666666666,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID20",
+      "rootMs": 36,
+      "totalMs": 36,
+      "rootStates": 6362,
+      "states": 6385,
+      "results": {
+        "matched": {
+          "cost": 9.229239266302736,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "inside": {
+          "cost": 9.24924381396582,
+          "violation": 0,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        },
+        "outside": {
+          "cost": 9.357474043400458,
+          "violation": 0.16666666666666666,
+          "go": 2,
+          "audits": 0,
+          "refreshes": 2
+        }
+      }
+    },
+    {
+      "H": 12,
+      "B": 6,
+      "family": 7,
+      "mode": "GRID40",
+      "rootMs": 82,
+      "totalMs": 83,
+      "rootStates": 17200,
+      "states": 17520,
+      "results": {
+        "matched": {
+          "cost": 9.008513615738696,
+          "violation": 0,
+          "go": 1.6556193405682635,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "inside": {
+          "cost": 9.046655253877528,
+          "violation": 0,
+          "go": 1.630481770760281,
+          "audits": 1,
+          "refreshes": 1
+        },
+        "outside": {
+          "cost": 9.263954424346982,
+          "violation": 0.12332825905566308,
+          "go": 1.479939108667957,
+          "audits": 1,
+          "refreshes": 1
+        }
+      }
+    }
+  ],
+  "limits": [
+    "development only; fresh eight paired families",
+    "uniform grids round nominal to nearest, lower down and upper up in planner; exact interval maintained at runtime and exact guard checked",
+    "timings Date.now wall clock single run, not controlled hardware benchmark; state counts not latency",
+    "exact omitted H12 by design; no optimality claim there",
+    "fixed synthetic uncertainty box; no protection outside box; no INTACT or TPUT integration"
+  ]
+}
