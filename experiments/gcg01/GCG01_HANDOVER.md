@@ -20,3 +20,7 @@ Executed horizon/budget sweep, [report](g34/G34C5F1A_CLASSICAL_LIMITS_REPORT.md)
 
 ## G3.4c.5f.1b — application and novelty checkpoint
 Executed coupled allocation pilot, [report](g34/G34C5F1B_COUPLED_ALLOCATION_REPORT.md), [figure](explain/g34c5f1b_coupled_allocation.svg). Classical beam/greedy strong; exact MILP reformulation identified, not run. [Application and prior-art checkpoint](explain/GCG01_APPLICATION_NOVELTY_CHECK_FR.md): known problems, novelty unestablished. Next gate: realistic decision contract, strong classical MILP and targeted prior-art gap; stop/rework if no credible benefit. Do not launch ML merely to fulfill roadmap. H1–H4 unconfirmed.
+
+## Maintainer direction — REWORK & CONTINUE without relevance gate
+2026-12-16: user explicitly removes relevance as a blocking prerequisite. Continue exploration; report negative results and relevance/novelty uncertainties without imposing a stop gate on that basis. This supersedes relevance-gate language above; scientific validation boundaries still apply.
+G3.4c.5f.1c executed: [MILP report](g34/G34C5F1C_MILP_REPORT.md), [figure](explain/g34c5f1c_milp_comparison.svg). 30/30 optimal static instances up to N96. Next 5f.2 controlled decision-learning comparison protocol, no presumption of ML superiority. No G4 or merge.
