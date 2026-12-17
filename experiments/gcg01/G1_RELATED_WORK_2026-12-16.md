@@ -37,3 +37,34 @@ Phase A (current): oracle-supervised root policy on identical model/goal/horizon
 
 ## Gate
 G1 targeted development review complete; publication-grade systematic review, formal novelty adjudication, independent reviewer and actual upstream INTACT reproduction pending. GCG-H1–H4 remain NONE/UNTESTED as new empirical claims. S0.3 model-derived sensitivity is exploratory diagnostic only. Proceed to CPU baseline pilot, without changing frozen ED-POMDP or Geometry-MMALS claims.
+
+
+## Bibliographic addendum — 2026-12-17 — Puterman & Chan (2026)
+
+Martin L. Puterman and Timothy C. Y. Chan, *Markov Decision Processes and Reinforcement Learning*, Cambridge University Press, 2026. Online publication 2026-11-06, print 2026-12-10. DOI https://doi.org/10.1017/9781009093118.
+
+Access (checked 2026-12-17):
+- Author's prepublication access and terms: https://sites.google.com/view/martin-puterman/new-book
+- Authors' chapter repository: https://github.com/martyput/MDP_book
+- Co-author's university page: https://chan.mie.utoronto.ca/book/
+- Publisher's table of contents: https://www.cambridge.org/core/books/markov-decision-processes-and-reinforcement-learning/8246CDE4981501A5DE26A8FC608B0C5F
+
+Prepublication downloads are for personal use only; authors expressly prohibit redistribution, resale and use in derivative works. Store links, citations and independently authored scientific notes only; no third-party PDFs, copied figures, substantial text, or reused code without separate permission. Cite final edition and mark prepublication version when consulted.
+
+Review status: publisher chapter abstracts and contents checked, not full-text or proof-level review. Section/theorem numbers and exact preprint/print correspondence remain to be verified. The following is an original proposed exploitation map, not author claims or a new experimental result.
+
+| Chapter / source | Candidate topic | Target and concrete follow-up |
+|---|---|---|
+| 2, MDP fundamentals; 4–5 finite/discounted horizons | state/action/reward conventions, Bellman recursion, exact policy/value references | S0.3 oracle protocol and historical A: audit terminal vs cumulative cost, sign convention, horizon, stopping and exact continuation; check assumptions before comparing MPC/learned ordering. |
+| 8, pp.396–470, https://doi.org/10.1017/9781009093118.009 | information state, Bayesian update, exact finite-horizon piecewise-linear convex reward value and approximate POMDP solutions | GO-ED-POMDP and G34C5C/D meta-POMDP; historical B, S-D/E: belief oracle, action-conditioned updates, compare decision boundaries and policy regret. With cost minimization sign/curvature reverses under equivalent assumptions; belief-dependent guards may invalidate classical piecewise-linear structure. Check rather than assume. |
+| 9, pp.477–540, https://doi.org/10.1017/9781009093118.010 | value approximation, least-squares methods, approximate linear programming | historical A/B and S-D/E: compare matched-capacity value/advantage regression, classical feature baselines, approximate dynamic programming, held-out goals and loss shifts; evaluate Bellman residual and actual decision loss, not reconstruction alone. |
+| 10, pp.541–652, https://doi.org/10.1017/9781009093118.011 | tabular Monte Carlo, TD, Q-learning, SARSA | independent simulator/reference checks for GCG and GO-ED-POMDP when learning unknown dynamics is relevant; preserve known-model exact reference; compare exploration, variance, cost and separate seeds. |
+| 11, pp.653–732, https://doi.org/10.1017/9781009093118.012 | simulation with function approximation, Q-learning, policy gradient, actor-critic; brief MCTS discussion | INTACT comparison and MMALS goal-adaptive control/TPUT only where applicable; compare learned policy against value-based planner with matched information, online/offline compute accounting and explicit guard/fallback. No forced integration. |
+| 8–9, conditional relevance to S-F | decision margin / approximate value sensitivity to a compressed information state | Investigate connection between spectral truncation, observation acquisition, reconstruction error and regret. Book is not established as a graph sampling or spectral geometry reference: separate primary literature needed. |
+
+### Reading / implementation gates
+- PC26-R1 (priority 1): chapter 8; record exact section/theorem, assumptions, sign conventions, applicability to evidence-quality uncertainty, action-dependent observations and admissibility. Compare to Kaelbling et al. and approximate information states already cited.
+- PC26-R2 (priority 1): chapter 9 and chapters 4–5; identify suitable classical approximators/bounds and matched baselines for S-D/E and A; distinguish root tests from full rollouts.
+- PC26-R3 (priority 2): chapters 10–11; select learning baseline only if research question requires learning unknown dynamics or policies. No automatic architectural changes.
+- PC26-R4 (priority 2): S-F connection is an open cross-domain hypothesis; retain sampling vs truncation vs noise separation and use dedicated spectral sampling references.
+- For each item record exact citation, version, assumptions, independent derivation or implementation, experiment ID, and outcome (STOP/REWORK/CONTINUE). All currently READING_PENDING; no new claim, no G4, no changes to frozen evidence or ED-POMDP claim registry. This textbook supports baseline discipline, not proof of GCG novelty.
