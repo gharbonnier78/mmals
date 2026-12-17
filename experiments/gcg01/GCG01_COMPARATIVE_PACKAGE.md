@@ -34,3 +34,6 @@ A/B source verified byte-identical to executed local Python: Git blob f2da700cce
 
 ### Supplemental campaign — 2026-12-17
 [Supplement report](g34/G34C5F3D_4D_SPECTRAL_SUPPLEMENT_REPORT.md), [spectral source](g34/spectral_transfer_supplement.py), [rework generator](g34/extend_rework.py), [figure](explain/gcg01_spectral_supplement.svg). Distinct from primary 5f.3d/4d/S1. Adds independent constrained SLSQP check, matched nuisance intervention, root relaxed bounds, random pair and zero-cross-regret contraction controls. Exact raw ZIP in conversation; full raw GitHub transfer pending. Preserve all prior evidence.
+
+## 2026-12-17 — E1/E2 and expanded action catalogue
+[Source](g34/spectral_factorial.py), [report](g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md), [figure](explain/gcg01_e2_geometry_factorial.svg). A: action-descriptor kernel ridge, 3/7/11 nonterminal actions, same exact verifier, LOWER/MPC1/MPC2/FULL controls. E: five PSD kernel target geometries, same observable history encoder and common decoder, DIRECT vs VERIFY1, raw/belief/context controls, 2/6 dimensions. E1 easy MPC1 ceiling; E2 fresh horizon/budget rework. Exact source verified, local ZIP with all raw records and E2 transformation (GitHub transfer of transformation and raw results incomplete). Prior tools retained, no mandatory integration.
