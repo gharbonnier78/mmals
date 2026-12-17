@@ -1,0 +1,30 @@
+{
+  "archive": "GCG01_REPRO_EVIDENCE_2026-12-17.zip",
+  "sha256": "44e7ea2e6d844802a1283aca609033eded99ee092d9d70decc2fc8292c07a838",
+  "original_members": 7,
+  "transfer_status": "NOT_UPLOADED",
+  "missing_original": "GCG01_2026-12-17_spectral_and_rework.zip",
+  "missing_expected_sha256": "3f8d455f495e9ccb5e6f02c9e435a59f2802a50b3c5816e40ee0e3e5d8e3da52",
+  "replay_evidence": [
+    {
+      "name": "replay_01.json",
+      "sha256": "acc1d13f65b35bf93ce385de58018772d4956a0511af5d4003bd1cff808e8431"
+    },
+    {
+      "name": "replay_02.json",
+      "sha256": "60d527653a3fc45a601af177776a7979b82e3a91844904c00c4d6312219f0acc"
+    },
+    {
+      "name": "replay_03.json",
+      "sha256": "32fd007c1fe5eee0529628be40ca692c18cba4cecb8672ba5743b8037f595bb0"
+    },
+    {
+      "name": "replay_04.json",
+      "sha256": "c336743b1790134b33ca5d47264802d57799349031994a0a4e31960b57047776"
+    },
+    {
+      "name": "replay_archive.py",
+      "sha256": "c1562ed91ed79e6fc8c79c3c240a11a822ba4b7c8bfb7adf33ffe04c32b595ee"
+    }
+  ]
+}
