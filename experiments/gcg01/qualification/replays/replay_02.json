@@ -1,0 +1,97 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": [
+    {
+      "archive": "GCG01_E1_parallel_2026-12-17.zip",
+      "scripts": [
+        {
+          "script": "spectral_factorial.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "A complete 648\nE complete 25200\n"
+        },
+        {
+          "script": "rework_e.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "E_REWORK 25200\n"
+        }
+      ],
+      "files": {
+        "A_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 648,
+              "replay": 648,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "E_rework_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 25200,
+              "replay": 25200,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "spectra": {
+              "original": 25,
+              "replay": 25,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "E_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 25200,
+              "replay": 25200,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "spectra": {
+              "original": 25,
+              "replay": 25,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        }
+      },
+      "sha256": "4b02995242cd2422496ef9d84ff19461b30889d170cec784f5b1d453709746ca",
+      "status": "PASS",
+      "elapsed_s": 13.229733773999897
+    }
+  ]
+}

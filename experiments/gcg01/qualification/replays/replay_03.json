@@ -1,0 +1,102 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": [
+    {
+      "archive": "GCG01_AEF_2026-12-17.zip",
+      "scripts": [
+        {
+          "script": "aef_next.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "E 11520\nA 432\nF 2880\n"
+        },
+        {
+          "script": "f_projection_control.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "397812\n  },\n  {\n    \"k\": 64,\n    \"noisy\": true,\n    \"rmse\": 0.025540272284935717,\n    \"regret\": 0.0841796875,\n    \"recall\": 0.9513004219863034\n  },\n  {\n    \"k\": 128,\n    \"noisy\": false,\n    \"rmse\": 4.474954698508773e-15,\n    \"regret\": 0.0,\n    \"recall\": 1.0\n  },\n  {\n    \"k\": 128,\n    \"noisy\": true,\n    \"rmse\": 0.03482005559159553,\n    \"regret\": 0.0970703125,\n    \"recall\": 0.9308162189006804\n  }\n]\n"
+        }
+      ],
+      "files": {
+        "A_next.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 432,
+              "replay": 432,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "E_next.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 11520,
+              "replay": 11520,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "spectra": {
+              "original": 15,
+              "replay": 15,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "F_next.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 2880,
+              "replay": 2880,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "F_projection_control.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 400,
+              "replay": 400,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        }
+      },
+      "sha256": "9a1cfb5a67556dfd3a4d5610e7ddc82d51ee0f75668ca7c3fe2a7462c4decd4c",
+      "status": "PASS",
+      "elapsed_s": 10.878333999000006
+    }
+  ]
+}

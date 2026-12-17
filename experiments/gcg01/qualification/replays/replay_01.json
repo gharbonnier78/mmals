@@ -1,0 +1,158 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": [
+    {
+      "archive": "GCG01_5f_parallel_pilots.zip",
+      "scripts": [
+        {
+          "script": "parallel_pilots.py",
+          "exit": 0,
+          "stderr_tail": "/opt/pyvenv/lib/python3.13/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (30) reached and the optimization hasn't converged yet.\n  warnings.warn(\n",
+          "stdout_tail": "AW\", \"loss\": 0.9969062483501364, \"regret\": 0.11024931608362033, \"go\": 0.1566649048041419}, {\"mode\": \"PRED\", \"loss\": 1.0393872409769058, \"regret\": 0.15273030871039012, \"go\": 0.0777425966186993}, {\"mode\": \"Q\", \"loss\": 0.990068670653769, \"regret\": 0.10341173838725326, \"go\": 0.15827558510965314}, {\"mode\": \"JOINT\", \"loss\": 0.9809676153837378, \"regret\": 0.09431068311722157, \"go\": 0.17817331430416117}]}\n"
+        }
+      ],
+      "files": {
+        "5f_parallel_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 160,
+              "replay": 160,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_parallel_B.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 750,
+              "replay": 750,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        }
+      },
+      "sha256": "76e98291111236ba8c7946a32d7d4e9ac47ca2fcb7d1f182114292d2ec8d6157",
+      "status": "PASS",
+      "elapsed_s": 18.187659289999942
+    },
+    {
+      "archive": "GCG01_5f_rework_parallel.zip",
+      "scripts": [
+        {
+          "script": "rework_parallel.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "862}, {\"mode\": \"Q\", \"group\": \"targeted\", \"n\": 120, \"distinct\": 0.6916666666666667, \"both_optimal\": 0.375, \"distance\": 0.5582287090520064}, {\"mode\": \"JOINT\", \"group\": \"natural\", \"n\": 120, \"distinct\": 0.45, \"both_optimal\": 0.225, \"distance\": 0.40820614993572235}, {\"mode\": \"JOINT\", \"group\": \"targeted\", \"n\": 120, \"distinct\": 0.4, \"both_optimal\": 0.15833333333333333, \"distance\": 0.40311707767347493}]}\n"
+        }
+      ],
+      "files": {
+        "5f_rework_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 720,
+              "replay": 720,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_rework_B.json": {
+          "status": "FAIL",
+          "fields": {
+            "records": {
+              "original": 3240,
+              "replay": 3240,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "pairs": {
+              "original": 1500,
+              "replay": 1500,
+              "status": "FAIL",
+              "field_mismatches": 1019,
+              "max_absolute_numeric_difference": 5.960464477539062e-07,
+              "examples": [
+                {
+                  "row": 300,
+                  "field": "distance",
+                  "original": 0.5457982420921326,
+                  "replay": 0.5457981824874878
+                },
+                {
+                  "row": 301,
+                  "field": "distance",
+                  "original": 0.6003984212875366,
+                  "replay": 0.6003984808921814
+                },
+                {
+                  "row": 302,
+                  "field": "distance",
+                  "original": 0.6308597922325134,
+                  "replay": 0.6308599710464478
+                },
+                {
+                  "row": 303,
+                  "field": "distance",
+                  "original": 0.8164242506027222,
+                  "replay": 0.8164243102073669
+                },
+                {
+                  "row": 304,
+                  "field": "distance",
+                  "original": 0.7268051505088806,
+                  "replay": 0.7268052697181702
+                },
+                {
+                  "row": 305,
+                  "field": "distance",
+                  "original": 0.6567910313606262,
+                  "replay": 0.6567912101745605
+                },
+                {
+                  "row": 306,
+                  "field": "distance",
+                  "original": 0.5648794770240784,
+                  "replay": 0.5648795962333679
+                },
+                {
+                  "row": 307,
+                  "field": "distance",
+                  "original": 0.6718482375144958,
+                  "replay": 0.6718483567237854
+                },
+                {
+                  "row": 309,
+                  "field": "distance",
+                  "original": 0.7507383823394775,
+                  "replay": 0.7507385611534119
+                },
+                {
+                  "row": 310,
+                  "field": "distance",
+                  "original": 0.5450761914253235,
+                  "replay": 0.5450765490531921
+                }
+              ]
+            }
+          }
+        }
+      },
+      "sha256": "e37c07aadbefb85c1a173e19520f81adb31dbfddfbedea6ae6ad2ac8891cd401",
+      "status": "FAIL",
+      "elapsed_s": 28.45657557800007
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "source_snapshot": "246565a5ae81b76659c180559c21d856e1398221",
+  "scope": "Original accessible local raw bundles, not full repository or all historical evidence",
+  "missing_original_archive": "GCG01_2026-12-17_spectral_and_rework.zip (not available in this mounted conversation; do not substitute supplemental run)",
+  "files": [
+    {
+      "name": "GCG01_2026-12-17_supplement.zip",
+      "size": 212688,
+      "sha256": "3d3bfffbf55da6d0e6b570997a54495cd551b91bf79e4f589637d9b7f6ce3c86"
+    },
+    {
+      "name": "GCG01_5f_parallel_pilots.zip",
+      "size": 21055,
+      "sha256": "76e98291111236ba8c7946a32d7d4e9ac47ca2fcb7d1f182114292d2ec8d6157"
+    },
+    {
+      "name": "GCG01_5f_rework2_parallel.zip",
+      "size": 116029,
+      "sha256": "7ca144d822ad3bf0653928f272b702b498abb2c497611e5d29aaa6fc7f68e6c0"
+    },
+    {
+      "name": "GCG01_5f_rework_parallel.zip",
+      "size": 85126,
+      "sha256": "e37c07aadbefb85c1a173e19520f81adb31dbfddfbedea6ae6ad2ac8891cd401"
+    },
+    {
+      "name": "GCG01_AEF_2026-12-17.zip",
+      "size": 157673,
+      "sha256": "9a1cfb5a67556dfd3a4d5610e7ddc82d51ee0f75668ca7c3fe2a7462c4decd4c"
+    },
+    {
+      "name": "GCG01_E1_parallel_2026-12-17.zip",
+      "size": 294396,
+      "sha256": "4b02995242cd2422496ef9d84ff19461b30889d170cec784f5b1d453709746ca"
+    },
+    {
+      "name": "milp_allocation_results.json",
+      "size": 24525,
+      "sha256": "e994c2190d9d2334691a2b7e95834c76b5d4bbded52936b0ec388203427e598b"
+    }
+  ]
+}

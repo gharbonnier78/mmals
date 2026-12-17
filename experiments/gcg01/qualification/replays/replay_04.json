@@ -1,0 +1,129 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": [
+    {
+      "archive": "GCG01_5f_rework2_parallel.zip",
+      "scripts": [
+        {
+          "script": "rework2_parallel.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "mal\": 1.0, \"nodes\": 621.0, \"ranking_nodes\": 0.0, \"ms\": 11.405589097228763}, {\"h\": 5, \"regime\": \"matched\", \"k\": 3, \"mode\": \"MPC1\", \"n\": 72, \"regret\": 0.0, \"optimal\": 1.0, \"nodes\": 625.0, \"ranking_nodes\": 4.0, \"ms\": 10.609363750012967}, {\"h\": 5, \"regime\": \"matched\", \"k\": 3, \"mode\": \"MPC2\", \"n\": 72, \"regret\": 0.0, \"optimal\": 1.0, \"nodes\": 640.875, \"ranking_nodes\": 19.875, \"ms\": 10.990625277764188}]}\n"
+        }
+      ],
+      "files": {
+        "5f_rework2_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 3744,
+              "replay": 3744,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_rework2_B.json": {
+          "status": "FAIL",
+          "fields": {
+            "records": {
+              "original": 2520,
+              "replay": 2520,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "pairs": {
+              "original": 984,
+              "replay": 984,
+              "status": "FAIL",
+              "field_mismatches": 575,
+              "by_field": {
+                "distance": 575
+              },
+              "by_field_max": {
+                "distance": 4.172325134277344e-07
+              },
+              "distance_only_within_1e_6": 575,
+              "max_absolute_numeric_difference": 4.172325134277344e-07,
+              "examples": [
+                {
+                  "row": 246,
+                  "field": "distance",
+                  "original": 0.44426244497299194,
+                  "replay": 0.44426247477531433
+                },
+                {
+                  "row": 247,
+                  "field": "distance",
+                  "original": 0.5432177186012268,
+                  "replay": 0.5432177782058716
+                },
+                {
+                  "row": 248,
+                  "field": "distance",
+                  "original": 0.5469862818717957,
+                  "replay": 0.5469862222671509
+                },
+                {
+                  "row": 250,
+                  "field": "distance",
+                  "original": 0.8098059296607971,
+                  "replay": 0.8098056316375732
+                },
+                {
+                  "row": 251,
+                  "field": "distance",
+                  "original": 0.7317405343055725,
+                  "replay": 0.731740415096283
+                },
+                {
+                  "row": 252,
+                  "field": "distance",
+                  "original": 0.6563097238540649,
+                  "replay": 0.6563098430633545
+                },
+                {
+                  "row": 253,
+                  "field": "distance",
+                  "original": 0.7878139019012451,
+                  "replay": 0.7878137230873108
+                },
+                {
+                  "row": 255,
+                  "field": "distance",
+                  "original": 0.6063570976257324,
+                  "replay": 0.6063573360443115
+                },
+                {
+                  "row": 257,
+                  "field": "distance",
+                  "original": 0.5882678031921387,
+                  "replay": 0.5882676839828491
+                },
+                {
+                  "row": 259,
+                  "field": "distance",
+                  "original": 0.7372488379478455,
+                  "replay": 0.7372487187385559
+                }
+              ]
+            }
+          }
+        }
+      },
+      "sha256": "7ca144d822ad3bf0653928f272b702b498abb2c497611e5d29aaa6fc7f68e6c0",
+      "status": "FAIL",
+      "elapsed_s": 30.432558423000046
+    }
+  ]
+}
