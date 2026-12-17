@@ -1,0 +1,19 @@
+$ VENV_PINNED/bin/python tools/rootcause_distance.py OUT/g34src OUT/evidence_extracted results/rootcause_distance.json
+rework_parallel | auto (this host) | {'pairs': 1500, 'distance_bit_identical_to_original': 481, 'max_abs_difference': 5.960464477539062e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | ATEN=avx512 | {'pairs': 1500, 'distance_bit_identical_to_original': 481, 'max_abs_difference': 5.960464477539062e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | ATEN=avx2 | {'pairs': 1500, 'distance_bit_identical_to_original': 481, 'max_abs_difference': 5.960464477539062e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | ATEN=default | {'pairs': 1500, 'distance_bit_identical_to_original': 479, 'max_abs_difference': 5.960464477539062e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | MKL=AVX2 | {'pairs': 1500, 'distance_bit_identical_to_original': 477, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | MKL=AVX2 ATEN=avx2 | {'pairs': 1500, 'distance_bit_identical_to_original': 477, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | MKL_CBWR=COMPATIBLE | {'pairs': 1500, 'distance_bit_identical_to_original': 526, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | oneDNN=AVX2 | {'pairs': 1500, 'distance_bit_identical_to_original': 481, 'max_abs_difference': 5.960464477539062e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework_parallel | MKL=AVX2 ATEN=avx2 oneDNN=AVX2 OPENBLAS=Haswell | {'pairs': 1500, 'distance_bit_identical_to_original': 477, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 360, 'rollout_records_identical': False}
+rework2_parallel | auto (this host) | {'pairs': 984, 'distance_bit_identical_to_original': 409, 'max_abs_difference': 4.172325134277344e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | ATEN=avx512 | {'pairs': 984, 'distance_bit_identical_to_original': 409, 'max_abs_difference': 4.172325134277344e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | ATEN=avx2 | {'pairs': 984, 'distance_bit_identical_to_original': 409, 'max_abs_difference': 4.172325134277344e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | ATEN=default | {'pairs': 984, 'distance_bit_identical_to_original': 356, 'max_abs_difference': 9.5367431640625e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | MKL=AVX2 | {'pairs': 984, 'distance_bit_identical_to_original': 390, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | MKL=AVX2 ATEN=avx2 | {'pairs': 984, 'distance_bit_identical_to_original': 390, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | MKL_CBWR=COMPATIBLE | {'pairs': 984, 'distance_bit_identical_to_original': 380, 'max_abs_difference': 5.960464477539062e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | oneDNN=AVX2 | {'pairs': 984, 'distance_bit_identical_to_original': 409, 'max_abs_difference': 4.172325134277344e-07, 'other_pair_fields_changed': 0, 'rollout_records_identical': True}
+rework2_parallel | MKL=AVX2 ATEN=avx2 oneDNN=AVX2 OPENBLAS=Haswell | {'pairs': 984, 'distance_bit_identical_to_original': 390, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 332, 'rollout_records_identical': False}

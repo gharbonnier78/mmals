@@ -1,0 +1,263 @@
+{
+ "S_A_identity": {
+  "datasets": 20,
+  "configurations": 80,
+  "max_abs_canonical_correlation_difference": 5.662137425588298e-15,
+  "max_abs_difference_loss_vs_formula_and_vs_project": 4.241051954068098e-14,
+  "direct_search_runs": 4000,
+  "runs_below_theoretical_minimum": 0,
+  "runs_reaching_minimum_within_1e_6": 4000
+ },
+ "S_B_C_closed_form": [
+  {
+   "quantity": "S1 stable TCCA k1 operational regret",
+   "predicted_without_experiment": 0.398942,
+   "observed": 0.399836,
+   "reason": "E|o|/2 : encoder keeps rho=.99 nuisance, decision is a coin flip"
+  },
+  {
+   "quantity": "S1 stable PCA k1 operational regret",
+   "predicted_without_experiment": 0.398942,
+   "observed": 0.399858,
+   "reason": "E|o|/2 : encoder keeps variance-9 noise"
+  },
+  {
+   "quantity": "S1 unpredictable TCCA k1 operational regret",
+   "predicted_without_experiment": 0.0,
+   "observed": 5.8e-05,
+   "reason": "encoder keeps the rho=.75 task mode"
+  },
+  {
+   "quantity": "S1 unpredictable TCCA k2 critical recall",
+   "predicted_without_experiment": 1.0,
+   "observed": 1.0,
+   "reason": "rho=.2 rare mode is second in rank"
+  },
+  {
+   "quantity": "S1 stable TCCA k2 critical regret",
+   "predicted_without_experiment": 0.8,
+   "observed": 0.818292,
+   "reason": "20 x P(rare) : never raising the alarm (+ false alarms)"
+  },
+  {
+   "quantity": "Supplement stable TCCA k1 operational regret",
+   "predicted_without_experiment": 0.5,
+   "observed": 0.502576,
+   "reason": "unit cost, coin flip"
+  },
+  {
+   "quantity": "Supplement IID TCCA k1 operational regret",
+   "predicted_without_experiment": 0.0,
+   "observed": 0.005667,
+   "reason": "task mode kept (finite-sample sign errors)"
+  }
+ ],
+ "supplement_SLSQP": {
+  "starts": 5,
+  "success": 5,
+  "max_gap_to_0_6171": 5.3290705182007514e-14,
+  "note": "final code asserts any(...) where the first version asserted all(...); all five starts pass anyway"
+ },
+ "S_F_projection": {
+  "rows": 400,
+  "max_abs_difference_with_archive": 8.712207359287917e-15,
+  "table_rmse_regret_recall": {
+   "k=8 noiseless": [
+    0.12982,
+    0.34258,
+    0.45522
+   ],
+   "k=8 noisy": [
+    0.13012,
+    0.35879,
+    0.44473
+   ],
+   "k=16 noiseless": [
+    0.10209,
+    0.21699,
+    0.55949
+   ],
+   "k=16 noisy": [
+    0.10284,
+    0.25684,
+    0.53561
+   ],
+   "k=32 noiseless": [
+    0.05458,
+    0.12266,
+    0.70776
+   ],
+   "k=32 noisy": [
+    0.05721,
+    0.16562,
+    0.6892
+   ],
+   "k=64 noiseless": [
+    0.00688,
+    0.00859,
+    0.99619
+   ],
+   "k=64 noisy": [
+    0.02554,
+    0.08418,
+    0.9513
+   ],
+   "k=128 noiseless": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "k=128 noisy": [
+    0.03482,
+    0.09707,
+    0.93082
+   ]
+  },
+  "rms_truncation_error_predicted_from_bump_spectrum": {
+   "8": 0.12984,
+   "16": 0.10211,
+   "32": 0.0546,
+   "64": 0.00689
+  }
+ },
+ "S_F_sampling": {
+  "rows": 2880,
+  "rows_by_conditioning": {
+   "cond<=1e8": 2852,
+   "1e8<cond<=1e14": 26,
+   "cond>1e14 (numerically rank deficient)": 2
+  },
+  "max_relative_rmse_difference": {
+   "cond<=1e8": 5.113870632034299e-09,
+   "1e8<cond<=1e14": 0.0001632989473742666,
+   "cond>1e14 (numerically rank deficient)": 170.90781127459826
+  },
+  "rows_with_different_decision_regret": {
+   "cond<=1e8": 0,
+   "1e8<cond<=1e14": 0,
+   "cond>1e14 (numerically rank deficient)": 1
+  }
+ },
+ "S_F_paired_adaptive_vs_uniform": {
+  "localized k16 factor2 regret": [
+   -0.06523,
+   -0.12377,
+   -0.00669,
+   40
+  ],
+  "localized k16 factor2 rmse": [
+   0.00868,
+   0.00395,
+   0.01342,
+   40
+  ],
+  "localized k32 factor2 regret": [
+   -0.04883,
+   -0.08138,
+   -0.01628,
+   40
+  ],
+  "localized k32 factor2 rmse": [
+   0.00707,
+   0.00455,
+   0.0096,
+   40
+  ],
+  "localized k8 factor2 regret": [
+   0.01094,
+   -0.07913,
+   0.101,
+   40
+  ],
+  "localized k8 factor2 rmse": [
+   0.00502,
+   -0.00454,
+   0.01457,
+   40
+  ],
+  "localized k8 factor4 regret": [
+   -0.0168,
+   -0.06998,
+   0.03639,
+   40
+  ],
+  "localized k8 factor4 rmse": [
+   0.00276,
+   0.00107,
+   0.00446,
+   40
+  ],
+  "localized k16 factor4 regret": [
+   -0.04902,
+   -0.10072,
+   0.00267,
+   40
+  ],
+  "localized k16 factor4 rmse": [
+   0.00372,
+   0.00255,
+   0.0049,
+   40
+  ],
+  "bandlimited k8 factor2 regret": [
+   -0.00371,
+   -0.04184,
+   0.03442,
+   40
+  ],
+  "bandlimited k8 factor2 rmse": [
+   0.00106,
+   -0.00176,
+   0.00389,
+   40
+  ],
+  "bandlimited k8 factor4 regret": [
+   -0.01992,
+   -0.05431,
+   0.01446,
+   40
+  ],
+  "bandlimited k8 factor4 rmse": [
+   0.00092,
+   -0.0007,
+   0.00255,
+   40
+  ],
+  "bandlimited k16 factor2 regret": [
+   -0.03574,
+   -0.08581,
+   0.01432,
+   40
+  ],
+  "bandlimited k16 factor2 rmse": [
+   0.00198,
+   -7e-05,
+   0.00402,
+   40
+  ],
+  "bandlimited k32 factor2 regret": [
+   -0.03613,
+   -0.06893,
+   -0.00333,
+   40
+  ],
+  "bandlimited k32 factor2 rmse": [
+   0.00216,
+   0.00064,
+   0.00368,
+   40
+  ]
+ },
+ "S_F_notes": {
+  "adaptive_equals_uniform_at_factor_1": true,
+  "RANDOM_factor1_rows": 240,
+  "rows_cond_over_1e6": 68,
+  "of_which_RANDOM_factor1": 68,
+  "of_which_full_numerical_rank": 66,
+  "k8_RANDOM_bandlimited": {
+   "mean_rmse": 7285.01227276227,
+   "median_rmse": 5.26969088016093,
+   "share_of_mean_from_one_signal": 0.7896328851715567
+  }
+ }
+}

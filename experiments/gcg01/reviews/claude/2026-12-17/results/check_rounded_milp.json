@@ -1,0 +1,871 @@
+{
+ "values": 797,
+ "equal": 791,
+ "worst_rounding_error": 4.999999455890247e-05,
+ "different": [
+  {
+   "path": "$",
+   "only_rounded": [
+    "provenance"
+   ],
+   "only_full": []
+  },
+  {
+   "path": "$.summary[0]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[1]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[1].median_ms",
+   "rounded": 0.13745000000000002,
+   "full": 0.13747150000398278
+  },
+  {
+   "path": "$.summary[2]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[3]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[4]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[4].median_ms",
+   "rounded": 0.42005000000000003,
+   "full": 0.42003050000261055
+  },
+  {
+   "path": "$.summary[5]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[5].median_ms",
+   "rounded": 1.60445,
+   "full": 1.604440000008367
+  },
+  {
+   "path": "$.summary[6]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[7]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[8]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[9]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[9].median_ms",
+   "rounded": 98.88565,
+   "full": 98.88563200000533
+  },
+  {
+   "path": "$.summary[10]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[11]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[12]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[13]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[13].median_ms",
+   "rounded": 15.44165,
+   "full": 15.441660000000468
+  },
+  {
+   "path": "$.summary[14]",
+   "only_rounded": [
+    "mean_loss"
+   ],
+   "only_full": [
+    "loss",
+    "mean_gap",
+    "optimal"
+   ]
+  },
+  {
+   "path": "$.summary[14].median_ms",
+   "rounded": 116.82804999999999,
+   "full": 116.82806499999998
+  },
+  {
+   "path": "$.records[0]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[1]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[2]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[3]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[4]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[5]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[6]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[7]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[8]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[9]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[10]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[11]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[12]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[13]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[14]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[15]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[16]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[17]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[18]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[19]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[20]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[21]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[22]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[23]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[24]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[25]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[26]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[27]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[28]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[29]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[30]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[31]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[32]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[33]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[34]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[35]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[36]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[37]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[38]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[39]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[40]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[41]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[42]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[43]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[44]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[45]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[46]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[47]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[48]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[49]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[50]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[51]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[52]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[53]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[54]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[55]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[56]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[57]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[58]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[59]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[60]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[61]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[62]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[63]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[64]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[65]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[66]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[67]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[68]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[69]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[70]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[71]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[72]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[73]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[74]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[75]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[76]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[77]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[78]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[79]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[80]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[81]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[82]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[83]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[84]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[85]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[86]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  },
+  {
+   "path": "$.records[87]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[88]",
+   "only_rounded": [],
+   "only_full": [
+    "gap_to_milp"
+   ]
+  },
+  {
+   "path": "$.records[89]",
+   "only_rounded": [],
+   "only_full": [
+    "edges",
+    "lower_bound"
+   ]
+  }
+ ],
+ "record_values_not_a_faithful_rounding": 0,
+ "all_value_differences_are_medians_of_rounded_times": true
+}

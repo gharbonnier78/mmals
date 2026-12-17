@@ -1,0 +1,85 @@
+$ VENV_REVIEW/bin/python tools/synthesis_learned_vs_control.py CHECKOUT/experiments/gcg01 OUT/evidence_extracted raw/python_default results/audit_trivial_controls.json results/synthesis_learned_vs_control.json
+G3.4a validation                       recursive Q evaluations at zero regret CERTIFIED (learned ord 385.020954  |  BOUND_ONLY                     392.628996  LEARNED< -1.9% evaluations; no timing
+G3.4a shift                            recursive Q evaluations at zero regret CERTIFIED (learned ord 320.729146  |  BOUND_ONLY                     343.031841  LEARNED< -6.5% evaluations; no timing
+G3.4b H1                               ms per root decision at zero regret    MEMO_LEARNED           0.048889  |  MEMO_BOUND                     0.029630           +65.0% time
+G3.4b H3                               ms per root decision at zero regret    MEMO_LEARNED           0.341111  |  MEMO_BOUND                     0.320741           +6.4% time
+G3.4b H5                               ms per root decision at zero regret    MEMO_LEARNED           2.961481  |  MEMO_BOUND                     2.884815           +2.7% time
+G3.4c.1 validation                     root regret, 96 actions, k=4           LEARNED                0.002674  |  LOOKAHEAD                      0.004475  LEARNED< learned 6.55x slower
+G3.4c.1 shift                          root regret, 96 actions, k=4           LEARNED                0.002113  |  LOOKAHEAD                      0.000575           learned 6.55x slower
+G3.4c.2 shift                          root regret, 96 actions, k=4           LEARNED                0.012877  |  PROXY (analytic)               0.011299           queries 182 vs 153
+G3.4c.2 validation                     root regret, 96 actions, k=4           LEARNED                0.000000  |  PROXY (analytic)               0.001032  LEARNED< queries 175 vs 164
+G3.4c.3 shift n=8                      actual expected loss                   NEURAL                 0.779115  |  BETA (shrinkage)               0.768496           n/a
+G3.4c.3 shift n=32                     actual expected loss                   NEURAL                 0.748928  |  BETA (shrinkage)               0.732288           n/a
+G3.4c.3 validation n=8                 actual expected loss                   NEURAL                 0.486321  |  BETA (shrinkage)               0.486811  LEARNED< n/a
+G3.4c.3 validation n=32                actual expected loss                   NEURAL                 0.485759  |  BETA (shrinkage)               0.479942           n/a
+G3.4c.5a (one-step, shadow)            local regret                           LINEAR                 0.007407  |  ANALYTIC                       0.012963  LEARNED< label cost not counted
+G3.4c.5a (one-step, shadow)            local regret                           NEURAL                 0.007739  |  ANALYTIC                       0.012963  LEARNED< label cost not counted
+G3.4c.5b (closed loop)                 total cost per period                  LINEAR                 0.613480  |  PERIODIC6                      0.601482           
+G3.4c.5b (closed loop)                 total cost per period                  NEURAL                 0.611008  |  PERIODIC6                      0.601482           
+5f.3a N=8                              gap to MILP                            ML_PREFIX              0.015324  |  GREEDY                         0.006683           median ms 0.123 vs 0.019
+5f.3a N=16                             gap to MILP                            ML_PREFIX              0.024471  |  GREEDY                         0.008018           median ms 0.154 vs 0.033
+5f.3a N=32                             gap to MILP                            ML_PREFIX              0.028193  |  GREEDY                         0.002798           median ms 0.165 vs 0.063
+5f.3a N=48                             gap to MILP                            ML_PREFIX              0.028455  |  GREEDY                         0.006974           median ms 0.209 vs 0.096
+5f.3b N=16 budget=16                   gap to MILP                            LEARNED order          0.004595  |  MARGINAL order                 0.003360           same score budget
+5f.3b N=16 budget=64                   gap to MILP                            LEARNED order          0.003360  |  MARGINAL order                 0.002664           same score budget
+5f.3b N=32 budget=16                   gap to MILP                            LEARNED order          0.005197  |  MARGINAL order                 0.004516           same score budget
+5f.3b N=32 budget=64                   gap to MILP                            LEARNED order          0.004787  |  MARGINAL order                 0.004516           same score budget
+5f.3b N=48 budget=16                   gap to MILP                            LEARNED order          0.006247  |  MARGINAL order                 0.005664           same score budget
+5f.3b N=48 budget=64                   gap to MILP                            LEARNED order          0.005800  |  MARGINAL order                 0.005664           same score budget
+5f.3c H4 matched                       root regret, one exact branch          ML                     0.002006  |  MPC2                           0.000000           ms 1.91 vs 1.82
+5f.3c H4 goal_shift                    root regret, one exact branch          ML                     0.002759  |  MPC2                           0.000000           ms 1.93 vs 1.69
+5f.3c H5 matched                       root regret, one exact branch          ML                     0.003019  |  MPC2                           0.003464  LEARNED< ms 4.53 vs 4.00
+5f.3c H5 goal_shift                    root regret, one exact branch          ML                     0.002663  |  MPC2                           0.000405           ms 4.16 vs 4.00
+supplement A H4 matched                root regret, one exact branch          ML                     0.000926  |  MPC2                           0.001617  LEARNED< ms 1.87 vs 1.74
+supplement A H4 goal_shift             root regret, one exact branch          ML                     0.007465  |  MPC2                           0.000000           ms 1.78 vs 1.62
+supplement A H5 matched                root regret, one exact branch          ML                     0.004404  |  MPC2                           0.000000           ms 4.14 vs 3.80
+supplement A H5 goal_shift             root regret, one exact branch          ML                     0.008377  |  MPC2                           0.000000           ms 4.17 vs 3.97
+5f.3d H4 cap=64 matched                roll-out regret                        ML root order          0.116497  |  BOUND                          0.136531  LEARNED< nodes 73 vs 67
+5f.3d H4 cap=64 goal_shift             roll-out regret                        ML root order          0.023661  |  BOUND                          0.025685  LEARNED< nodes 67 vs 68
+5f.3d H4 cap=256 matched               roll-out regret                        ML root order          0.000000  |  BOUND                          0.000000           nodes 244 vs 244
+5f.3d H4 cap=256 goal_shift            roll-out regret                        ML root order          0.000000  |  BOUND                          0.000000           nodes 191 vs 191
+5f.3d H5 cap=64 matched                roll-out regret                        ML root order          0.019736  |  BOUND                          0.019736           nodes 64 vs 64
+5f.3d H5 cap=64 goal_shift             roll-out regret                        ML root order          0.014817  |  BOUND                          0.014817           nodes 64 vs 64
+5f.3d H5 cap=256 matched               roll-out regret                        ML root order          0.001673  |  BOUND                          0.004536  LEARNED< nodes 273 vs 258
+5f.3d H5 cap=256 goal_shift            roll-out regret                        ML root order          0.000000  |  BOUND                          0.014817  LEARNED< nodes 222 vs 215
+5f.3d H5 cap=100000 matched            roll-out regret                        ML root order          0.000000  |  BOUND                          0.000000           nodes 468 vs 468
+5f.3d H5 cap=100000 goal_shift         roll-out regret                        ML root order          0.000000  |  BOUND                          0.000000           nodes 382 vs 382
+E1-A 3 actions                         root regret, one exact branch          LEARNED                0.001218  |  exact at effective horizon (=M 0.000000           nodes 21.8 vs 20.0 (reported MPC2: 41.3)
+E1-A 7 actions                         root regret, one exact branch          LEARNED                0.000000  |  exact at effective horizon (=M 0.000000           nodes 91.6 vs 109.4 (reported MPC2: 205.2)
+E1-A 11 actions                        root regret, one exact branch          LEARNED                0.000000  |  exact at effective horizon (=M 0.000000           nodes 206.0 vs 270.8 (reported MPC2: 491.3)
+A_next 3 actions cap=128               root regret                            LEARNED                0.000000  |  MPC1                           0.000000           ms 0.86 vs 0.72
+A_next 3 actions cap=512               root regret                            LEARNED                0.000000  |  MPC1                           0.000000           ms 0.69 vs 0.66
+A_next 7 actions cap=128               root regret                            LEARNED                0.000000  |  MPC1                           0.000270  LEARNED< ms 2.19 vs 2.02
+A_next 7 actions cap=512               root regret                            LEARNED                0.000000  |  MPC1                           0.000000           ms 5.05 vs 5.00
+A_next 11 actions cap=128              root regret                            LEARNED                0.000000  |  MPC1                           0.000000           ms 3.07 vs 2.20
+A_next 11 actions cap=512              root regret                            LEARNED                0.000000  |  MPC1                           0.000000           ms 7.93 vs 8.20
+5f.4a | matched                        regret                                 JOINT                  0.094311  |  MPC1                           0.013714           TERMINAL rule 0.0829
+5f.4b | matched                        regret                                 JOINT                  0.074738  |  MPC1                           0.005456           TERMINAL rule 0.0754
+5f.4b | goal_shift                     regret                                 JOINT                  0.021285  |  MPC1                           0.004440           TERMINAL rule 0.0121
+5f.4b | audit_shift                    regret                                 RAW                    0.047571  |  MPC1                           0.000212           TERMINAL rule 0.0133
+5f.4c | matched                        regret                                 JOINT_PAIR             0.055700  |  MPC1                           0.004112           TERMINAL rule 0.0596
+5f.4c | goal_shift                     regret                                 JOINT_PAIR             0.015150  |  MPC1                           0.001770           TERMINAL rule 0.0149
+5f.4c | audit_shift                    regret                                 RAW                    0.063879  |  MPC1                           0.001601           TERMINAL rule 0.0024
+5f.4d primary | matched                regret                                 Q                      0.081863  |  MPC1                           0.020018           TERMINAL rule 0.0664
+5f.4d primary | goal_shift             regret                                 JOINT_PAIR             0.025312  |  MPC1                           0.002735           TERMINAL rule 0.0123
+5f.4d primary | audit_shift            regret                                 RAW                    0.034437  |  MPC1                           0.000006           TERMINAL rule 0.0098
+5f.4d supplement | matched             regret                                 JOINT_PAIR             0.037760  |  MPC1                           0.014510           TERMINAL rule 0.0673
+5f.4d supplement | goal_shift          regret                                 JOINT_PAIR             0.015088  |  MPC1                           0.002671           TERMINAL rule 0.0140
+5f.4d supplement | audit_shift         regret                                 RAW                    0.015877  |  MPC1                           0.000000           TERMINAL rule 0.0153
+E1 DIRECT | matched                    regret                                 ADVANTAGE              0.019974  |  MPC1                           0.000000           TERMINAL rule 0.0506
+E1 DIRECT | goal                       regret                                 RAW                    0.015041  |  MPC1                           0.000000           TERMINAL rule 0.0181
+E1 DIRECT | audit                      regret                                 PHYSICAL               0.025451  |  MPC1                           0.000000           TERMINAL rule 0.0139
+E2 DIRECT | matched                    regret                                 BELIEF_RAW             0.014287  |  MPC1                           0.007788           TERMINAL rule 0.0523
+E2 DIRECT | goal                       regret                                 BELIEF                 0.012146  |  MPC1                           0.003460           TERMINAL rule 0.0209
+E2 DIRECT | audit                      regret                                 BELIEF                 0.015688  |  MPC1                           0.001557           TERMINAL rule 0.0071
+E_next DIRECT | matched                regret                                 BELIEF_RAW             0.014909  |  MPC1                           0.005218           TERMINAL rule 0.0573
+E_next DIRECT | goal                   regret                                 PHYSICAL               0.007203  |  MPC1                           0.000482           TERMINAL rule 0.0073
+E_next DIRECT | audit                  regret                                 PHYSICAL               0.012749  |  MPC1                           0.000585           TERMINAL rule 0.0131
+
+MPC2 accounting in A_next
+   3 actions cap=128 {'families': 16, 'exact_solution_known_after_ranking': 16, 'interrupted_while_re_evaluating_it': 0, 'mean_ranking_states': 19.9375, 'regret_charged': 0.0, 'families_charged_regret_although_solution_known': 0}
+   3 actions cap=512 {'families': 16, 'exact_solution_known_after_ranking': 16, 'interrupted_while_re_evaluating_it': 0, 'mean_ranking_states': 19.9375, 'regret_charged': 0.0, 'families_charged_regret_although_solution_known': 0}
+   7 actions cap=128 {'families': 16, 'exact_solution_known_after_ranking': 16, 'interrupted_while_re_evaluating_it': 16, 'mean_ranking_states': 109.5625, 'regret_charged': 0.050136637211388245, 'families_charged_regret_although_solution_known': 4}
+   7 actions cap=512 {'families': 16, 'exact_solution_known_after_ranking': 16, 'interrupted_while_re_evaluating_it': 0, 'mean_ranking_states': 109.5625, 'regret_charged': 0.0, 'families_charged_regret_although_solution_known': 0}
+   11 actions cap=128 {'families': 16, 'exact_solution_known_after_ranking': 0, 'interrupted_while_re_evaluating_it': 0, 'mean_ranking_states': 0.0, 'regret_charged': 0.045072465407451724, 'families_charged_regret_although_solution_known': 0}
+   11 actions cap=512 {'families': 16, 'exact_solution_known_after_ranking': 16, 'interrupted_while_re_evaluating_it': 16, 'mean_ranking_states': 271.0625, 'regret_charged': 0.0, 'families_charged_regret_although_solution_known': 0}

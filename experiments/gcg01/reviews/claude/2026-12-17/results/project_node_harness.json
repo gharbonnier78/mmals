@@ -1,0 +1,1528 @@
+{
+  "node": "v22.16.0",
+  "cases": {
+    "s0/s0.mjs": {
+      "reference": "s0/development_smoke.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 274,
+      "mismatches": {},
+      "examples": []
+    },
+    "s0/s02_coverage.mjs": {
+      "reference": "s0/s02_coverage_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 282,
+      "mismatches": {},
+      "examples": []
+    },
+    "s0/s03_oracle.mjs": {
+      "reference": "s0/s03_oracle_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 13438,
+      "mismatches": {},
+      "examples": []
+    },
+    "g31/baseline_pilot.mjs": {
+      "reference": "g31/baseline_pilot_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 2462,
+      "mismatches": {
+        " [keys]": 1
+      },
+      "examples": [
+        {
+          "path": [],
+          "expected": "['counts', 'epochs', 'features', 'hidden', 'parameters', 'results', 'seeds', 'status', 'summary']",
+          "actual": "['counts', 'epochs', 'features', 'hidden', 'parameters', 'results', 'seeds', 'status', 'summary', 'weights']",
+          "reason": "keys"
+        }
+      ]
+    },
+    "g32/closed_loop.mjs": {
+      "reference": "g32/closed_loop_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 8589,
+      "mismatches": {},
+      "examples": []
+    },
+    "g33/geometry_pilot.mjs": {
+      "reference": "g33/geometry_pilot_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 17407,
+      "mismatches": {},
+      "examples": []
+    },
+    "g33/history_latent.mjs": {
+      "reference": "g33/history_latent_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 9913,
+      "mismatches": {},
+      "examples": []
+    },
+    "g33/typed_intent.mjs": {
+      "reference": "g33/typed_intent_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 10210,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/catalogue_scale.mjs": {
+      "reference": "g34/catalogue_scale_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 107037,
+      "mismatches": {
+        "timingSummary.[].meanMs [numeric]": 20,
+        "timingSummary.[].raw.[] [numeric]": 71,
+        "timings.[].ms [numeric]": 71,
+        "trainingMs [numeric]": 1
+      },
+      "examples": [
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "meanMs"
+          ],
+          "expected": "0.020833333333333332",
+          "actual": "0.006944444444444444",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "raw",
+            0
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "raw",
+            1
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "meanMs"
+          ],
+          "expected": "0.013888888888888888",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "raw",
+            1
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "raw",
+            3
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            2,
+            "meanMs"
+          ],
+          "expected": "0.006944444444444444",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            2,
+            "raw",
+            0
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            3,
+            "meanMs"
+          ],
+          "expected": "0.08333333333333333",
+          "actual": "0.013888888888888888",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            3,
+            "raw",
+            0
+          ],
+          "expected": "3",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            3,
+            "raw",
+            1
+          ],
+          "expected": "3",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            3,
+            "raw",
+            2
+          ],
+          "expected": "3",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            3,
+            "raw",
+            3
+          ],
+          "expected": "3",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            4,
+            "meanMs"
+          ],
+          "expected": "0.05555555555555555",
+          "actual": "0.020833333333333332",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            4,
+            "raw",
+            0
+          ],
+          "expected": "2",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            4,
+            "raw",
+            1
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            4,
+            "raw",
+            2
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            4,
+            "raw",
+            3
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            5,
+            "meanMs"
+          ],
+          "expected": "0.034722222222222224",
+          "actual": "0.013888888888888888",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            5,
+            "raw",
+            2
+          ],
+          "expected": "2",
+          "actual": "0",
+          "reason": "numeric"
+        }
+      ]
+    },
+    "g34/classical_limits.mjs": {
+      "reference": "g34/classical_limits_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 6280,
+      "mismatches": {
+        "records.[].rootMs [numeric]": 120,
+        "records.[].totalMs [numeric]": 202,
+        "summary.[].msComplete [numeric]": 30
+      },
+      "examples": [
+        {
+          "path": [
+            "records",
+            0,
+            "rootMs"
+          ],
+          "expected": "50",
+          "actual": "36",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            0,
+            "totalMs"
+          ],
+          "expected": "52",
+          "actual": "38",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            1,
+            "totalMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            2,
+            "rootMs"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            3,
+            "rootMs"
+          ],
+          "expected": "3",
+          "actual": "2",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            3,
+            "totalMs"
+          ],
+          "expected": "7",
+          "actual": "4",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            4,
+            "rootMs"
+          ],
+          "expected": "20",
+          "actual": "15",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            4,
+            "totalMs"
+          ],
+          "expected": "47",
+          "actual": "27",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            5,
+            "rootMs"
+          ],
+          "expected": "10",
+          "actual": "11",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            5,
+            "totalMs"
+          ],
+          "expected": "12",
+          "actual": "13",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            6,
+            "rootMs"
+          ],
+          "expected": "77",
+          "actual": "46",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            6,
+            "totalMs"
+          ],
+          "expected": "78",
+          "actual": "47",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            8,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            8,
+            "totalMs"
+          ],
+          "expected": "4",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            9,
+            "rootMs"
+          ],
+          "expected": "5",
+          "actual": "3",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            9,
+            "totalMs"
+          ],
+          "expected": "13",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            10,
+            "rootMs"
+          ],
+          "expected": "39",
+          "actual": "15",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            10,
+            "totalMs"
+          ],
+          "expected": "59",
+          "actual": "26",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            11,
+            "rootMs"
+          ],
+          "expected": "14",
+          "actual": "4",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            11,
+            "totalMs"
+          ],
+          "expected": "16",
+          "actual": "5",
+          "reason": "numeric"
+        }
+      ]
+    },
+    "g34/closed_router.mjs": {
+      "reference": "g34/closed_router_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 35331,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/controlled_monitor.mjs": {
+      "reference": "g34/controlled_monitor_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 13614,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/costly_evaluator.mjs": {
+      "reference": "g34/costly_evaluator_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 52674,
+      "mismatches": {
+        "labelMs [numeric]": 1,
+        "projections.[].rows.[].baseMs [numeric]": 105,
+        "projections.[].rows.[].projectedMs [numeric]": 105,
+        "thresholds.[].extraMs [numeric]": 12,
+        "thresholds.[].thresholdMs [numeric]": 8,
+        "timingSummary.[].meanMs [numeric]": 15,
+        "timingSummary.[].raw.[] [numeric]": 60,
+        "timings.[].ms [numeric]": 60,
+        "trainingMs [numeric]": 1
+      },
+      "examples": [
+        {
+          "path": [
+            "labelMs"
+          ],
+          "expected": "63",
+          "actual": "44",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            0,
+            "baseMs"
+          ],
+          "expected": "0.4583333333333333",
+          "actual": "0.14285714285714285",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            0,
+            "projectedMs"
+          ],
+          "expected": "0.4583333333333333",
+          "actual": "0.14285714285714285",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            1,
+            "baseMs"
+          ],
+          "expected": "0.125",
+          "actual": "0.05952380952380952",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            1,
+            "projectedMs"
+          ],
+          "expected": "0.125",
+          "actual": "0.05952380952380952",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            2,
+            "baseMs"
+          ],
+          "expected": "0.19642857142857142",
+          "actual": "0.07142857142857142",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            2,
+            "projectedMs"
+          ],
+          "expected": "0.19642857142857142",
+          "actual": "0.07142857142857142",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            3,
+            "baseMs"
+          ],
+          "expected": "0.17857142857142858",
+          "actual": "0.05952380952380952",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            3,
+            "projectedMs"
+          ],
+          "expected": "0.17857142857142858",
+          "actual": "0.05952380952380952",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            4,
+            "baseMs"
+          ],
+          "expected": "0.7440476190476191",
+          "actual": "0.1130952380952381",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            0,
+            "rows",
+            4,
+            "projectedMs"
+          ],
+          "expected": "0.7440476190476191",
+          "actual": "0.1130952380952381",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            0,
+            "baseMs"
+          ],
+          "expected": "0.4583333333333333",
+          "actual": "0.14285714285714285",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            0,
+            "projectedMs"
+          ],
+          "expected": "0.6433809523809524",
+          "actual": "0.3279047619047619",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            1,
+            "baseMs"
+          ],
+          "expected": "0.125",
+          "actual": "0.05952380952380952",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            1,
+            "projectedMs"
+          ],
+          "expected": "0.18833333333333335",
+          "actual": "0.12285714285714286",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            2,
+            "baseMs"
+          ],
+          "expected": "0.19642857142857142",
+          "actual": "0.07142857142857142",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            2,
+            "projectedMs"
+          ],
+          "expected": "0.2685952380952381",
+          "actual": "0.1435952380952381",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            3,
+            "baseMs"
+          ],
+          "expected": "0.17857142857142858",
+          "actual": "0.05952380952380952",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            3,
+            "projectedMs"
+          ],
+          "expected": "0.23447619047619048",
+          "actual": "0.11542857142857144",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "projections",
+            1,
+            "rows",
+            4,
+            "baseMs"
+          ],
+          "expected": "0.7440476190476191",
+          "actual": "0.1130952380952381",
+          "reason": "numeric"
+        }
+      ]
+    },
+    "g34/coupled_allocation.mjs": {
+      "reference": "g34/coupled_allocation_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 7421,
+      "mismatches": {
+        "records.[].elapsed [numeric]": 193,
+        "summary.[].ms [numeric]": 39,
+        "toyResults.RANK.elapsed [numeric]": 1
+      },
+      "examples": [
+        {
+          "path": [
+            "records",
+            3,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            4,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            8,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            13,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            14,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            18,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            19,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            25,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            29,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            30,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            35,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            44,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            45,
+            "elapsed"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            50,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            53,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            54,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            57,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            59,
+            "elapsed"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            60,
+            "elapsed"
+          ],
+          "expected": "27",
+          "actual": "3",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            63,
+            "elapsed"
+          ],
+          "expected": "3",
+          "actual": "0",
+          "reason": "numeric"
+        }
+      ]
+    },
+    "g34/freshness_monitor.mjs": {
+      "reference": "g34/freshness_monitor_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 21615,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/hybrid.mjs": {
+      "reference": "g34/hybrid_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 11591,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/hybrid_bound_control.mjs": {
+      "reference": "g34/hybrid_bound_control_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 14485,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/interval_guard.mjs": {
+      "reference": "g34/interval_guard_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 69185,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/meta_pomdp.mjs": {
+      "reference": "g34/meta_pomdp_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 28477,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/misspecification.mjs": {
+      "reference": "g34/misspecification_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 42083,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/optimized_search.mjs": {
+      "reference": "g34/optimized_search_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 61333,
+      "mismatches": {
+        "timingSummary.[].elapsedMs.[] [numeric]": 54,
+        "timingSummary.[].meanMsPerCall [numeric]": 9,
+        "timingSummary.[].medianBatchMs [numeric]": 9,
+        "timings.[].elapsedMs [numeric]": 54
+      },
+      "examples": [
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "elapsedMs",
+            0
+          ],
+          "expected": "16",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "elapsedMs",
+            1
+          ],
+          "expected": "16",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "elapsedMs",
+            2
+          ],
+          "expected": "16",
+          "actual": "6",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "elapsedMs",
+            3
+          ],
+          "expected": "17",
+          "actual": "7",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "elapsedMs",
+            4
+          ],
+          "expected": "17",
+          "actual": "7",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "elapsedMs",
+            5
+          ],
+          "expected": "18",
+          "actual": "7",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "meanMsPerCall"
+          ],
+          "expected": "0.03703703703703704",
+          "actual": "0.013703703703703704",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            0,
+            "medianBatchMs"
+          ],
+          "expected": "16.5",
+          "actual": "6.5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "elapsedMs",
+            0
+          ],
+          "expected": "13",
+          "actual": "4",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "elapsedMs",
+            1
+          ],
+          "expected": "13",
+          "actual": "4",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "elapsedMs",
+            2
+          ],
+          "expected": "13",
+          "actual": "4",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "elapsedMs",
+            3
+          ],
+          "expected": "13",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "elapsedMs",
+            4
+          ],
+          "expected": "14",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "elapsedMs",
+            5
+          ],
+          "expected": "14",
+          "actual": "6",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "meanMsPerCall"
+          ],
+          "expected": "0.02962962962962963",
+          "actual": "0.010370370370370372",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            1,
+            "medianBatchMs"
+          ],
+          "expected": "13",
+          "actual": "4.5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            2,
+            "elapsedMs",
+            0
+          ],
+          "expected": "21",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            2,
+            "elapsedMs",
+            1
+          ],
+          "expected": "22",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            2,
+            "elapsedMs",
+            2
+          ],
+          "expected": "22",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "timingSummary",
+            2,
+            "elapsedMs",
+            3
+          ],
+          "expected": "22",
+          "actual": "6",
+          "reason": "numeric"
+        }
+      ]
+    },
+    "g34/robust_meta_pomdp.mjs": {
+      "reference": "g34/robust_meta_pomdp_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 26607,
+      "mismatches": {},
+      "examples": []
+    },
+    "g34/robust_scalability.mjs": {
+      "reference": "g34/robust_scalability_results.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 4841,
+      "mismatches": {
+        "records.[].rootMs [numeric]": 152,
+        "records.[].totalMs [numeric]": 168,
+        "summary.[].rootMs [numeric]": 22,
+        "summary.[].totalMs [numeric]": 24
+      },
+      "examples": [
+        {
+          "path": [
+            "records",
+            0,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "2",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            0,
+            "totalMs"
+          ],
+          "expected": "2",
+          "actual": "3",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            1,
+            "rootMs"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            2,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "2",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            2,
+            "totalMs"
+          ],
+          "expected": "1",
+          "actual": "2",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            4,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "2",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            4,
+            "totalMs"
+          ],
+          "expected": "2",
+          "actual": "5",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            6,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            8,
+            "totalMs"
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            10,
+            "rootMs"
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            10,
+            "totalMs"
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            11,
+            "rootMs"
+          ],
+          "expected": "0",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            13,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            14,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            14,
+            "totalMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            18,
+            "rootMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            18,
+            "totalMs"
+          ],
+          "expected": "2",
+          "actual": "0",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            20,
+            "rootMs"
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            20,
+            "totalMs"
+          ],
+          "expected": "2",
+          "actual": "1",
+          "reason": "numeric"
+        },
+        {
+          "path": [
+            "records",
+            21,
+            "totalMs"
+          ],
+          "expected": "1",
+          "actual": "0",
+          "reason": "numeric"
+        }
+      ]
+    },
+    "g34/sequential_monitor.mjs": {
+      "reference": "g34/sequential_monitor_summary.json",
+      "exit_code": 0,
+      "strict_status": "REVIEW_MISMATCH",
+      "scalar_fields_checked": 11208,
+      "mismatches": {
+        " [keys]": 1
+      },
+      "examples": [
+        {
+          "path": [],
+          "expected": "['H', 'M', 'N', 'T', 'alpha', 'auditUnit', 'change', 'checks', 'limits', 'rad', 'records', 'seed', 'sensitivity', 'status', 'summary', 'timeSummary']",
+          "actual": "['H', 'M', 'N', 'T', 'alpha', 'auditUnit', 'change', 'checks', 'epochRecords', 'limits', 'rad', 'records', 'seed', 'sensitivity', 'status', 'summary', 'timeSummary']",
+          "reason": "keys"
+        }
+      ]
+    },
+    "g34/shadow_router.mjs": {
+      "reference": "g34/shadow_router_results.json",
+      "exit_code": 0,
+      "strict_status": "PASS",
+      "scalar_fields_checked": 8554,
+      "mismatches": {},
+      "examples": []
+    }
+  }
+}

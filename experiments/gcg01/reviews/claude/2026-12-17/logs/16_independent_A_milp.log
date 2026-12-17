@@ -1,0 +1,32 @@
+$ VENV_REVIEW/bin/python tools/independent_A_milp.py OUT/evidence_extracted results/independent_A_milp.json
+8 0 OPTIMAL opt=0.738654775899 archived=0.738654775899 diff=+0.00e+00 greedy +0.0e+00 beam +0.0e+00
+8 1 OPTIMAL opt=0.796959998714 archived=0.796959998714 diff=+0.00e+00 greedy +0.0e+00 beam +0.0e+00
+8 2 OPTIMAL opt=0.885565152740 archived=0.885565152740 diff=-1.11e-16 greedy +0.0e+00 beam -1.1e-16
+8 3 OPTIMAL opt=0.859880608733 archived=0.859880608733 diff=+3.33e-16 greedy +1.1e-16 beam +3.3e-16
+8 4 OPTIMAL opt=0.752101798371 archived=0.752101798371 diff=+0.00e+00 greedy +0.0e+00 beam +0.0e+00
+8 5 OPTIMAL opt=0.779210773276 archived=0.779210773276 diff=+2.22e-16 greedy +2.2e-16 beam +2.2e-16
+16 0 OPTIMAL opt=0.758514882365 archived=0.758514882365 diff=-1.11e-16 greedy +0.0e+00 beam -1.1e-16
+16 1 OPTIMAL opt=0.820457163954 archived=0.820457163954 diff=-5.55e-16 greedy -5.6e-16 beam -5.6e-16
+16 2 OPTIMAL opt=0.791014341227 archived=0.791014341227 diff=+0.00e+00 greedy +0.0e+00 beam +0.0e+00
+16 3 OPTIMAL opt=0.796421553375 archived=0.796421553375 diff=+2.22e-16 greedy +1.1e-16 beam +2.2e-16
+16 4 OPTIMAL opt=0.745633816557 archived=0.745633816557 diff=+0.00e+00 greedy +0.0e+00 beam +0.0e+00
+16 5 OPTIMAL opt=0.768822318485 archived=0.768822318485 diff=+1.11e-16 greedy +1.1e-16 beam +1.1e-16
+32 0 OPTIMAL opt=0.765195304835 archived=0.765195304835 diff=-2.22e-16 greedy -4.4e-16 beam -2.2e-16
+32 1 OPTIMAL opt=0.749085638951 archived=0.749085638951 diff=-4.44e-16 greedy -3.3e-16 beam -4.4e-16
+32 2 OPTIMAL opt=0.723020742714 archived=0.723020742714 diff=-4.44e-16 greedy -5.6e-16 beam -4.4e-16
+32 3 OPTIMAL opt=0.763584732095 archived=0.763584732095 diff=+5.55e-16 greedy +6.7e-16 beam +5.6e-16
+32 4 OPTIMAL opt=0.792705206016 archived=0.792705206016 diff=-3.33e-16 greedy -4.4e-16 beam -3.3e-16
+32 5 OPTIMAL opt=0.788341139726 archived=0.788341139726 diff=+0.00e+00 greedy +0.0e+00 beam +0.0e+00
+48 0 OPTIMAL opt=0.768958710548 archived=0.768958710548 diff=+0.00e+00 greedy -2.2e-16 beam +0.0e+00
+48 1 OPTIMAL opt=0.758927011862 archived=0.758927011862 diff=+2.22e-16 greedy +1.1e-16 beam +2.2e-16
+48 2 OPTIMAL opt=0.748978977972 archived=0.748978977972 diff=+8.88e-16 greedy +6.7e-16 beam +8.9e-16
+48 3 OPTIMAL opt=0.788971309186 archived=0.788971309186 diff=+0.00e+00 greedy +0.0e+00 beam -1.1e-16
+48 4 OPTIMAL opt=0.770266355676 archived=0.770266355676 diff=+1.11e-16 greedy +1.1e-16 beam -1.1e-16
+48 5 OPTIMAL opt=0.796979830953 archived=0.796979830953 diff=-3.33e-16 greedy -1.1e-16 beam -3.3e-16
+96 0 OPTIMAL opt=0.766970427453 archived=0.766970427453 diff=+4.44e-16 greedy +7.8e-16 beam +7.8e-16
+96 1 OPTIMAL opt=0.765831260320 archived=0.765831260320 diff=+0.00e+00 greedy +2.2e-16 beam +0.0e+00
+96 2 OPTIMAL opt=0.779346860275 archived=0.779346860275 diff=+0.00e+00 greedy +1.1e-16 beam +0.0e+00
+96 3 OPTIMAL opt=0.767827177034 archived=0.767827177034 diff=+6.66e-16 greedy +4.4e-16 beam +7.8e-16
+96 4 OPTIMAL opt=0.735336829600 archived=0.735336829600 diff=+1.11e-16 greedy -1.1e-16 beam +0.0e+00
+96 5 OPTIMAL opt=0.728092423630 archived=0.728092423630 diff=+0.00e+00 greedy +2.2e-16 beam +1.1e-16
+{'solver': 'OR-Tools CP-SAT 9.15.6755', 'instances': 30, 'proven_optimal': 30, 'max_abs_diff_milp': np.float64(8.881784197001252e-16), 'max_abs_diff_greedy': np.float64(7.771561172376096e-16), 'max_abs_diff_beam8': np.float64(8.881784197001252e-16)}

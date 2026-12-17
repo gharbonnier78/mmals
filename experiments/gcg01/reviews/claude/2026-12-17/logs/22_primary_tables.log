@@ -1,0 +1,2 @@
+$ VENV_REVIEW/bin/python tools/check_primary_tables.py CHECKOUT/experiments/gcg01 raw/python_default results/check_primary_tables.json
+cells checked 86 matching 86

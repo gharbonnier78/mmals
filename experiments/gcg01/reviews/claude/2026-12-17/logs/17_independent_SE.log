@@ -1,0 +1,131 @@
+$ VENV_REVIEW/bin/python tools/independent_SE.py OUT/evidence_extracted results/independent_SE.json
+{
+ "E2_reimplementation": {
+  "records_compared": 24300,
+  "max_abs_regret_difference": 4.440892098500626e-16,
+  "records_differing": 0,
+  "eigenvalues_used": false
+ },
+ "E2_references_missing_from_report": {
+  "MPC2": {
+   "matched": 0.0,
+   "goal": 0.0,
+   "audit": 0.0
+  },
+  "constant_policies": {
+   "matched | always HOLD": 0.154568,
+   "matched | always AUDIT": 0.071584,
+   "matched | always MITIGATE": 0.476744,
+   "matched | GO if admissible else HOLD": 0.232703,
+   "matched | best immediate terminal": 0.052282,
+   "goal | always HOLD": 0.043223,
+   "goal | always AUDIT": 0.084825,
+   "goal | always MITIGATE": 0.518956,
+   "goal | GO if admissible else HOLD": 0.323366,
+   "goal | best immediate terminal": 0.020936,
+   "audit | always HOLD": 0.040904,
+   "audit | always AUDIT": 0.099233,
+   "audit | always MITIGATE": 0.471877,
+   "audit | GO if admissible else HOLD": 0.259184,
+   "audit | best immediate terminal": 0.00709
+  },
+  "optimal_first_action_counts": {
+   "audit | GO": 23,
+   "audit | HOLD": 253,
+   "audit | AUDIT": 18,
+   "audit | MITIGATE": 6,
+   "goal | GO": 8,
+   "goal | HOLD": 239,
+   "goal | AUDIT": 53,
+   "matched | GO": 34,
+   "matched | HOLD": 169,
+   "matched | AUDIT": 86,
+   "matched | MITIGATE": 11
+  }
+ }
+}
+spectral vs linear RAW:  30 comparisons; better: [] ; worse: ['matched DIRECT PHYSICAL(k2) - RAW(linear)', 'matched VERIFY1 PHYSICAL(k2) - RAW(linear)', 'matched VERIFY1 BELIEF(k2) - RAW(linear)', 'matched VERIFY1 PREDICTIVE(k2) - RAW(linear)', 'matched VERIFY1 ADVANTAGE(k2) - RAW(linear)']
+{'median_CI_halfwidth_as_fraction_of_RAW_regret': 0.6017255216693418, 'note': '5 independent blocks; differences below roughly this fraction cannot be detected'}
+[
+ {
+  "seed_block": 0,
+  "top12_singular_values": [
+   0.99936,
+   0.99928,
+   0.99926,
+   0.99917,
+   0.99906,
+   0.99899,
+   0.99897,
+   0.99881,
+   0.99875,
+   0.99855,
+   0.99844,
+   0.998,
+   0.0
+  ],
+  "R2_of_first_6_TCCA_coordinates_on_time_constant_inputs": [
+   0.87385,
+   0.97338,
+   0.89944,
+   0.9967,
+   0.99932,
+   0.99844
+  ],
+  "static_columns_identical_in_both_views": true
+ },
+ {
+  "seed_block": 1,
+  "top12_singular_values": [
+   0.99943,
+   0.99929,
+   0.99922,
+   0.99915,
+   0.99911,
+   0.99906,
+   0.99889,
+   0.99886,
+   0.99865,
+   0.99844,
+   0.99819,
+   0.9979,
+   0.0
+  ],
+  "R2_of_first_6_TCCA_coordinates_on_time_constant_inputs": [
+   0.89814,
+   0.99974,
+   0.99999,
+   0.99471,
+   0.94628,
+   0.87243
+  ],
+  "static_columns_identical_in_both_views": true
+ },
+ {
+  "seed_block": 2,
+  "top12_singular_values": [
+   0.99939,
+   0.99933,
+   0.99926,
+   0.99921,
+   0.99908,
+   0.99892,
+   0.99882,
+   0.99875,
+   0.99859,
+   0.99854,
+   0.9984,
+   0.99825,
+   0.0
+  ],
+  "R2_of_first_6_TCCA_coordinates_on_time_constant_inputs": [
+   0.87242,
+   0.95984,
+   0.9973,
+   0.98944,
+   0.99945,
+   0.93724
+  ],
+  "static_columns_identical_in_both_views": true
+ }
+]

@@ -1,0 +1,41 @@
+$ VENV_REVIEW/bin/python tools/audit_trivial_controls.py OUT/evidence_extracted raw/python_default results/audit_trivial_controls.json
+5f.4a | matched                TERMINAL=0.082880 MPC1=0.013714 MPC2=0.000000 best learned=JOINT:0.094311 diff=[-0.011431, -0.057833, 0.034971] all learned worse: True
+5f.4b | matched                TERMINAL=0.075426 MPC1=0.005456 MPC2=0.000000 best learned=JOINT:0.074738 diff=[0.000688, -0.02976, 0.031137] all learned worse: False
+5f.4b | goal_shift             TERMINAL=0.012070 MPC1=0.004440 MPC2=0.000000 best learned=JOINT:0.021285 diff=[-0.009215, -0.016437, -0.001994] all learned worse: True
+5f.4b | audit_shift            TERMINAL=0.013312 MPC1=0.000212 MPC2=0.000000 best learned=RAW:0.047571 diff=[-0.034259, -0.055331, -0.013188] all learned worse: True
+5f.4c | matched                TERMINAL=0.059556 MPC1=0.004112 MPC2=0.000000 best learned=JOINT_PAIR:0.055700 diff=[0.003856, -0.030671, 0.038383] all learned worse: False
+5f.4c | goal_shift             TERMINAL=0.014917 MPC1=0.001770 MPC2=0.000000 best learned=JOINT_PAIR:0.015150 diff=[-0.000233, -0.019458, 0.018993] all learned worse: True
+5f.4c | audit_shift            TERMINAL=0.002415 MPC1=0.001601 MPC2=0.000000 best learned=RAW:0.063879 diff=[-0.061464, -0.082387, -0.040541] all learned worse: True
+5f.4d primary | matched        TERMINAL=0.066372 MPC1=0.020018 MPC2=0.000000 best learned=Q:0.081863 diff=[-0.015491, -0.046543, 0.015561] all learned worse: True
+5f.4d primary | goal_shift     TERMINAL=0.012310 MPC1=0.002735 MPC2=0.000000 best learned=JOINT_PAIR:0.025312 diff=[-0.013001, -0.024409, -0.001594] all learned worse: True
+5f.4d primary | audit_shift    TERMINAL=0.009837 MPC1=0.000006 MPC2=0.000000 best learned=RAW:0.034437 diff=[-0.0246, -0.037111, -0.01209] all learned worse: True
+5f.4d supplement | matched     TERMINAL=0.067266 MPC1=0.014510 MPC2=0.000000 best learned=JOINT_PAIR:0.037760 diff=[0.029506, 0.000612, 0.0584] all learned worse: False
+5f.4d supplement | goal_shift  TERMINAL=0.013951 MPC1=0.002671 MPC2=0.000000 best learned=JOINT_PAIR:0.015088 diff=[-0.001138, -0.013542, 0.011267] all learned worse: True
+5f.4d supplement | audit_shift TERMINAL=0.015284 MPC1=0.000000 MPC2=0.000000 best learned=RAW:0.015877 diff=[-0.000593, -0.012028, 0.010842] all learned worse: True
+E1 DIRECT | matched            TERMINAL=0.050604 MPC1=0.000000 MPC2=0.000000 best learned=ADVANTAGE:0.019974 diff=[0.03063, 0.017928, 0.043332] all learned worse: False
+E1 DIRECT | goal               TERMINAL=0.018075 MPC1=0.000000 MPC2=0.000000 best learned=RAW:0.015041 diff=[0.003033, -0.004264, 0.01033] all learned worse: False
+E1 DIRECT | audit              TERMINAL=0.013893 MPC1=0.000000 MPC2=0.000000 best learned=PHYSICAL:0.025451 diff=[-0.011558, -0.018169, -0.004948] all learned worse: True
+E2 DIRECT | matched            TERMINAL=0.052282 MPC1=0.007788 MPC2=0.000000 best learned=BELIEF_RAW:0.014287 diff=[0.037995, 0.024663, 0.051327] all learned worse: False
+E2 DIRECT | goal               TERMINAL=0.020936 MPC1=0.003460 MPC2=0.000000 best learned=BELIEF:0.012146 diff=[0.00879, 0.000887, 0.016692] all learned worse: False
+E2 DIRECT | audit              TERMINAL=0.007090 MPC1=0.001557 MPC2=0.000000 best learned=BELIEF:0.015688 diff=[-0.008598, -0.014372, -0.002824] all learned worse: True
+E_next DIRECT | matched        TERMINAL=0.057338 MPC1=0.005218 MPC2=0.000000 best learned=BELIEF_RAW:0.014909 diff=[0.042428, 0.02092, 0.063937] all learned worse: False
+E_next DIRECT | goal           TERMINAL=0.007284 MPC1=0.000482 MPC2=0.000000 best learned=PHYSICAL:0.007203 diff=[8.1e-05, -0.005562, 0.005724] all learned worse: False
+E_next DIRECT | audit          TERMINAL=0.013051 MPC1=0.000585 MPC2=0.000000 best learned=PHYSICAL:0.012749 diff=[0.000302, -0.010253, 0.010858] all learned worse: False
+{
+ "axis B (roll-outs)": {
+  "cells": 13,
+  "all_learned_worse_than_TERMINAL": 10,
+  "TERMINAL_better_with_CI_excluding_0": 5,
+  "best_learned_better_with_CI_excluding_0": 1,
+  "cells_where_a_learned_mode_beats_MPC1": 0,
+  "max_MPC2_regret": 0.0
+ },
+ "S-E (first action, DIRECT)": {
+  "cells": 9,
+  "all_learned_worse_than_TERMINAL": 2,
+  "TERMINAL_better_with_CI_excluding_0": 2,
+  "best_learned_better_with_CI_excluding_0": 4,
+  "cells_where_a_learned_mode_beats_MPC1": 0,
+  "max_MPC2_regret": 0.0
+ }
+}

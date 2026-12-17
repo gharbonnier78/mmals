@@ -1,0 +1,10 @@
+$ VENV_PINNED/bin/python tools/audit_effective_horizon.py OUT/g34src results/audit_effective_horizon.json
+5f.3d matched cap=64 published H=4 {"published": {"regret": 0.136531, "nodes": 66.731802, "certified": 0.056297}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 70.572553, "certified": 0.486306}}
+5f.3d matched cap=64 published H=5 {"published": {"regret": 0.019736, "nodes": 64.0, "certified": 0.0}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 59.848589, "certified": 0.663256}}
+5f.3d matched cap=256 published H=4 {"published": {"regret": 0.0, "nodes": 244.424741, "certified": 1.0}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 82.48922, "certified": 1.0}}
+5f.3d matched cap=256 published H=5 {"published": {"regret": 0.004536, "nodes": 257.634233, "certified": 0.51454}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 68.681922, "certified": 1.0}}
+5f.3d goal_shift cap=64 published H=4 {"published": {"regret": 0.025685, "nodes": 68.383697, "certified": 0.062047}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 56.894413, "certified": 0.521689}}
+5f.3d goal_shift cap=64 published H=5 {"published": {"regret": 0.014817, "nodes": 64.0, "certified": 0.0}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 49.731779, "certified": 0.583333}}
+5f.3d goal_shift cap=256 published H=4 {"published": {"regret": 0.0, "nodes": 190.823311, "certified": 0.916667}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 65.81108, "certified": 1.0}}
+5f.3d goal_shift cap=256 published H=5 {"published": {"regret": 0.014817, "nodes": 214.666667, "certified": 0.5}, "at_effective_horizon_3": {"regret": 0.0, "nodes": 57.148446, "certified": 1.0}}
+5f.3c exact planner, mean memo states (24 H5 families) {"H=3": 83.08, "H=4": 254.79, "H=5": 621.0}

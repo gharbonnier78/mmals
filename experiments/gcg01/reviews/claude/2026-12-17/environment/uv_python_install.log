@@ -1,0 +1,5 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Downloading cpython-3.13.5-linux-x86_64-gnu (download) (33.8MiB)
+ Downloaded cpython-3.13.5-linux-x86_64-gnu (download)
+Installed Python 3.13.5 in 1.44s
+ + cpython-3.13.5-linux-x86_64-gnu (python3.13)

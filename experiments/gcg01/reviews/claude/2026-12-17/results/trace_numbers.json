@@ -1,0 +1,832 @@
+{
+ "g31/G31_PILOT_REPORT.md": {
+  "tokens": 15,
+  "derivable": 14,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.1 first CPU baseline pilot — 2026-12-16  Status: DEVELOPMENT_PI"
+   }
+  ]
+ },
+ "g32/G32_CLOSED_LOOP_REPORT.md": {
+  "tokens": 39,
+  "derivable": 37,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.2 — Closed-loop pilot, 2026-12-16  Status EXPLORATORY_CLO"
+   },
+   {
+    "token": "103.6",
+    "context": "21229 | .048703 |  B2 vs B1: 40.1% lower validation regret, 103.6% higher shift regret. Directi"
+   }
+  ]
+ },
+ "g33/G33A_HISTORY_LATENT_REPORT.md": {
+  "tokens": 34,
+  "derivable": 33,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.3a — History bottleneck proxy study (2026-12-16)  Status DEVELOPMENT_LA"
+   }
+  ]
+ },
+ "g33/G33B_GEOMETRY_REPORT.md": {
+  "tokens": 46,
+  "derivable": 44,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.3b — geometry and non-bottleneck references (2026-12-16)  Status DEVELOPMENT_GE"
+   },
+   {
+    "token": "813399",
+    "context": "ries, 1785 training rows; held-out diagnostic behavior seed 813399, 300 histories per evaluation"
+   }
+  ]
+ },
+ "g33/G33C_TYPED_INTENT_REPORT.md": {
+  "tokens": 29,
+  "derivable": 27,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.3c — Typed inverse action proposal pilot (2026-12-16)  Status DEVELOPMENT_TY"
+   },
+   {
+    "token": "913300",
+    "context": " cost-shift, deterministic seed  ; history/observation seed 913300; 3 root beliefs and 3 reachab"
+   }
+  ]
+ },
+ "g34/G34A_HYBRID_REPORT.md": {
+  "tokens": 39,
+  "derivable": 34,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4a — Certified hybrid and nonlearned pruning control (2026-12-16)  Status DEVELOPMENT_HY"
+   },
+   {
+    "token": "29.31",
+    "context": "root calls. CERTIFIED reduces recursive Q counts vs FULL by 29.31% normal and 41.47% shift; vs "
+   },
+   {
+    "token": "41.47",
+    "context": "IED reduces recursive Q counts vs FULL by 29.31% normal and 41.47% shift; vs BOUND_ONLY only 1."
+   },
+   {
+    "token": "27.92",
+    "context": "s BOUND_ONLY only 1.94% and 6.50%. BOUND_ONLY already saves 27.92% and 37.40% vs FULL. Thus mos"
+   },
+   {
+    "token": "37.40",
+    "context": "Y only 1.94% and 6.50%. BOUND_ONLY already saves 27.92% and 37.40% vs FULL. Thus most of the ap"
+   }
+  ]
+ },
+ "g34/G34B_OPTIMIZED_SEARCH_REPORT.md": {
+  "tokens": 34,
+  "derivable": 32,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4b — Optimized recursive search and measured latency (2026-12-16)  Status DEVELOPMENT_OP"
+   },
+   {
+    "token": "933300",
+    "context": "lies (85 train, 25 validation, 25 cost shift), history seed 933300; 1785 training rows, R3 model"
+   }
+  ]
+ },
+ "g34/G34C1_CATALOGUE_SCALE_REPORT.md": {
+  "tokens": 26,
+  "derivable": 25,
+  "to_review": [
+   {
+    "token": "86,106",
+    "context": ".3889 ms/root (14,14,14,14) - LEARNED 2.5486 ms/root (85,90,86,106) Learned ~6.55x slower than l"
+   }
+  ]
+ },
+ "g34/G34C2_COSTLY_EVALUATOR_REPORT.md": {
+  "tokens": 43,
+  "derivable": 42,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.2 — Costly evaluator and public-proxy control (2026-12-16)  Status DEVELOPMENT_CO"
+   }
+  ]
+ },
+ "g34/G34C3_MISSPECIFICATION_REPORT.md": {
+  "tokens": 58,
+  "derivable": 56,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "— Parameter misspecification and matched audit calibration (2026-12-16)  Status DEVELOPMENT_MO"
+   },
+   {
+    "token": "1800",
+    "context": "meters) trained with Bernoulli cross entropy gradient, Adam 1800 steps batch48, three seeds 96"
+   }
+  ]
+ },
+ "g34/G34C4A_INTERVAL_GUARD_REPORT.md": {
+  "tokens": 39,
+  "derivable": 38,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "c.4a — Robust GO admissibility under parameter uncertainty (2026-12-16)  Status DEVELOPMENT_IN"
+   }
+  ]
+ },
+ "g34/G34C4B_SEQUENTIAL_MONITOR_REPORT.md": {
+  "tokens": 54,
+  "derivable": 50,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.4b — Sequential validity monitoring (2026-12-16)  Status DEVELOPMENT_SE"
+   },
+   {
+    "token": "8640",
+    "context": "amily aggregates, epoch summaries and sensitivity. Complete 8640 epoch rows reproducible by ru"
+   },
+   {
+    "token": "8640",
+    "context": "d policies, not equal-resource efficacy. 80,454 assertions; 8640 policy-period evaluations, no"
+   },
+   {
+    "token": ".011742",
+    "context": "e. Cost advantage abrupt expiry vs periodic at .0005 modest .011742 per period (1.68%). Break-eve"
+   }
+  ]
+ },
+ "g34/G34C4C_CONTROLLED_MONITOR_REPORT.md": {
+  "tokens": 64,
+  "derivable": 63,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "— Finite-horizon statistically controlled drift monitoring (2026-12-16)  Status DEVELOPMENT_CO"
+   }
+  ]
+ },
+ "g34/G34C4D_FRESHNESS_MONITOR_REPORT.md": {
+  "tokens": 107,
+  "derivable": 105,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "andomized drift onset, accumulated evidence and expiration (2026-12-16)  Status DEVELOPMENT_FR"
+   },
+   {
+    "token": "1104",
+    "context": "EXP6: one cumulative window per reference/end pair, at most 1104 comparisons, threshold .05/11"
+   }
+  ]
+ },
+ "g34/G34C5A_SHADOW_ROUTER_REPORT.md": {
+  "tokens": 157,
+  "derivable": 156,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5a — One-epoch shadow routing (2026-12-16)  Status DEVELOPMENT_SH"
+   }
+  ]
+ },
+ "g34/G34C5B_CLOSED_ROUTER_REPORT.md": {
+  "tokens": 280,
+  "derivable": 278,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5b — Closed-loop adaptive routing (2026-12-16)  Status DEVELOPMENT_CL"
+   },
+   {
+    "token": "51840",
+    "context": "ix fixed baselines, six learned fits, six expiry variants), 51840 policy-period evaluations exc"
+   }
+  ]
+ },
+ "g34/G34C5C_META_POMDP_REPORT.md": {
+  "tokens": 325,
+  "derivable": 317,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "4c.5c — Minimal budgeted knowledge and evidence Meta-POMDP (2026-12-16)  Status DEVELOPMENT_EX"
+   },
+   {
+    "token": "1728",
+    "context": "orizon 8, budgets 3/6/9 discrete units, eight policy types, 1728 family-budget-policy evaluati"
+   },
+   {
+    "token": "+13.68",
+    "context": "%), myopic 3.384193 (+6.78%), exact without audit 3.602611 (+13.68%), periodic2 3.753886 (+18.45"
+   },
+   {
+    "token": "+18.45",
+    "context": "exact without audit 3.602611 (+13.68%), periodic2 3.753886 (+18.45%), periodic4 4.226987 (+33.38"
+   },
+   {
+    "token": "+33.38",
+    "context": "+13.68%), periodic2 3.753886 (+18.45%), periodic4 4.226987 (+33.38%), frozen 5.025848 (+58.58%)."
+   },
+   {
+    "token": "+58.58",
+    "context": "6 (+18.45%), periodic4 4.226987 (+33.38%), frozen 5.025848 (+58.58%). All matched policies zero "
+   },
+   {
+    "token": "25.69",
+    "context": "56605, 2.0554 expected cap violations over eight decisions (25.69% per period), exact no-audit "
+   },
+   {
+    "token": "19.79",
+    "context": "ns (25.69% per period), exact no-audit 3.703770 and 1.5833 (19.79%), MPC3 3.802389 and 1.7764, "
+   }
+  ]
+ },
+ "g34/G34C5D_ROBUST_META_POMDP_REPORT.md": {
+  "tokens": 215,
+  "derivable": 212,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5d — Interval-guarded Knowledge Meta-POMDP (2026-12-16)  Status DEVELOPMENT_RO"
+   },
+   {
+    "token": "1620",
+    "context": " across all three regimes, budgets3/6/9, five policies, H6, 1620 family-budget-regime-policy e"
+   },
+   {
+    "token": "85.94",
+    "context": "t exact 2.446609 (+0.61%), mean memo states395.3 vs2811.9 (~85.94% fewer); inside loss 2.665319"
+   }
+  ]
+ },
+ "g34/G34C5E_ROBUST_SCALABILITY_REPORT.md": {
+  "tokens": 38,
+  "derivable": 35,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5e — Bounded robust scalability pilot — 2026-12-16  Status: DEVELOPMENT / "
+   },
+   {
+    "token": "98.38",
+    "context": "2.38% matched loss and +2.04% adverse in-box loss vs exact; 98.38% fewer total memo entries. Ex"
+   },
+   {
+    "token": "15,513",
+    "context": "loss vs exact; 98.38% fewer total memo entries. Exact H8 B6 15,513.75 entries vs MPC3 609.375, a"
+   }
+  ]
+ },
+ "g34/G34C5F1A_CLASSICAL_LIMITS_REPORT.md": {
+  "tokens": 32,
+  "derivable": 31,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5f.1a — Classical limits: horizon and budget — 2026-12-16  Status DEVELOPMENT / C"
+   }
+  ]
+ },
+ "g34/G34C5F1B_COUPLED_ALLOCATION_REPORT.md": {
+  "tokens": 40,
+  "derivable": 37,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5f.1b — Coupled knowledge allocation — 2026-12-16  Status DEVELOPMENT / C"
+   },
+   {
+    "token": "88.05",
+    "context": "ix coupled instances (nonnegative oracle gaps, zero mean); ~88.05% fewer subset scores. GREEDY "
+   },
+   {
+    "token": "97.66",
+    "context": "fewer subset scores. GREEDY +0.394% nominal mean loss with ~97.66% fewer scores. PAIR worse tha"
+   }
+  ]
+ },
+ "g34/G34C5F1C_MILP_REPORT.md": {
+  "tokens": 30,
+  "derivable": 28,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5f.1c — Structural MILP comparator — 2026-12-16  Status DEVELOPMENT / R"
+   },
+   {
+    "token": "2026",
+    "context": "c5f1c_milp_comparison.svg  ## Rectification de gouvernance (2026-12-16) Le mainteneur a corrig"
+   }
+  ]
+ },
+ "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md": {
+  "tokens": 59,
+  "derivable": 56,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "G3.4c.5f.2 / 5f.3a / 5f.4a — parallel developmental pilots, 2026-12-16  Status: REWORK & CONTI"
+   },
+   {
+    "token": "38.25",
+    "context": "094310683|.178173314|  JOINT reduces mean regret vs PRED by 38.25%, vs Q by 8.80%, vs RAW by 14"
+   },
+   {
+    "token": "14.46",
+    "context": "ces mean regret vs PRED by 38.25%, vs Q by 8.80%, vs RAW by 14.46%. Q vs JOINT seed means Q=.09"
+   }
+  ]
+ },
+ "g34/G34C5F3B_4B_REWORK_REPORT.md": {
+  "tokens": 67,
+  "derivable": 62,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5f.3b / 5f.4b — Parallel rework, 2026-12-16  Status DEVELOPMENT, RE"
+   },
+   {
+    "token": "3240",
+    "context": "ation. SHA256: source  ; A JSON  ; B JSON  . 720 A records, 3240 B rollout records, 1500 pair "
+   },
+   {
+    "token": "1500",
+    "context": " A JSON  ; B JSON  . 720 A records, 3240 B rollout records, 1500 pair diagnostic records; repe"
+   },
+   {
+    "token": "2211",
+    "context": "rows, 60 new test families, seeds  /223; three neural seeds 2211–2213. Reuse original four-sta"
+   },
+   {
+    "token": "2213",
+    "context": " 60 new test families, seeds  /223; three neural seeds 2211–2213. Reuse original four-state ph"
+   }
+  ]
+ },
+ "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md": {
+  "tokens": 78,
+  "derivable": 75,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "Parallel sequential ranking and decision-sensitive geometry 2026-12-16 | DEVELOPMENT | REWORK "
+   },
+   {
+    "token": "3744",
+    "context": "arallel.zip, SHA256  . Source SHA256  ; A JSON  ; B JSON  . 3744 A, 2520 B rollout, 984 B pair"
+   },
+   {
+    "token": "2520",
+    "context": "zip, SHA256  . Source SHA256  ; A JSON  ; B JSON  . 3744 A, 2520 B rollout, 984 B pair records"
+   }
+  ]
+ },
+ "g34/G34C5F3D_4D_SPECTRAL_REPORT.md": {
+  "tokens": 134,
+  "derivable": 90,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# G3.4c.5f.3d / 5f.4d + spectral transfer S1 — 2026-12-17 DEVELOPMENT, REWORK & C"
+   },
+   {
+    "token": "12000",
+    "context": "mark Python NumPy 2.3.5. Ten seeds  –249; each regime train 12000 and independent test 12000 ad"
+   },
+   {
+    "token": "12000",
+    "context": "n seeds  –249; each regime train 12000 and independent test 12000 adjacent observation pairs; s"
+   },
+   {
+    "token": ".989958",
+    "context": "or unpredictable|RAW|0|0|1|varies|  Canonical means stable [.989958,.749543,.198052,.010547]; unp"
+   },
+   {
+    "token": ".749543",
+    "context": "dictable|RAW|0|0|1|varies|  Canonical means stable [.989958,.749543,.198052,.010547]; unpredictab"
+   },
+   {
+    "token": ".198052",
+    "context": "|RAW|0|0|1|varies|  Canonical means stable [.989958,.749543,.198052,.010547]; unpredictable [.752"
+   },
+   {
+    "token": ".010547",
+    "context": "|1|varies|  Canonical means stable [.989958,.749543,.198052,.010547]; unpredictable [.752246,.192"
+   },
+   {
+    "token": ".752246",
+    "context": "ns stable [.989958,.749543,.198052,.010547]; unpredictable [.752246,.192583,.018307,.003997]. Pai"
+   },
+   {
+    "token": ".192583",
+    "context": "e [.989958,.749543,.198052,.010547]; unpredictable [.752246,.192583,.018307,.003997]. Paired seed"
+   },
+   {
+    "token": ".018307",
+    "context": "58,.749543,.198052,.010547]; unpredictable [.752246,.192583,.018307,.003997]. Paired seed-mean t "
+   },
+   {
+    "token": ".003997",
+    "context": "43,.198052,.010547]; unpredictable [.752246,.192583,.018307,.003997]. Paired seed-mean t interval"
+   },
+   {
+    "token": "+.399778",
+    "context": "ent): stable minus unpredictable TCCA k1 operational regret +.399778 [.396227,.403328]; k2 critica"
+   },
+   {
+    "token": ".396227",
+    "context": "le minus unpredictable TCCA k1 operational regret +.399778 [.396227,.403328]; k2 critical regret "
+   },
+   {
+    "token": ".403328",
+    "context": " unpredictable TCCA k1 operational regret +.399778 [.396227,.403328]; k2 critical regret +.817850"
+   },
+   {
+    "token": "+.817850",
+    "context": "ional regret +.399778 [.396227,.403328]; k2 critical regret +.817850 [.792740,.842960]. Note separ"
+   },
+   {
+    "token": ".792740",
+    "context": "et +.399778 [.396227,.403328]; k2 critical regret +.817850 [.792740,.842960]. Note separate datas"
+   },
+   {
+    "token": ".842960",
+    "context": "778 [.396227,.403328]; k2 critical regret +.817850 [.792740,.842960]. Note separate datasets unde"
+   },
+   {
+    "token": "2501",
+    "context": "d  (12/horizon), goal change publicly declared, 3 MLP seeds 2501–2503, 60 Adam epochs, exact c"
+   },
+   {
+    "token": "2503",
+    "context": "2/horizon), goal change publicly declared, 3 MLP seeds 2501–2503, 60 Adam epochs, exact curren"
+   },
+   {
+    "token": "11.72",
+    "context": ".73|72.64|2.79|3.92| |4|matched|256|0|0|244.42|244.42|10.62|11.72| |5|matched|64|.019736|.01973"
+   },
+   {
+    "token": "13.56",
+    "context": "14.67|222.36|5.39|6.28| |5|matched|100000|0|0|467.75|467.75|13.56|15.37|  H5 cap256 matched: ML"
+   },
+   {
+    "token": "-.002863",
+    "context": "|15.37|  H5 cap256 matched: ML - BOUND paired family regret -.002863 [95% descriptive t interval -"
+   },
+   {
+    "token": "-.007532",
+    "context": "D paired family regret -.002863 [95% descriptive t interval -.007532,.001805], 2 wins/10 ties/0 lo"
+   },
+   {
+    "token": ".001805",
+    "context": "family regret -.002863 [95% descriptive t interval -.007532,.001805], 2 wins/10 ties/0 losses; sh"
+   },
+   {
+    "token": "-.047429",
+    "context": "007532,.001805], 2 wins/10 ties/0 losses; shifted -.014817 [-.047429,.017795], 1 win/11 ties/0 los"
+   },
+   {
+    "token": ".017795",
+    "context": "01805], 2 wins/10 ties/0 losses; shifted -.014817 [-.047429,.017795], 1 win/11 ties/0 losses. Sam"
+   },
+   {
+    "token": "3060",
+    "context": ",19 audit-cost finite positive pairs; 134 low finite pairs. 3060 rollout records, 3600 pair re"
+   },
+   {
+    "token": "-.006360",
+    "context": "ntervals, 60 families, no multiplicity correction): matched -.006360 [-.015566,.002846], goal -.00"
+   },
+   {
+    "token": "-.015566",
+    "context": "60 families, no multiplicity correction): matched -.006360 [-.015566,.002846], goal -.004492 [-.01"
+   },
+   {
+    "token": ".002846",
+    "context": "es, no multiplicity correction): matched -.006360 [-.015566,.002846], goal -.004492 [-.011920,.00"
+   },
+   {
+    "token": "-.004492",
+    "context": "city correction): matched -.006360 [-.015566,.002846], goal -.004492 [-.011920,.002936], audit -.0"
+   },
+   {
+    "token": "-.011920",
+    "context": "ction): matched -.006360 [-.015566,.002846], goal -.004492 [-.011920,.002936], audit -.022359 [-.0"
+   },
+   {
+    "token": ".002936",
+    "context": "atched -.006360 [-.015566,.002846], goal -.004492 [-.011920,.002936], audit -.022359 [-.031803,-."
+   },
+   {
+    "token": "-.022359",
+    "context": "[-.015566,.002846], goal -.004492 [-.011920,.002936], audit -.022359 [-.031803,-.012915]. Pair vs "
+   },
+   {
+    "token": "-.031803",
+    "context": ".002846], goal -.004492 [-.011920,.002936], audit -.022359 [-.031803,-.012915]. Pair vs JOINT -.00"
+   },
+   {
+    "token": "-.012915",
+    "context": " goal -.004492 [-.011920,.002936], audit -.022359 [-.031803,-.012915]. Pair vs JOINT -.001176 [-.0"
+   },
+   {
+    "token": "-.013098",
+    "context": "audit -.022359 [-.031803,-.012915]. Pair vs JOINT -.001176 [-.013098,.010747], -.004681 [-.014239,"
+   },
+   {
+    "token": ".010747",
+    "context": "22359 [-.031803,-.012915]. Pair vs JOINT -.001176 [-.013098,.010747], -.004681 [-.014239,.004878]"
+   },
+   {
+    "token": "-.004681",
+    "context": "31803,-.012915]. Pair vs JOINT -.001176 [-.013098,.010747], -.004681 [-.014239,.004878], -.013656 "
+   },
+   {
+    "token": "-.014239",
+    "context": "2915]. Pair vs JOINT -.001176 [-.013098,.010747], -.004681 [-.014239,.004878], -.013656 [-.026144,"
+   },
+   {
+    "token": ".004878",
+    "context": "ir vs JOINT -.001176 [-.013098,.010747], -.004681 [-.014239,.004878], -.013656 [-.026144,-.001167"
+   },
+   {
+    "token": "-.013656",
+    "context": "T -.001176 [-.013098,.010747], -.004681 [-.014239,.004878], -.013656 [-.026144,-.001167]. Signal s"
+   },
+   {
+    "token": "-.026144",
+    "context": " [-.013098,.010747], -.004681 [-.014239,.004878], -.013656 [-.026144,-.001167]. Signal strongest o"
+   },
+   {
+    "token": "-.001167",
+    "context": "8,.010747], -.004681 [-.014239,.004878], -.013656 [-.026144,-.001167]. Signal strongest on declare"
+   }
+  ]
+ },
+ "g34/G34C5F3D_4D_SPECTRAL_SUPPLEMENT_REPORT.md": {
+  "tokens": 82,
+  "derivable": 65,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "# GCG-01 — Supplemental rework and spectral controls — 2026-12-17  DEVELOPMENT, REWORK & "
+   },
+   {
+    "token": "2592",
+    "context": ". All tested lower bounds validated; no false certificates. 2592 records, repeated seeds not i"
+   },
+   {
+    "token": "4320",
+    "context": " All methods use exact admissibility mask. 3600 rollout and 4320 pair records; finite positive"
+   },
+   {
+    "token": "-.002174",
+    "context": "us RANDOM paired mean (95% descriptive t interval): matched -.002174 [-.009562,.005213], goal -.00"
+   },
+   {
+    "token": "-.009562",
+    "context": "paired mean (95% descriptive t interval): matched -.002174 [-.009562,.005213], goal -.007971 [-.01"
+   },
+   {
+    "token": ".005213",
+    "context": "an (95% descriptive t interval): matched -.002174 [-.009562,.005213], goal -.007971 [-.014400,-.0"
+   },
+   {
+    "token": "-.007971",
+    "context": "tive t interval): matched -.002174 [-.009562,.005213], goal -.007971 [-.014400,-.001542], audit -."
+   },
+   {
+    "token": "-.014400",
+    "context": "erval): matched -.002174 [-.009562,.005213], goal -.007971 [-.014400,-.001542], audit -.007335 [-."
+   },
+   {
+    "token": "-.001542",
+    "context": "atched -.002174 [-.009562,.005213], goal -.007971 [-.014400,-.001542], audit -.007335 [-.015191,.0"
+   },
+   {
+    "token": "-.007335",
+    "context": "-.009562,.005213], goal -.007971 [-.014400,-.001542], audit -.007335 [-.015191,.000521]. Both firs"
+   },
+   {
+    "token": "-.015191",
+    "context": "005213], goal -.007971 [-.014400,-.001542], audit -.007335 [-.015191,.000521]. Both first actions "
+   },
+   {
+    "token": "40000",
+    "context": " .6171 within 1e-7, max orthogonality residual 4.16e-14. On 40000 mixed Gaussian pairs, estimat"
+   },
+   {
+    "token": "6600",
+    "context": "g, 600 train and 300 independent test episodes of length12 (6600 and 3300 adjacent pairs per r"
+   },
+   {
+    "token": "3300",
+    "context": "ain and 300 independent test episodes of length12 (6600 and 3300 adjacent pairs per regime). F"
+   },
+   {
+    "token": "+.496909",
+    "context": "1|  TCCA k1 stable-IID operational regret paired difference +.496909 [ .486182,.507636 ]. Perfect "
+   },
+   {
+    "token": ".486182",
+    "context": " stable-IID operational regret paired difference +.496909 [ .486182,.507636 ]. Perfect stable lat"
+   },
+   {
+    "token": ".507636",
+    "context": "IID operational regret paired difference +.496909 [ .486182,.507636 ]. Perfect stable latent pred"
+   }
+  ]
+ },
+ "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md": {
+  "tokens": 110,
+  "derivable": 91,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "01 — E1 spectral kernel factorial and A catalogue expansion 2026-12-17 | DEVELOPMENT | REWORK "
+   },
+   {
+    "token": "25,200",
+    "context": "y and its archived dependencies. A: 648 records. E1 and E2: 25,200 records each; 51,048 total re"
+   },
+   {
+    "token": "51,048",
+    "context": "pendencies. A: 648 records. E1 and E2: 25,200 records each; 51,048 total records, not independen"
+   },
+   {
+    "token": "58.08",
+    "context": "6|3.053| |11|FULL|0|100|987.71|10.752|  At n5 cap1, learned 58.08% fewer nodes and ~50.46% lowe"
+   },
+   {
+    "token": "50.46",
+    "context": "987.71|10.752|  At n5 cap1, learned 58.08% fewer nodes and ~50.46% lower mean time than MPC2, m"
+   },
+   {
+    "token": "-.002096",
+    "context": "antage minus predictive paired seed-mean difference matched -.002096 [-.004667,.000475], goal +.00"
+   },
+   {
+    "token": "-.004667",
+    "context": "us predictive paired seed-mean difference matched -.002096 [-.004667,.000475], goal +.006881 [-.00"
+   },
+   {
+    "token": "+.006881",
+    "context": "d-mean difference matched -.002096 [-.004667,.000475], goal +.006881 [-.002148,.015910], audit +.0"
+   },
+   {
+    "token": "-.002148",
+    "context": "ference matched -.002096 [-.004667,.000475], goal +.006881 [-.002148,.015910], audit +.004631 [-.0"
+   },
+   {
+    "token": ".015910",
+    "context": "atched -.002096 [-.004667,.000475], goal +.006881 [-.002148,.015910], audit +.004631 [-.011173,.0"
+   },
+   {
+    "token": "+.004631",
+    "context": "[-.004667,.000475], goal +.006881 [-.002148,.015910], audit +.004631 [-.011173,.020435]; 95% descr"
+   },
+   {
+    "token": "-.011173",
+    "context": ".000475], goal +.006881 [-.002148,.015910], audit +.004631 [-.011173,.020435]; 95% descriptive t i"
+   },
+   {
+    "token": ".020435",
+    "context": " goal +.006881 [-.002148,.015910], audit +.004631 [-.011173,.020435]; 95% descriptive t intervals"
+   },
+   {
+    "token": "+.001948",
+    "context": "iplicity correction. VERIFY1 advantage minus belief matched +.001948 [.000211,.003686], goal +.000"
+   },
+   {
+    "token": ".003686",
+    "context": "n. VERIFY1 advantage minus belief matched +.001948 [.000211,.003686], goal +.000585 [-.000536,.00"
+   },
+   {
+    "token": ".001705",
+    "context": "matched +.001948 [.000211,.003686], goal +.000585 [-.000536,.001705], audit +.001431 [-.002368,.0"
+   },
+   {
+    "token": "+.001431",
+    "context": " [.000211,.003686], goal +.000585 [-.000536,.001705], audit +.001431 [-.002368,.005230]. No stable"
+   },
+   {
+    "token": "-.002368",
+    "context": ".003686], goal +.000585 [-.000536,.001705], audit +.001431 [-.002368,.005230]. No stable advantage"
+   },
+   {
+    "token": ".005230",
+    "context": " goal +.000585 [-.000536,.001705], audit +.001431 [-.002368,.005230]. No stable advantage of deci"
+   }
+  ]
+ },
+ "g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md": {
+  "tokens": 98,
+  "derivable": 95,
+  "to_review": [
+   {
+    "token": "11,520",
+    "context": "nt target supervision intentionally; no equal label budget. 11,520 records, 120 families per reg"
+   },
+   {
+    "token": "2880",
+    "context": "Same budget and estimator, no privileged peak localization. 2880 records. Noiseless exact reco"
+   },
+   {
+    "token": "15,232",
+    "context": " Bundle GCG01_AEF_2026-12-17.zip SHA256  , all source, log, 15,232 raw records. Raw JSON SHA256 "
+   }
+  ]
+ },
+ "explain/g34c5e_results.svg": {
+  "tokens": 17,
+  "derivable": 16,
+  "to_review": [
+   {
+    "token": "98.4",
+    "context": "3 ; 3.588 ; 15.6 % ; MPC3 ; 1155 ; 3.375 ; 22.6 % ; MPC3 : −98.4 % d’états mémorisés ; +2.04 %"
+   }
+  ]
+ },
+ "explain/g34c5f1a_classical_limits.svg": {
+  "tokens": 6,
+  "derivable": 6,
+  "to_review": []
+ },
+ "explain/g34c5f1b_coupled_allocation.svg": {
+  "tokens": 8,
+  "derivable": 8,
+  "to_review": []
+ },
+ "explain/g34c5f1c_milp_comparison.svg": {
+  "tokens": 2,
+  "derivable": 2,
+  "to_review": []
+ },
+ "explain/g34c5f_parallel_pilots.svg": {
+  "tokens": 9,
+  "derivable": 8,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "3.4c.5f.3a / 5f.4a · Pilotes synthétiques CPU · 16 décembre 2026 ; A · Proposition d’action : "
+   }
+  ]
+ },
+ "explain/g34c5f3b4b_rework.svg": {
+  "tokens": 10,
+  "derivable": 9,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "; G3.4c.5f.3b / 5f.4b · pilotes exploratoires · 16 décembre 2026 ; A · Recherche locale, N48, "
+   }
+  ]
+ },
+ "explain/g34c5f4c_decision_geometry.svg": {
+  "tokens": 7,
+  "derivable": 6,
+  "to_review": [
+   {
+    "token": "62.8",
+    "context": "paration ; Fiabilité ; 7.6 % ; 43.8 % ; Objectif ; 41.2 % ; 62.8 % ; Historique ; 20.0 % ; 62."
+   }
+  ]
+ },
+ "explain/gcg01_e2_geometry_factorial.svg": {
+  "tokens": 10,
+  "derivable": 10,
+  "to_review": []
+ },
+ "explain/gcg01_f_sampling_projection.svg": {
+  "tokens": 4,
+  "derivable": 4,
+  "to_review": []
+ },
+ "explain/gcg01_spectral_supplement.svg": {
+  "tokens": 4,
+  "derivable": 4,
+  "to_review": []
+ },
+ "explain/gcg01_spectral_transfer_results.svg": {
+  "tokens": 9,
+  "derivable": 8,
+  "to_review": [
+   {
+    "token": "2026",
+    "context": "rtinence décisionnelle ; GCG-01 · S1 spectral · 17 décembre 2026 · 10 seeds · données synthéti"
+   }
+  ]
+ }
+}

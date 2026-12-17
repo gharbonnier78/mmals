@@ -1,0 +1,4 @@
+$ VENV_REVIEW/bin/python tools/compare_previous_audit.py /mnt/user-data/uploads/a8763072-GCG01_QUALIFICATION_KIT_2026-12-17.zip OUT/evidence_extracted raw/python_default results/compare_previous_audit.json
+{'archive': 'GCG01_5f_rework_parallel.zip', 'file': '5f_rework_B.json', 'section': 'pairs', 'rows': 1500, 'previous_deviations': 1019, 'deviations_here': 1019, 'previous_max': 5.960464477539062e-07, 'max_here': 5.960464477539062e-07, 'logged_examples': 10, 'examples_bit_identical': 10}
+{'archive': 'GCG01_5f_rework2_parallel.zip', 'file': '5f_rework2_B.json', 'section': 'pairs', 'rows': 984, 'previous_deviations': 575, 'deviations_here': 575, 'previous_max': 4.172325134277344e-07, 'max_here': 4.172325134277344e-07, 'logged_examples': 10, 'examples_bit_identical': 10}
+sections compared 18 with a different count, maximum or example: 0

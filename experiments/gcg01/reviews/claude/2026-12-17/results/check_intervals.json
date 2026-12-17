@@ -1,0 +1,935 @@
+{
+ "total": 67,
+ "matching": 67,
+ "checks": [
+  {
+   "campaign": "S1 primary",
+   "quantity": "mean canonical correlations stable=True",
+   "printed": [
+    0.989958,
+    0.749543,
+    0.198052,
+    0.010547
+   ],
+   "recomputed": [
+    0.98995827,
+    0.74954299,
+    0.19805175,
+    0.01054724
+   ],
+   "match": true
+  },
+  {
+   "campaign": "S1 primary",
+   "quantity": "mean canonical correlations stable=False",
+   "printed": [
+    0.752246,
+    0.192583,
+    0.018307,
+    0.003997
+   ],
+   "recomputed": [
+    0.75224558,
+    0.19258292,
+    0.01830747,
+    0.00399656
+   ],
+   "match": true
+  },
+  {
+   "campaign": "S1 primary",
+   "quantity": "max identity residual",
+   "printed": [
+    4.3521e-14
+   ],
+   "recomputed": [
+    4.35207e-14
+   ],
+   "match": true
+  },
+  {
+   "campaign": "S1 primary",
+   "quantity": "TCCA k1 operational regret, stable-unpredictable",
+   "printed": [
+    0.399778,
+    0.396227,
+    0.403328
+   ],
+   "recomputed": [
+    0.39977788,
+    0.39622735,
+    0.40332842
+   ],
+   "match": true
+  },
+  {
+   "campaign": "S1 primary",
+   "quantity": "TCCA k2 critical regret, stable-unpredictable",
+   "printed": [
+    0.81785,
+    0.79274,
+    0.84296
+   ],
+   "recomputed": [
+    0.81785,
+    0.79273957,
+    0.84296043
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3d A",
+   "quantity": "H5 cap256 ML-BOUND matched",
+   "printed": [
+    -0.002863,
+    -0.007532,
+    0.001805
+   ],
+   "recomputed": [
+    -0.00286314,
+    -0.00753174,
+    0.00180546
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3d A",
+   "quantity": "H5 cap256 win/tie/loss matched",
+   "printed": [
+    2,
+    10,
+    0
+   ],
+   "recomputed": [
+    2.0,
+    10.0,
+    0.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3d A",
+   "quantity": "H5 cap256 ML-BOUND goal_shift",
+   "printed": [
+    -0.014817,
+    -0.047429,
+    0.017795
+   ],
+   "recomputed": [
+    -0.014817,
+    -0.04742899,
+    0.01779499
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3d A",
+   "quantity": "H5 cap256 win/tie/loss goal_shift",
+   "printed": [
+    1,
+    11,
+    0
+   ],
+   "recomputed": [
+    1.0,
+    11.0,
+    0.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4d B",
+   "quantity": "PAIR-RANDOM matched",
+   "printed": [
+    -0.00636,
+    -0.015566,
+    0.002846
+   ],
+   "recomputed": [
+    -0.00635992,
+    -0.01556623,
+    0.00284639
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4d B",
+   "quantity": "PAIR-JOINT matched",
+   "printed": [
+    -0.001176,
+    -0.013098,
+    0.010747
+   ],
+   "recomputed": [
+    -0.00117563,
+    -0.01309842,
+    0.01074716
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4d B",
+   "quantity": "PAIR-RANDOM goal_shift",
+   "printed": [
+    -0.004492,
+    -0.01192,
+    0.002936
+   ],
+   "recomputed": [
+    -0.00449204,
+    -0.0119199,
+    0.00293582
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4d B",
+   "quantity": "PAIR-JOINT goal_shift",
+   "printed": [
+    -0.004681,
+    -0.014239,
+    0.004878
+   ],
+   "recomputed": [
+    -0.00468055,
+    -0.01423917,
+    0.00487806
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4d B",
+   "quantity": "PAIR-RANDOM audit_shift",
+   "printed": [
+    -0.022359,
+    -0.031803,
+    -0.012915
+   ],
+   "recomputed": [
+    -0.02235874,
+    -0.03180258,
+    -0.01291489
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4d B",
+   "quantity": "PAIR-JOINT audit_shift",
+   "printed": [
+    -0.013656,
+    -0.026144,
+    -0.001167
+   ],
+   "recomputed": [
+    -0.01365574,
+    -0.02614422,
+    -0.00116726
+   ],
+   "match": true
+  },
+  {
+   "campaign": "supplement B",
+   "quantity": "PAIR-RANDOM matched",
+   "printed": [
+    -0.002174,
+    -0.009562,
+    0.005213
+   ],
+   "recomputed": [
+    -0.0021745,
+    -0.00956205,
+    0.00521305
+   ],
+   "match": true
+  },
+  {
+   "campaign": "supplement B",
+   "quantity": "PAIR-RANDOM goal_shift",
+   "printed": [
+    -0.007971,
+    -0.0144,
+    -0.001542
+   ],
+   "recomputed": [
+    -0.00797082,
+    -0.01439951,
+    -0.00154213
+   ],
+   "match": true
+  },
+  {
+   "campaign": "supplement B",
+   "quantity": "PAIR-RANDOM audit_shift",
+   "printed": [
+    -0.007335,
+    -0.015191,
+    0.000521
+   ],
+   "recomputed": [
+    -0.0073351,
+    -0.01519123,
+    0.00052102
+   ],
+   "match": true
+  },
+  {
+   "campaign": "supplement S",
+   "quantity": "TCCA k1 operational regret, stable-IID",
+   "printed": [
+    0.496909,
+    0.486182,
+    0.507636
+   ],
+   "recomputed": [
+    0.49690909,
+    0.4861823,
+    0.50763588
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E2",
+   "quantity": "k2 DIRECT ADVANTAGE-PREDICTIVE matched",
+   "printed": [
+    -0.002096,
+    -0.004667,
+    0.000475
+   ],
+   "recomputed": [
+    -0.00209621,
+    -0.00466707,
+    0.00047464
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E2",
+   "quantity": "k2 VERIFY1 ADVANTAGE-BELIEF matched",
+   "printed": [
+    0.001948,
+    0.000211,
+    0.003686
+   ],
+   "recomputed": [
+    0.00194849,
+    0.00021053,
+    0.00368645
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E2",
+   "quantity": "k2 DIRECT ADVANTAGE-PREDICTIVE goal",
+   "printed": [
+    0.006881,
+    -0.002148,
+    0.01591
+   ],
+   "recomputed": [
+    0.00688085,
+    -0.00214845,
+    0.01591015
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E2",
+   "quantity": "k2 VERIFY1 ADVANTAGE-BELIEF goal",
+   "printed": [
+    0.000585,
+    -0.000536,
+    0.001705
+   ],
+   "recomputed": [
+    0.00058458,
+    -0.00053614,
+    0.0017053
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E2",
+   "quantity": "k2 DIRECT ADVANTAGE-PREDICTIVE audit",
+   "printed": [
+    0.004631,
+    -0.011173,
+    0.020435
+   ],
+   "recomputed": [
+    0.00463104,
+    -0.01117324,
+    0.02043532
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E2",
+   "quantity": "k2 VERIFY1 ADVANTAGE-BELIEF audit",
+   "printed": [
+    0.001431,
+    -0.002368,
+    0.00523
+   ],
+   "recomputed": [
+    0.00143075,
+    -0.0023682,
+    0.0052297
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E1-A",
+   "quantity": "11 actions: nodes saved by LEARNED vs MPC2 (%)",
+   "printed": [
+    58.08
+   ],
+   "recomputed": [
+    58.0818
+   ],
+   "match": true
+  },
+  {
+   "campaign": "E1-A",
+   "quantity": "11 actions: time saved by LEARNED vs MPC2 (%)",
+   "printed": [
+    50.46
+   ],
+   "recomputed": [
+    50.4552
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4a",
+   "quantity": "JOINT regret reduction vs PRED (%)",
+   "printed": [
+    38.25
+   ],
+   "recomputed": [
+    38.2502
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4a",
+   "quantity": "JOINT vs PRED win/tie/loss over 50 families",
+   "printed": [
+    35,
+    2,
+    13
+   ],
+   "recomputed": [
+    35.0,
+    2.0,
+    13.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4a",
+   "quantity": "JOINT regret reduction vs Q (%)",
+   "printed": [
+    8.8
+   ],
+   "recomputed": [
+    8.8008
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4a",
+   "quantity": "JOINT vs Q win/tie/loss over 50 families",
+   "printed": [
+    25,
+    13,
+    12
+   ],
+   "recomputed": [
+    25.0,
+    13.0,
+    12.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4a",
+   "quantity": "JOINT regret reduction vs RAW (%)",
+   "printed": [
+    14.46
+   ],
+   "recomputed": [
+    14.4569
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4a",
+   "quantity": "JOINT vs RAW win/tie/loss over 50 families",
+   "printed": [
+    32,
+    4,
+    14
+   ],
+   "recomputed": [
+    32.0,
+    4.0,
+    14.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3b",
+   "quantity": "LEARNED vs MARGINAL win/tie/loss N16 budget 16",
+   "printed": [
+    0,
+    6,
+    2
+   ],
+   "recomputed": [
+    0.0,
+    6.0,
+    2.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3b",
+   "quantity": "LEARNED vs MARGINAL win/tie/loss N16 budget 64",
+   "printed": [
+    0,
+    7,
+    1
+   ],
+   "recomputed": [
+    0.0,
+    7.0,
+    1.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3b",
+   "quantity": "LEARNED vs MARGINAL win/tie/loss N32 budget 16",
+   "printed": [
+    0,
+    6,
+    2
+   ],
+   "recomputed": [
+    0.0,
+    6.0,
+    2.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3b",
+   "quantity": "LEARNED vs MARGINAL win/tie/loss N32 budget 64",
+   "printed": [
+    0,
+    6,
+    2
+   ],
+   "recomputed": [
+    0.0,
+    6.0,
+    2.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3b",
+   "quantity": "LEARNED vs MARGINAL win/tie/loss N48 budget 16",
+   "printed": [
+    0,
+    5,
+    3
+   ],
+   "recomputed": [
+    0.0,
+    5.0,
+    3.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3b",
+   "quantity": "LEARNED vs MARGINAL win/tie/loss N48 budget 64",
+   "printed": [
+    0,
+    7,
+    1
+   ],
+   "recomputed": [
+    0.0,
+    7.0,
+    1.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3c",
+   "quantity": "k1 ML vs MPC2 win/tie/loss H5 matched",
+   "printed": [
+    2,
+    21,
+    1
+   ],
+   "recomputed": [
+    2.0,
+    21.0,
+    1.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3c",
+   "quantity": "k1 ML vs MPC2 win/tie/loss H4 matched",
+   "printed": [
+    0,
+    21,
+    3
+   ],
+   "recomputed": [
+    0.0,
+    21.0,
+    3.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3c",
+   "quantity": "k1 ML vs MPC2 win/tie/loss H4 goal_shift",
+   "printed": [
+    0,
+    23,
+    1
+   ],
+   "recomputed": [
+    0.0,
+    23.0,
+    1.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.3c",
+   "quantity": "k1 ML vs MPC2 win/tie/loss H5 goal_shift",
+   "printed": [
+    0,
+    22,
+    2
+   ],
+   "recomputed": [
+    0.0,
+    22.0,
+    2.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4c",
+   "quantity": "JOINT_PAIR vs JOINT win/tie/loss matched",
+   "printed": [
+    34,
+    14,
+    12
+   ],
+   "recomputed": [
+    34.0,
+    14.0,
+    12.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4c",
+   "quantity": "regret reduction matched (%)",
+   "printed": [
+    32.9
+   ],
+   "recomputed": [
+    32.863
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4c",
+   "quantity": "JOINT_PAIR vs JOINT win/tie/loss goal_shift",
+   "printed": [
+    19,
+    30,
+    11
+   ],
+   "recomputed": [
+    19.0,
+    30.0,
+    11.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4c",
+   "quantity": "regret reduction goal_shift (%)",
+   "printed": [
+    41.7
+   ],
+   "recomputed": [
+    41.7
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4c",
+   "quantity": "JOINT_PAIR vs JOINT win/tie/loss audit_shift",
+   "printed": [
+    23,
+    24,
+    13
+   ],
+   "recomputed": [
+    23.0,
+    24.0,
+    13.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.4c",
+   "quantity": "regret reduction audit_shift (%)",
+   "printed": [
+    7.9
+   ],
+   "recomputed": [
+    7.91
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1c",
+   "quantity": "N96 greedy mean loss excess (%)",
+   "printed": [
+    0.979
+   ],
+   "recomputed": [
+    0.97889
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1c",
+   "quantity": "N96 Beam8 mean loss excess (%)",
+   "printed": [
+    0.362
+   ],
+   "recomputed": [
+    0.36247
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1c",
+   "quantity": "N96 median time ratio MILP/greedy",
+   "printed": [
+    24.7
+   ],
+   "recomputed": [
+    24.696
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1c",
+   "quantity": "N96 median time ratio MILP/Beam8",
+   "printed": [
+    3.26
+   ],
+   "recomputed": [
+    3.2642
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1c",
+   "quantity": "optimal statuses",
+   "printed": [
+    30
+   ],
+   "recomputed": [
+    30.0
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.2",
+   "quantity": "B2 vs B1 regret, validation reduction and shift increase (%)",
+   "printed": [
+    40.1,
+    103.6
+   ],
+   "recomputed": [
+    40.065,
+    103.588
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4a",
+   "quantity": "recursive Q counts saved, validation: CERTIFIED/FULL, BOUND/FULL, CERTIFIED/BOUND (%)",
+   "printed": [
+    29.31,
+    27.92,
+    1.94
+   ],
+   "recomputed": [
+    29.314,
+    27.9172,
+    1.9377
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4a",
+   "quantity": "recursive Q counts saved, shift: CERTIFIED/FULL, BOUND/FULL, CERTIFIED/BOUND (%)",
+   "printed": [
+    41.47,
+    37.4,
+    6.5
+   ],
+   "recomputed": [
+    41.468,
+    37.3978,
+    6.5016
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4c.4b",
+   "quantity": "cost advantage, abrupt",
+   "printed": [
+    0.011742
+   ],
+   "recomputed": [
+    0.01174232
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4c.4b",
+   "quantity": "same, in % of the periodic cost",
+   "printed": [
+    1.68
+   ],
+   "recomputed": [
+    1.6774
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4c.5c",
+   "quantity": "matched B6 excess cost: MPC3, myopic, no audit, periodic2, periodic4, frozen (%)",
+   "printed": [
+    2.49,
+    6.78,
+    13.68,
+    18.45,
+    33.38,
+    58.58
+   ],
+   "recomputed": [
+    2.4917,
+    6.7839,
+    13.6758,
+    18.4491,
+    33.3771,
+    58.5842
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4c.5c",
+   "quantity": "mismatch B6 violations per period: exact, no audit (%)",
+   "printed": [
+    25.69,
+    19.79
+   ],
+   "recomputed": [
+    25.6926,
+    19.7917
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4c.5d",
+   "quantity": "MPC3 memo states saved, matched B6 (%)",
+   "printed": [
+    85.94
+   ],
+   "recomputed": [
+    85.9419
+   ],
+   "match": true
+  },
+  {
+   "campaign": "G3.4c.5e",
+   "quantity": "H8 B9 MPC3: matched loss, in-box loss, memo entries saved (%)",
+   "printed": [
+    2.38,
+    2.04,
+    98.38
+   ],
+   "recomputed": [
+    2.3806,
+    2.0421,
+    98.381
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1b",
+   "quantity": "N16 B4 subset scores saved: BEAM8, GREEDY (%)",
+   "printed": [
+    88.05,
+    97.66
+   ],
+   "recomputed": [
+    88.0479,
+    97.6559
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1b",
+   "quantity": "N16 B4 GREEDY nominal loss excess (%)",
+   "printed": [
+    0.394
+   ],
+   "recomputed": [
+    0.39371
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1b",
+   "quantity": "N48 B12 BEAM8 vs GREEDY: loss reduction (%)",
+   "printed": [
+    0.768
+   ],
+   "recomputed": [
+    0.76805
+   ],
+   "match": true
+  },
+  {
+   "campaign": "5f.1b",
+   "quantity": "N48 B12 BEAM8 vs GREEDY: subset scores ratio",
+   "printed": [
+    7.03
+   ],
+   "recomputed": [
+    7.0271
+   ],
+   "match": true
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+$ VENV_REVIEW/bin/python tools/check_rounded_milp.py CHECKOUT/experiments/gcg01 OUT/evidence_extracted results/check_rounded_milp.json
+{'values': 797, 'equal': 791, 'worst_rounding_error': 4.999999455890247e-05, 'record_values_not_a_faithful_rounding': 0, 'all_value_differences_are_medians_of_rounded_times': True}
+renamed or missing keys: ["(['mean_loss'], ['loss', 'mean_gap', 'optimal'])", "(['provenance'], [])", "([], ['edges', 'lower_bound'])", "([], ['gap_to_milp'])"]

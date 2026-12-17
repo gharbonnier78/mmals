@@ -1,0 +1,26 @@
+$ VENV_REVIEW/bin/python tools/replay_node.py /home/claude/node2216/package/bin/node CHECKOUT/experiments/gcg01 raw/node
+s0/s0.mjs                          EXACT                                  0.3s scalars=274 exact=274 outside=0 timing=0 struct=0
+s0/s02_coverage.mjs                EXACT                                  0.4s scalars=282 exact=282 outside=0 timing=0 struct=0
+s0/s03_oracle.mjs                  EXACT                                  0.6s scalars=13438 exact=13438 outside=0 timing=0 struct=0
+g31/baseline_pilot.mjs             STRUCTURE_DIFFERS/EXACT               11.3s scalars=2462 exact=2462 outside=0 timing=0 struct=1
+g32/closed_loop.mjs                EXACT                                 12.6s scalars=8589 exact=8589 outside=0 timing=0 struct=0
+g33/geometry_pilot.mjs             STRICT                                11.1s scalars=17407 exact=16632 outside=0 timing=0 struct=0
+g33/history_latent.mjs             EXACT                                  7.4s scalars=9913 exact=9913 outside=0 timing=0 struct=0
+g33/typed_intent.mjs               STRICT                                22.7s scalars=10210 exact=10192 outside=0 timing=0 struct=0
+g34/catalogue_scale.mjs            EXACT                                  2.0s scalars=106856 exact=106856 outside=0 timing=181 struct=0
+g34/classical_limits.mjs           EXACT                                  5.3s scalars=5812 exact=5812 outside=0 timing=468 struct=0
+g34/closed_router.mjs              EXACT                                 20.9s scalars=35331 exact=35331 outside=0 timing=0 struct=0
+g34/controlled_monitor.mjs         EXACT                                  2.2s scalars=13614 exact=13614 outside=0 timing=0 struct=0
+g34/costly_evaluator.mjs           EXACT                                  1.9s scalars=51946 exact=51946 outside=0 timing=728 struct=0
+g34/coupled_allocation.mjs         EXACT                                  0.7s scalars=7066 exact=7066 outside=0 timing=355 struct=0
+g34/freshness_monitor.mjs          EXACT                                  3.4s scalars=21615 exact=21615 outside=0 timing=0 struct=0
+g34/hybrid.mjs                     EXACT                                  3.0s scalars=11591 exact=11591 outside=0 timing=0 struct=0
+g34/hybrid_bound_control.mjs       EXACT                                  3.2s scalars=14485 exact=14485 outside=0 timing=0 struct=0
+g34/interval_guard.mjs             EXACT                                  1.7s scalars=69185 exact=69185 outside=0 timing=0 struct=0
+g34/meta_pomdp.mjs                 EXACT                                  2.6s scalars=28477 exact=28477 outside=0 timing=0 struct=0
+g34/misspecification.mjs           STRICT                                 1.3s scalars=42083 exact=40868 outside=0 timing=0 struct=0
+g34/optimized_search.mjs           EXACT                                 34.6s scalars=61207 exact=61207 outside=0 timing=126 struct=0
+g34/robust_meta_pomdp.mjs          EXACT                                  1.9s scalars=26607 exact=26607 outside=0 timing=0 struct=0
+g34/robust_scalability.mjs         EXACT                                  2.6s scalars=4409 exact=4409 outside=0 timing=432 struct=0
+g34/sequential_monitor.mjs         STRUCTURE_DIFFERS/EXACT                1.5s scalars=11208 exact=11208 outside=0 timing=0 struct=1
+g34/shadow_router.mjs              EXACT                                  8.3s scalars=8554 exact=8554 outside=0 timing=0 struct=0

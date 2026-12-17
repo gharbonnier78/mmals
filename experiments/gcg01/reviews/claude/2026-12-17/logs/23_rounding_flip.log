@@ -1,0 +1,4 @@
+$ VENV_PINNED/bin/python tools/probe_rounding_flip.py CHECKOUT/experiments/gcg01 results/probe_rounding_flip.json
+SkylakeX {'test_samples': 3300, 'regret': 0.47878787878787876, 'goal_correlations': [0.9999999999996729, 0.7972092461520248], 'samples_with_predicted_value_below_1e_10': 141, 'largest_of_them': 2.8315251619087656e-13, 'next_smallest': 0.0006309148264867716, 'chosen_action_1': 3300}
+Haswell {'test_samples': 3300, 'regret': 0.48454545454545456, 'goal_correlations': [0.9999999999998026, 0.7972092461520179], 'samples_with_predicted_value_below_1e_10': 141, 'largest_of_them': 2.352376106407039e-13, 'next_smallest': 0.0006309148265080372, 'chosen_action_1': 3159}
+the predicted value of the affected samples is zero up to rounding; its sign, hence the action, is decided by the last bits

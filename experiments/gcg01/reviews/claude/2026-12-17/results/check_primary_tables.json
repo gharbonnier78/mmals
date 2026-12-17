@@ -1,0 +1,518 @@
+[
+ {
+  "where": "S1 k1 stable PCA regret",
+  "printed": ".399858",
+  "regenerated": 0.39985754827204556,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable PCA regret",
+  "printed": ".813008",
+  "regenerated": 0.8130083333333333,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable PCA recall",
+  "printed": ".001010",
+  "regenerated": 0.00101010101010101,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable PCA prediction_mse",
+  "printed": ".995967",
+  "regenerated": 0.9959667135099856,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable TCCA regret",
+  "printed": ".399836",
+  "regenerated": 0.39983623200589286,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable TCCA regret",
+  "printed": ".816942",
+  "regenerated": 0.8169416666666667,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable TCCA recall",
+  "printed": ".028460",
+  "regenerated": 0.028459522657635863,
+  "match": true
+ },
+ {
+  "where": "S1 k1 stable TCCA prediction_mse",
+  "printed": ".019881",
+  "regenerated": 0.019881135908313502,
+  "match": true
+ },
+ {
+  "where": "S1 k1 unpredictable TCCA regret",
+  "printed": ".00005835",
+  "regenerated": 5.834740085869852e-05,
+  "match": true
+ },
+ {
+  "where": "S1 k1 unpredictable TCCA regret",
+  "printed": ".804367",
+  "regenerated": 0.8043666666666667,
+  "match": true
+ },
+ {
+  "where": "S1 k1 unpredictable TCCA recall",
+  "printed": ".002832",
+  "regenerated": 0.0028319082528151427,
+  "match": true
+ },
+ {
+  "where": "S1 k1 unpredictable TCCA prediction_mse",
+  "printed": ".435393",
+  "regenerated": 0.435393383629965,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable PCA regret",
+  "printed": ".135714",
+  "regenerated": 0.13571412692527168,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable PCA regret",
+  "printed": ".817383",
+  "regenerated": 0.8173833333333334,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable PCA recall",
+  "printed": ".042099",
+  "regenerated": 0.042099098116618335,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable PCA prediction_mse",
+  "printed": ".626478",
+  "regenerated": 0.6264775706504673,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable TCCA regret",
+  "printed": ".00001665",
+  "regenerated": 1.6646554188906042e-05,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable TCCA regret",
+  "printed": ".818292",
+  "regenerated": 0.8182916666666666,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable TCCA recall",
+  "printed": ".038873",
+  "regenerated": 0.03887324789615895,
+  "match": true
+ },
+ {
+  "where": "S1 k2 stable TCCA prediction_mse",
+  "printed": ".230166",
+  "regenerated": 0.23016626940221016,
+  "match": true
+ },
+ {
+  "where": "S1 k2 unpredictable TCCA regret",
+  "printed": ".00003780",
+  "regenerated": 3.779785986867485e-05,
+  "match": true
+ },
+ {
+  "where": "S1 k2 unpredictable TCCA regret",
+  "printed": ".000442",
+  "regenerated": 0.0004416666666666667,
+  "match": true
+ },
+ {
+  "where": "S1 k2 unpredictable TCCA recall",
+  "printed": "1.000000",
+  "regenerated": 1.0,
+  "match": true
+ },
+ {
+  "where": "S1 k2 unpredictable TCCA prediction_mse",
+  "printed": ".702157",
+  "regenerated": 0.7021567965034624,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 64 BOUND regret",
+  "printed": ".136531",
+  "regenerated": 0.13653110501763135,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 64 ML regret",
+  "printed": ".116497",
+  "regenerated": 0.11649671517467611,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 64 BOUND nodes",
+  "printed": "66.73",
+  "regenerated": 66.73180238951818,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 64 ML nodes",
+  "printed": "72.64",
+  "regenerated": 72.63994041126482,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 256 BOUND regret",
+  "printed": "0",
+  "regenerated": 0.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 256 ML regret",
+  "printed": "0",
+  "regenerated": 0.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 256 BOUND nodes",
+  "printed": "244.42",
+  "regenerated": 244.4247410291152,
+  "match": true
+ },
+ {
+  "where": "5f.3d H4 matched cap 256 ML nodes",
+  "printed": "244.42",
+  "regenerated": 244.4247410291152,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 64 BOUND regret",
+  "printed": ".019736",
+  "regenerated": 0.019736148584788935,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 64 ML regret",
+  "printed": ".019736",
+  "regenerated": 0.019736148584788935,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 64 BOUND nodes",
+  "printed": "64",
+  "regenerated": 64.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 64 ML nodes",
+  "printed": "64",
+  "regenerated": 64.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 256 BOUND regret",
+  "printed": ".004536",
+  "regenerated": 0.004535768551976164,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 256 ML regret",
+  "printed": ".001673",
+  "regenerated": 0.001672630336575165,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 256 BOUND nodes",
+  "printed": "257.63",
+  "regenerated": 257.6342325154617,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 256 ML nodes",
+  "printed": "272.84",
+  "regenerated": 272.844827021204,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 goal shift cap 256 BOUND regret",
+  "printed": ".014817",
+  "regenerated": 0.01481699783044684,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 goal shift cap 256 ML regret",
+  "printed": "0",
+  "regenerated": 0.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 goal shift cap 256 BOUND nodes",
+  "printed": "214.67",
+  "regenerated": 214.66666666666666,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 goal shift cap 256 ML nodes",
+  "printed": "222.36",
+  "regenerated": 222.36334480900047,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 100000 BOUND regret",
+  "printed": "0",
+  "regenerated": 0.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 100000 ML regret",
+  "printed": "0",
+  "regenerated": 0.0,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 100000 BOUND nodes",
+  "printed": "467.75",
+  "regenerated": 467.7540636573715,
+  "match": true
+ },
+ {
+  "where": "5f.3d H5 matched cap 100000 ML nodes",
+  "printed": "467.75",
+  "regenerated": 467.7540636573715,
+  "match": true
+ },
+ {
+  "where": "5f.4d MPC1 matched",
+  "printed": ".020018",
+  "regenerated": 0.02001802813108623,
+  "match": true
+ },
+ {
+  "where": "5f.4d MPC1 goal_shift",
+  "printed": ".002735",
+  "regenerated": 0.0027351243389690232,
+  "match": true
+ },
+ {
+  "where": "5f.4d MPC1 audit_shift",
+  "printed": ".00000588",
+  "regenerated": 5.884173240080133e-06,
+  "match": true
+ },
+ {
+  "where": "5f.4d RAW matched",
+  "printed": ".091645",
+  "regenerated": 0.09164547403267091,
+  "match": true
+ },
+ {
+  "where": "5f.4d RAW goal_shift",
+  "printed": ".030640",
+  "regenerated": 0.030640101746264557,
+  "match": true
+ },
+ {
+  "where": "5f.4d RAW audit_shift",
+  "printed": ".034437",
+  "regenerated": 0.03443719214888245,
+  "match": true
+ },
+ {
+  "where": "5f.4d Q matched",
+  "printed": ".081863",
+  "regenerated": 0.081863034853483,
+  "match": true
+ },
+ {
+  "where": "5f.4d Q goal_shift",
+  "printed": ".033716",
+  "regenerated": 0.03371626370502401,
+  "match": true
+ },
+ {
+  "where": "5f.4d Q audit_shift",
+  "printed": ".040335",
+  "regenerated": 0.04033499122337457,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT matched",
+  "printed": ".084433",
+  "regenerated": 0.08443257304444593,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT goal_shift",
+  "printed": ".029992",
+  "regenerated": 0.029992266500941084,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT audit_shift",
+  "printed": ".058868",
+  "regenerated": 0.058867592511038506,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT_RANDOM matched",
+  "printed": ".089617",
+  "regenerated": 0.08961686875918978,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT_RANDOM goal_shift",
+  "printed": ".029804",
+  "regenerated": 0.029803751558561277,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT_RANDOM audit_shift",
+  "printed": ".067571",
+  "regenerated": 0.06757058876534543,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT_PAIR matched",
+  "printed": ".083257",
+  "regenerated": 0.08325694622421606,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT_PAIR goal_shift",
+  "printed": ".025312",
+  "regenerated": 0.025311711522867073,
+  "match": true
+ },
+ {
+  "where": "5f.4d JOINT_PAIR audit_shift",
+  "printed": ".045212",
+  "regenerated": 0.04521185069572824,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs reliability JOINT",
+  "printed": "11.11",
+  "regenerated": 11.11111111111111,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs reliability JOINT_RANDOM",
+  "printed": "31.75",
+  "regenerated": 31.746031746031743,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs reliability JOINT_PAIR",
+  "printed": "40.48",
+  "regenerated": 40.476190476190474,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs reliability RAW",
+  "printed": "40.48",
+  "regenerated": 40.476190476190474,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs reliability Q",
+  "printed": "27.78",
+  "regenerated": 27.77777777777778,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs goal JOINT",
+  "printed": "48.15",
+  "regenerated": 48.148148148148145,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs goal JOINT_RANDOM",
+  "printed": "38.89",
+  "regenerated": 38.88888888888889,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs goal JOINT_PAIR",
+  "printed": "48.15",
+  "regenerated": 48.148148148148145,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs goal RAW",
+  "printed": "40.74",
+  "regenerated": 40.74074074074074,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs goal Q",
+  "printed": "38.89",
+  "regenerated": 38.88888888888889,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs history JOINT",
+  "printed": "17.28",
+  "regenerated": 17.28395061728395,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs history JOINT_RANDOM",
+  "printed": "54.32",
+  "regenerated": 54.32098765432099,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs history JOINT_PAIR",
+  "printed": "56.79",
+  "regenerated": 56.79012345679012,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs history RAW",
+  "printed": "56.79",
+  "regenerated": 56.79012345679012,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs history Q",
+  "printed": "39.51",
+  "regenerated": 39.50617283950617,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs audit cost JOINT",
+  "printed": "22.81",
+  "regenerated": 22.807017543859647,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs audit cost JOINT_RANDOM",
+  "printed": "8.77",
+  "regenerated": 8.771929824561402,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs audit cost JOINT_PAIR",
+  "printed": "21.05",
+  "regenerated": 21.052631578947366,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs audit cost RAW",
+  "printed": "47.37",
+  "regenerated": 47.368421052631575,
+  "match": true
+ },
+ {
+  "where": "5f.4d pairs audit cost Q",
+  "printed": "28.07",
+  "regenerated": 28.07017543859649,
+  "match": true
+ }
+]

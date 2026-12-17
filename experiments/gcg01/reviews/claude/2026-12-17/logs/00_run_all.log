@@ -1,0 +1,61 @@
+=== 01_archives  2026-12-17T22:53:07Z
+    exit=0  unpublished 296be41ad0e8aa52 qualification_manifest.json {}
+=== 02_python_default  2026-12-17T22:53:08Z
+    exit=0      milp_allocation_results.json EXACT {'summary': 'EXACT', 'records': 'EXACT'} 
+=== 03_python_avx2  2026-12-17T22:55:29Z
+    exit=0      milp_allocation_results.json STRICT {'summary': 'STRICT', 'records': 'STRICT'} 
+=== 04_portability  2026-12-17T22:57:45Z
+    exit=0  rows whose decision or regret changes: {'S1_primary_spectral/spectral_transfer.json': 24, 'supplement_spectral/spectral_transfer_results.json': 1}
+=== 05_node  2026-12-17T22:57:45Z
+    exit=0  g34/shadow_router.mjs              EXACT                                  8.3s scalars=8554 exact=8554 outside=0 timing=0 struct=0
+=== 06_project_importer  2026-12-17T23:00:30Z
+    exit=0  PASS 7 original evidence members; missing primary S1 archive remains open
+=== 07_project_python_harness_auto  2026-12-17T23:00:30Z
+    exit=0  GCG01_AEF_2026-12-17.zip PASS 6.23
+=== 07_project_python_harness_SkylakeX  2026-12-17T23:02:13Z
+    exit=0  GCG01_AEF_2026-12-17.zip PASS 6.36
+=== 07_project_python_harness_Haswell  2026-12-17T23:03:54Z
+    exit=0  GCG01_AEF_2026-12-17.zip FAIL 6.3
+=== 07_project_python_harness_Zen  2026-12-17T23:05:37Z
+    exit=0  GCG01_AEF_2026-12-17.zip FAIL 6.36
+=== 07_project_python_harness_Prescott  2026-12-17T23:07:18Z
+    exit=0  GCG01_AEF_2026-12-17.zip FAIL 6.53
+=== 08_project_node_harness  2026-12-17T23:08:57Z
+    exit=1  g34/shadow_router.mjs PASS
+=== 09_rootcause_distance  2026-12-17T23:11:38Z
+    exit=0  rework2_parallel | MKL=AVX2 ATEN=avx2 oneDNN=AVX2 OPENBLAS=Haswell | {'pairs': 984, 'distance_bit_identical_to_original': 390, 'max_abs_difference': 4.76837158203125e-07, 'other_pair_fields_changed': 
+=== 10_trace_numbers  2026-12-17T23:16:50Z
+    exit=0  FIGURES (>=3 significant digits) tokens, derivable: [86, 81]
+=== 11_check_intervals  2026-12-17T23:17:07Z
+    exit=0  TOTAL 67 matching 67
+=== 12_source_surgery  2026-12-17T23:17:08Z
+    exit=0  regenerated supplement script identical to the archived one: True
+=== 13_audit_benchmark  2026-12-17T23:17:12Z
+    exit=0  }
+=== 14_trivial_controls  2026-12-17T23:17:18Z
+    exit=0  }
+=== 15_independent_SA_SF  2026-12-17T23:17:20Z
+    exit=0  {'adaptive_equals_uniform_at_factor_1': True, 'RANDOM_factor1_rows': 240, 'rows_cond_over_1e6': 68, 'of_which_RANDOM_factor1': 68, 'of_which_full_numerical_rank': 66, 'k8_RANDOM_bandlimited': {'mean_r
+=== 16_independent_A_milp  2026-12-17T23:17:27Z
+    exit=0  {'solver': 'OR-Tools CP-SAT 9.15.6755', 'instances': 30, 'proven_optimal': 30, 'max_abs_diff_milp': np.float64(8.881784197001252e-16), 'max_abs_diff_greedy': np.float64(7.771561172376096e-16), 'max_ab
+=== 17_independent_SE  2026-12-17T23:18:10Z
+    exit=0  ]
+=== 18_foundations  2026-12-17T23:18:12Z
+    exit=0     5f.1c N96: GREEDY, BEAM8, MILP {'archived_ms': [15.441660000000468, 116.82806499999998, 381.3529950000003], 'this_machine_ms': [13.287642999785021, 103.5029280001254, 322.32163300022876]}
+=== 19_s0_montecarlo  2026-12-17T23:18:18Z
+    exit=0  }
+=== 20_effective_horizon  2026-12-17T23:18:25Z
+    exit=0  5f.3c exact planner, mean memo states (24 H5 families) {"H=3": 83.08, "H=4": 254.79, "H=5": 621.0}
+=== 21_synthesis  2026-12-17T23:18:29Z
+    exit=0     11 actions cap=512 {'families': 16, 'exact_solution_known_after_ranking': 16, 'interrupted_while_re_evaluating_it': 16, 'mean_ranking_states': 271.0625, 'regret_charged': 0.0, 'families_charged_reg
+=== 22_primary_tables  2026-12-17T23:18:29Z
+    exit=0  cells checked 86 matching 86
+=== 23_rounding_flip  2026-12-17T23:18:29Z
+    exit=0  the predicted value of the affected samples is zero up to rounding; its sign, hence the action, is decided by the last bits
+=== 24_rounded_milp  2026-12-17T23:18:31Z
+    exit=0  renamed or missing keys: ["(['mean_loss'], ['loss', 'mean_gap', 'optimal'])", "(['provenance'], [])", "([], ['edges', 'lower_bound'])", "([], ['gap_to_milp'])"]
+=== 25_previous_audit  2026-12-17T23:18:31Z
+    exit=0  sections compared 18 with a different count, maximum or example: 0
+=== 26_inventory  2026-12-17T23:18:31Z
+    exit=0  }
+=== done 2026-12-17T23:18:31Z

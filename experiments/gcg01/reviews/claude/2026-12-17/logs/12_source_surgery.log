@@ -1,0 +1,8 @@
+$ VENV_PINNED/bin/python tools/audit_source_surgery.py OUT/g34src OUT/evidence_extracted results/audit_source_surgery.json
+rework3_parallel.B (5f.4d)   substitutions= 15 not found=0 several matches=0
+aef_next.A                   substitutions= 12 not found=0 several matches=1
+aef_next.E                   substitutions= 14 not found=0 several matches=1
+rework_e.py (E2)             substitutions=  5 not found=0 several matches=0
+extend_rework.py (github)    substitutions= 22 not found=0 several matches=0
+extend_rework.py (archive)   substitutions= 22 not found=0 several matches=0
+regenerated supplement script identical to the archived one: True

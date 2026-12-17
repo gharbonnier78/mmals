@@ -1,0 +1,231 @@
+{
+ "S0.3_oracle": {
+  "values": 2160,
+  "max_abs_difference": 4.440892098500626e-16,
+  "different_optimal_actions": 0,
+  "families": 180,
+  "families_where_erasing_evidence_quality_costs_value": {
+   "H=0": 0,
+   "H=1": 55,
+   "H=2": 88,
+   "H=3": 102
+  }
+ },
+ "5f.1a_robust_planner": {
+  "policy_evaluations": 90,
+  "methods": "EXACT H8, MPC1/MPC3 H8 and H16, B6, three truths",
+  "max_abs_difference_loss_or_violation": 1.4432899320127035e-15
+ },
+ "fisher": {
+  "p_values": 3300,
+  "max_relative_difference_to_scipy": 1.0921624720429075e-12,
+  "bonferroni_tests": 2208,
+  "threshold": 2.2644927536231884e-05
+ },
+ "full_observation_bound": {
+  "action_nodes_checked": 24176,
+  "violations": 0,
+  "mean_slack": 0.46992668193334153,
+  "note": "this is the QMDP/MDP relaxation bound of the POMDP literature"
+ },
+ "cross_regret": {
+  "dAB": 0.0,
+  "dBC": 0.1,
+  "dAC": 5.05,
+  "triangle_violated": true,
+  "eig_exp_minus_d": [
+   -0.34541847197708136,
+   0.9936225816649935,
+   2.3517958903120886
+  ]
+ },
+ "seeds": {
+  "train_test_seed_overlap_within_campaign": {},
+  "identical_family_drawn_in_two_places": 0,
+  "integer_seeds_shared_between_campaigns": {
+   "5f.3d A / supplement S": [
+    202612250,
+    202612251
+   ],
+   "5f.4d / supplement S": [
+    202612252,
+    202612253,
+    202612254
+   ],
+   "supplement A / S1 primary": [
+    202612240,
+    202612241
+   ],
+   "supplement B / S1 primary": [
+    202612242,
+    202612243,
+    202612244
+   ],
+   "S1 primary / supplement S": [
+    202612246
+   ]
+  }
+ },
+ "random_pair_control": {
+  "primary reliability": {
+   "pairs": 42,
+   "both_optimal_pct": {
+    "JOINT": 11.11,
+    "JOINT_RANDOM": 31.75,
+    "JOINT_PAIR": 40.48
+   },
+   "share_of_gain_obtained_by_random_pairs": 0.703,
+   "PAIR_minus_RANDOM_ci95": [
+    0.0873,
+    0.0182,
+    0.1564
+   ]
+  },
+  "primary goal": {
+   "pairs": 18,
+   "both_optimal_pct": {
+    "JOINT": 48.15,
+    "JOINT_RANDOM": 38.89,
+    "JOINT_PAIR": 48.15
+   },
+   "share_of_gain_obtained_by_random_pairs": null,
+   "PAIR_minus_RANDOM_ci95": [
+    0.0926,
+    -0.0557,
+    0.2409
+   ]
+  },
+  "primary history": {
+   "pairs": 27,
+   "both_optimal_pct": {
+    "JOINT": 17.28,
+    "JOINT_RANDOM": 54.32,
+    "JOINT_PAIR": 56.79
+   },
+   "share_of_gain_obtained_by_random_pairs": 0.938,
+   "PAIR_minus_RANDOM_ci95": [
+    0.0247,
+    -0.0643,
+    0.1137
+   ]
+  },
+  "primary audit_cost": {
+   "pairs": 19,
+   "both_optimal_pct": {
+    "JOINT": 22.81,
+    "JOINT_RANDOM": 8.77,
+    "JOINT_PAIR": 21.05
+   },
+   "share_of_gain_obtained_by_random_pairs": null,
+   "PAIR_minus_RANDOM_ci95": [
+    0.1228,
+    0.0006,
+    0.2451
+   ]
+  },
+  "supplement reliability": {
+   "pairs": 36,
+   "both_optimal_pct": {
+    "JOINT": 20.37,
+    "JOINT_RANDOM": 48.15,
+    "JOINT_PAIR": 56.48
+   },
+   "share_of_gain_obtained_by_random_pairs": 0.769,
+   "PAIR_minus_RANDOM_ci95": [
+    0.0833,
+    0.0053,
+    0.1614
+   ]
+  },
+  "supplement goal": {
+   "pairs": 20,
+   "both_optimal_pct": {
+    "JOINT": 46.67,
+    "JOINT_RANDOM": 45.0,
+    "JOINT_PAIR": 53.33
+   },
+   "share_of_gain_obtained_by_random_pairs": -0.25,
+   "PAIR_minus_RANDOM_ci95": [
+    0.0833,
+    0.014,
+    0.1526
+   ]
+  },
+  "supplement history": {
+   "pairs": 23,
+   "both_optimal_pct": {
+    "JOINT": 50.72,
+    "JOINT_RANDOM": 68.12,
+    "JOINT_PAIR": 73.91
+   },
+   "share_of_gain_obtained_by_random_pairs": 0.75,
+   "PAIR_minus_RANDOM_ci95": [
+    0.058,
+    -0.0251,
+    0.141
+   ]
+  },
+  "supplement audit_cost": {
+   "pairs": 18,
+   "both_optimal_pct": {
+    "JOINT": 18.52,
+    "JOINT_RANDOM": 14.81,
+    "JOINT_PAIR": 12.96
+   },
+   "share_of_gain_obtained_by_random_pairs": null,
+   "PAIR_minus_RANDOM_ci95": [
+    -0.0185,
+    -0.1079,
+    0.0709
+   ]
+  }
+ },
+ "timing_direction": {
+  "E1-A 11 actions cap1: LEARNED vs MPC2": {
+   "archived_ms": [
+    3.0526704583261712,
+    6.161432333328776
+   ],
+   "this_machine_ms": [
+    2.1380950835236945,
+    4.058533750063968
+   ]
+  },
+  "5f.3c H5 matched k1: ML vs MPC2": {
+   "archived_ms": [
+    4.526072819433896,
+    4.001670541675316
+   ],
+   "this_machine_ms": [
+    3.837375916671388,
+    3.3214191388550613
+   ]
+  },
+  "5f.3a N48: GREEDY, ML_PREFIX, BEAM8, MILP": {
+   "archived_ms": [
+    0.09631025000089721,
+    0.20853374999774132,
+    21.90308175001121,
+    12.151380500029063
+   ],
+   "this_machine_ms": [
+    0.09531149999020272,
+    0.22330600017994584,
+    21.378396500040253,
+    10.48025849968326
+   ]
+  },
+  "5f.1c N96: GREEDY, BEAM8, MILP": {
+   "archived_ms": [
+    15.441660000000468,
+    116.82806499999998,
+    381.3529950000003
+   ],
+   "this_machine_ms": [
+    13.287642999785021,
+    103.5029280001254,
+    322.32163300022876
+   ]
+  }
+ }
+}

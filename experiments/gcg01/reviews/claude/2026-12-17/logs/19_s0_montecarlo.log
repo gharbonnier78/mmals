@@ -1,0 +1,304 @@
+$ bash -c /home/claude/node2216/package/bin/node tools/s0_montecarlo_check.mjs CHECKOUT/experiments/gcg01/s0/s0.mjs CHECKOUT/experiments/gcg01/s0/development_smoke.json | tee results/s0_montecarlo_check.json
+{
+ "rows": [
+  {
+   "regime": "clean",
+   "goal": "release",
+   "policy": "oracle",
+   "exact": 0.34735000000000005,
+   "sd": 0.6066234231382763,
+   "archivedSimulation": 0.3497599999999759,
+   "z": 0.3972810656581802,
+   "newGenerator400k": 0.34718520000179176,
+   "z2": -0.17181774816204665
+  },
+  {
+   "regime": "clean",
+   "goal": "release",
+   "policy": "cheap_only",
+   "exact": 0.36265000000000003,
+   "sd": 0.765783897388813,
+   "archivedSimulation": 0.36523999999994666,
+   "z": 0.33821552121663495,
+   "newGenerator400k": 0.3632418000022883,
+   "z2": 0.4887634573944459
+  },
+  {
+   "regime": "clean",
+   "goal": "release",
+   "policy": "terminal_only",
+   "exact": 1,
+   "sd": 1,
+   "archivedSimulation": 1.0044,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.998605,
+   "z2": -0.8822754671870001
+  },
+  {
+   "regime": "clean",
+   "goal": "assurance",
+   "policy": "oracle",
+   "exact": 0.35961249999999995,
+   "sd": 0.5716610445392882,
+   "archivedSimulation": 0.3567879999999389,
+   "z": -0.49408649181918357,
+   "newGenerator400k": 0.35953070000094073,
+   "z2": -0.0904991907696733
+  },
+  {
+   "regime": "clean",
+   "goal": "assurance",
+   "policy": "cheap_only",
+   "exact": 0.35961249999999995,
+   "sd": 0.5716610445392882,
+   "archivedSimulation": 0.3567879999999389,
+   "z": -0.49408649181918357,
+   "newGenerator400k": 0.35953070000094073,
+   "z2": -0.0904991907696733
+  },
+  {
+   "regime": "clean",
+   "goal": "assurance",
+   "policy": "terminal_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.5004425,
+   "z2": 0.5597231458498187
+  },
+  {
+   "regime": "clean",
+   "goal": "strict",
+   "policy": "oracle",
+   "exact": 0.35961249999999995,
+   "sd": 0.5716610445392882,
+   "archivedSimulation": 0.3567879999999389,
+   "z": -0.49408649181918357,
+   "newGenerator400k": 0.36015090000092215,
+   "z2": 0.5956572732791486
+  },
+  {
+   "regime": "clean",
+   "goal": "strict",
+   "policy": "cheap_only",
+   "exact": 0.35961249999999995,
+   "sd": 0.5716610445392882,
+   "archivedSimulation": 0.3567879999999389,
+   "z": -0.49408649181918357,
+   "newGenerator400k": 0.35848450000096665,
+   "z2": -1.2479595143614093
+  },
+  {
+   "regime": "clean",
+   "goal": "strict",
+   "policy": "terminal_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.5001775,
+   "z2": 0.22452171387202152
+  },
+  {
+   "regime": "degraded",
+   "goal": "release",
+   "policy": "oracle",
+   "exact": 0.4700000000000001,
+   "sd": 0.691013748054263,
+   "archivedSimulation": 0.46800000000002673,
+   "z": -0.28942984211311285,
+   "newGenerator400k": 0.47127500000446904,
+   "z2": 1.1669533470787437
+  },
+  {
+   "regime": "degraded",
+   "goal": "release",
+   "policy": "cheap_only",
+   "exact": 0.7207500000000001,
+   "sd": 1.1011173586407583,
+   "archivedSimulation": 0.7177839999999241,
+   "z": -0.2693627501919736,
+   "newGenerator400k": 0.7203823999983933,
+   "z2": -0.21114066794735772
+  },
+  {
+   "regime": "degraded",
+   "goal": "release",
+   "policy": "terminal_only",
+   "exact": 1,
+   "sd": 1,
+   "archivedSimulation": 1.0044,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.999875,
+   "z2": -0.0790569415042359
+  },
+  {
+   "regime": "degraded",
+   "goal": "assurance",
+   "policy": "oracle",
+   "exact": 0.449875,
+   "sd": 0.8664510859679274,
+   "archivedSimulation": 0.4301359999999974,
+   "z": -2.278143604373447,
+   "newGenerator400k": 0.4508396999971348,
+   "z2": 0.7041711411316133
+  },
+  {
+   "regime": "degraded",
+   "goal": "assurance",
+   "policy": "cheap_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.500525,
+   "z2": 0.6640783086353568
+  },
+  {
+   "regime": "degraded",
+   "goal": "assurance",
+   "policy": "terminal_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.500525,
+   "z2": 0.6640783086353568
+  },
+  {
+   "regime": "degraded",
+   "goal": "strict",
+   "policy": "oracle",
+   "exact": 0.449875,
+   "sd": 0.8664510859679274,
+   "archivedSimulation": 0.4301359999999974,
+   "z": -2.278143604373447,
+   "newGenerator400k": 0.4524580999970937,
+   "z2": 1.8855027241763218
+  },
+  {
+   "regime": "degraded",
+   "goal": "strict",
+   "policy": "cheap_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.5009,
+   "z2": 1.1384199576606318
+  },
+  {
+   "regime": "degraded",
+   "goal": "strict",
+   "policy": "terminal_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.4998775,
+   "z2": -0.1549516053482827
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "release",
+   "policy": "oracle",
+   "exact": 0.4700000000000001,
+   "sd": 0.691013748054263,
+   "archivedSimulation": 0.46800000000002673,
+   "z": -0.28942984211311285,
+   "newGenerator400k": 0.46945000000444864,
+   "z2": -0.503391634080327
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "release",
+   "policy": "cheap_only",
+   "exact": 0.7207500000000001,
+   "sd": 1.1011173586407583,
+   "archivedSimulation": 0.7177839999999241,
+   "z": -0.2693627501919736,
+   "newGenerator400k": 0.7181451999984193,
+   "z2": -1.4961349559276038
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "release",
+   "policy": "terminal_only",
+   "exact": 1,
+   "sd": 1,
+   "archivedSimulation": 1.0044,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.99984,
+   "z2": -0.10119288512541913
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "assurance",
+   "policy": "oracle",
+   "exact": 0.449875,
+   "sd": 0.8664510859679274,
+   "archivedSimulation": 0.4301359999999974,
+   "z": -2.278143604373447,
+   "newGenerator400k": 0.4490067999971591,
+   "z2": -0.6337321328358612
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "assurance",
+   "policy": "cheap_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.4993225,
+   "z2": -0.8569772459056278
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "assurance",
+   "policy": "terminal_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.4998775,
+   "z2": -0.1549516053482827
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "strict",
+   "policy": "oracle",
+   "exact": 0.449875,
+   "sd": 0.8664510859679274,
+   "archivedSimulation": 0.4301359999999974,
+   "z": -2.278143604373447,
+   "newGenerator400k": 0.4498435999971599,
+   "z2": -0.022920053796146533
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "strict",
+   "policy": "cheap_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.49971,
+   "z2": -0.36682420857954784
+  },
+  {
+   "regime": "no_intervention",
+   "goal": "strict",
+   "policy": "terminal_only",
+   "exact": 0.5,
+   "sd": 0.5,
+   "archivedSimulation": 0.5022,
+   "z": 0.43999999999999595,
+   "newGenerator400k": 0.49971,
+   "z2": -0.36682420857954784
+  }
+ ],
+ "maxAbsZ_archived": 2.278143604373447,
+ "maxAbsZ_new": 1.8855027241763218
+}

@@ -1,0 +1,642 @@
+{
+ "node": "v22.16.0",
+ "v8": "12.4.254.21-node.26",
+ "cases": {
+  "s0/s0.mjs": {
+   "reference": "s0/development_smoke.json",
+   "exit": 0,
+   "seconds": 0.27,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 274,
+   "exact": 274,
+   "strict": 274,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "s0/s02_coverage.mjs": {
+   "reference": "s0/s02_coverage_results.json",
+   "exit": 0,
+   "seconds": 0.41,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 282,
+   "exact": 282,
+   "strict": 282,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "s0/s03_oracle.mjs": {
+   "reference": "s0/s03_oracle_results.json",
+   "exit": 0,
+   "seconds": 0.58,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 13438,
+   "exact": 13438,
+   "strict": 13438,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g31/baseline_pilot.mjs": {
+   "reference": "g31/baseline_pilot_results.json",
+   "exit": 0,
+   "seconds": 11.3,
+   "declared_timing_fields": [],
+   "status": "STRUCTURE_DIFFERS/EXACT",
+   "scalars": 2462,
+   "exact": 2462,
+   "strict": 2462,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [
+    {
+     "path": [],
+     "missing": [],
+     "extra": [
+      "weights"
+     ]
+    }
+   ],
+   "structure_count": 1,
+   "fields": {},
+   "examples": []
+  },
+  "g32/closed_loop.mjs": {
+   "reference": "g32/closed_loop_results.json",
+   "exit": 0,
+   "seconds": 12.56,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 8589,
+   "exact": 8589,
+   "strict": 8589,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g33/geometry_pilot.mjs": {
+   "reference": "g33/geometry_pilot_results.json",
+   "exit": 0,
+   "seconds": 11.12,
+   "declared_timing_fields": [],
+   "status": "STRICT",
+   "scalars": 17407,
+   "exact": 16632,
+   "strict": 17407,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {
+    "geometrySummary.[].distanceRegretCorrelation": {
+     "not_exact": 5,
+     "not_strict": 0,
+     "max_abs": 7.077671781985373e-16,
+     "max_rel": 7.168441926465598e-15,
+     "kind": "float"
+    },
+    "geometrySummary.[].participationRank": {
+     "not_exact": 4,
+     "not_strict": 0,
+     "max_abs": 1.7763568394002505e-15,
+     "max_rel": 7.262765510921051e-16,
+     "kind": "float"
+    },
+    "geometrySummary.[].minStd": {
+     "not_exact": 4,
+     "not_strict": 0,
+     "max_abs": 2.7755575615628914e-16,
+     "max_rel": 7.074072359012202e-16,
+     "kind": "float"
+    },
+    "geometrySummary.[].beliefRMSE": {
+     "not_exact": 7,
+     "not_strict": 0,
+     "max_abs": 2.1094237467877974e-15,
+     "max_rel": 9.760090907644512e-15,
+     "kind": "float"
+    },
+    "geometrySummary.[].predictiveRMSE": {
+     "not_exact": 8,
+     "not_strict": 0,
+     "max_abs": 4.163336342344337e-16,
+     "max_rel": 5.220858103105976e-15,
+     "kind": "float"
+    },
+    "geometrySummary.[].meanDistanceEquivalent": {
+     "not_exact": 4,
+     "not_strict": 0,
+     "max_abs": 2.498001805406602e-16,
+     "max_rel": 1.0716982873679293e-15,
+     "kind": "float"
+    },
+    "geometrySummary.[].totalVariance": {
+     "not_exact": 3,
+     "not_strict": 0,
+     "max_abs": 8.881784197001252e-16,
+     "max_rel": 4.714614055174631e-16,
+     "kind": "float"
+    },
+    "geometrySummary.[].meanDistanceDifferent": {
+     "not_exact": 1,
+     "not_strict": 0,
+     "max_abs": 2.220446049250313e-16,
+     "max_rel": 9.428761477023087e-16,
+     "kind": "float"
+    },
+    "diagnostics.[].distanceRegretCorrelation": {
+     "not_exact": 14,
+     "not_strict": 0,
+     "max_abs": 2.6575963651964685e-15,
+     "max_rel": 1.0779691500537544e-13,
+     "kind": "float"
+    },
+    "diagnostics.[].pairs.[].crossRegret": {
+     "not_exact": 45,
+     "not_strict": 0,
+     "max_abs": 1.1102230246251565e-16,
+     "max_rel": 1.1315824329739051e-15,
+     "kind": "float"
+    },
+    "diagnostics.[].participationRank": {
+     "not_exact": 18,
+     "not_strict": 0,
+     "max_abs": 3.552713678800501e-15,
+     "max_rel": 1.3814389538712568e-15,
+     "kind": "float"
+    },
+    "diagnostics.[].totalVariance": {
+     "not_exact": 16,
+     "not_strict": 0,
+     "max_abs": 1.7763568394002505e-15,
+     "max_rel": 7.597788081066124e-16,
+     "kind": "float"
+    },
+    "diagnostics.[].minStd": {
+     "not_exact": 17,
+     "not_strict": 0,
+     "max_abs": 5.551115123125783e-16,
+     "max_rel": 1.2212559590642964e-15,
+     "kind": "float"
+    },
+    "diagnostics.[].beliefRMSE": {
+     "not_exact": 26,
+     "not_strict": 0,
+     "max_abs": 5.134781488891349e-15,
+     "max_rel": 2.209763850512279e-14,
+     "kind": "float"
+    },
+    "diagnostics.[].predictiveRMSE": {
+     "not_exact": 23,
+     "not_strict": 0,
+     "max_abs": 9.298117831235686e-16,
+     "max_rel": 1.0509565075150849e-14,
+     "kind": "float"
+    },
+    "diagnostics.[].meanDistanceDifferent": {
+     "not_exact": 11,
+     "not_strict": 0,
+     "max_abs": 7.771561172376096e-16,
+     "max_rel": 2.180748013486868e-15,
+     "kind": "float"
+    },
+    "diagnostics.[].meanDistanceEquivalent": {
+     "not_exact": 20,
+     "not_strict": 0,
+     "max_abs": 6.106226635438361e-16,
+     "max_rel": 2.0364427138882113e-15,
+     "kind": "float"
+    },
+    "diagnostics.[].pairs.[].distance": {
+     "not_exact": 549,
+     "not_strict": 0,
+     "max_abs": 3.1086244689504383e-15,
+     "max_rel": 6.059385310072948e-15,
+     "kind": "float"
+    }
+   },
+   "examples": []
+  },
+  "g33/history_latent.mjs": {
+   "reference": "g33/history_latent_results.json",
+   "exit": 0,
+   "seconds": 7.4,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 9913,
+   "exact": 9913,
+   "strict": 9913,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g33/typed_intent.mjs": {
+   "reference": "g33/typed_intent_results.json",
+   "exit": 0,
+   "seconds": 22.71,
+   "declared_timing_fields": [],
+   "status": "STRICT",
+   "scalars": 10210,
+   "exact": 10192,
+   "strict": 10210,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {
+    "summary.[].regret": {
+     "not_exact": 1,
+     "not_strict": 0,
+     "max_abs": 6.938893903907228e-18,
+     "max_rel": 1.544513035651037e-16,
+     "kind": "float"
+    },
+    "summary.[].seedRegrets.[]": {
+     "not_exact": 1,
+     "not_strict": 0,
+     "max_abs": 2.0816681711721685e-17,
+     "max_rel": 4.110982753345135e-16,
+     "kind": "float"
+    },
+    "records.[].regret": {
+     "not_exact": 14,
+     "not_strict": 0,
+     "max_abs": 4.163336342344337e-17,
+     "max_rel": 1.1723949106137608e-14,
+     "kind": "float"
+    },
+    "records.[].top2Regret": {
+     "not_exact": 2,
+     "not_strict": 0,
+     "max_abs": 4.163336342344337e-17,
+     "max_rel": 3.6695882445268073e-16,
+     "kind": "float"
+    }
+   },
+   "examples": []
+  },
+  "g34/catalogue_scale.mjs": {
+   "reference": "g34/catalogue_scale_results.json",
+   "exit": 0,
+   "seconds": 2.03,
+   "declared_timing_fields": [
+    "meanMs",
+    "ms",
+    "raw",
+    "trainingMs"
+   ],
+   "status": "EXACT",
+   "scalars": 106856,
+   "exact": 106856,
+   "strict": 106856,
+   "timing_scalars": 181,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/classical_limits.mjs": {
+   "reference": "g34/classical_limits_results.json",
+   "exit": 0,
+   "seconds": 5.34,
+   "declared_timing_fields": [
+    "msComplete",
+    "rootMs",
+    "totalMs"
+   ],
+   "status": "EXACT",
+   "scalars": 5812,
+   "exact": 5812,
+   "strict": 5812,
+   "timing_scalars": 468,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/closed_router.mjs": {
+   "reference": "g34/closed_router_results.json",
+   "exit": 0,
+   "seconds": 20.87,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 35331,
+   "exact": 35331,
+   "strict": 35331,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/controlled_monitor.mjs": {
+   "reference": "g34/controlled_monitor_results.json",
+   "exit": 0,
+   "seconds": 2.24,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 13614,
+   "exact": 13614,
+   "strict": 13614,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/costly_evaluator.mjs": {
+   "reference": "g34/costly_evaluator_results.json",
+   "exit": 0,
+   "seconds": 1.9,
+   "declared_timing_fields": [
+    "extraMs",
+    "labelMs",
+    "meanMs",
+    "ms",
+    "projections",
+    "raw",
+    "thresholdMs",
+    "trainingMs"
+   ],
+   "status": "EXACT",
+   "scalars": 51946,
+   "exact": 51946,
+   "strict": 51946,
+   "timing_scalars": 728,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/coupled_allocation.mjs": {
+   "reference": "g34/coupled_allocation_results.json",
+   "exit": 0,
+   "seconds": 0.7,
+   "declared_timing_fields": [
+    "elapsed",
+    "ms"
+   ],
+   "status": "EXACT",
+   "scalars": 7066,
+   "exact": 7066,
+   "strict": 7066,
+   "timing_scalars": 355,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/freshness_monitor.mjs": {
+   "reference": "g34/freshness_monitor_results.json",
+   "exit": 0,
+   "seconds": 3.44,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 21615,
+   "exact": 21615,
+   "strict": 21615,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/hybrid.mjs": {
+   "reference": "g34/hybrid_results.json",
+   "exit": 0,
+   "seconds": 3.01,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 11591,
+   "exact": 11591,
+   "strict": 11591,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/hybrid_bound_control.mjs": {
+   "reference": "g34/hybrid_bound_control_results.json",
+   "exit": 0,
+   "seconds": 3.22,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 14485,
+   "exact": 14485,
+   "strict": 14485,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/interval_guard.mjs": {
+   "reference": "g34/interval_guard_results.json",
+   "exit": 0,
+   "seconds": 1.7,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 69185,
+   "exact": 69185,
+   "strict": 69185,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/meta_pomdp.mjs": {
+   "reference": "g34/meta_pomdp_results.json",
+   "exit": 0,
+   "seconds": 2.63,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 28477,
+   "exact": 28477,
+   "strict": 28477,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/misspecification.mjs": {
+   "reference": "g34/misspecification_results.json",
+   "exit": 0,
+   "seconds": 1.27,
+   "declared_timing_fields": [],
+   "status": "STRICT",
+   "scalars": 42083,
+   "exact": 40868,
+   "strict": 42083,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {
+    "summary.[].beliefRMSE": {
+     "not_exact": 4,
+     "not_strict": 0,
+     "max_abs": 6.938893903907228e-18,
+     "max_rel": 2.562999417777756e-16,
+     "kind": "float"
+    },
+    "summary.[].parameterRMSE": {
+     "not_exact": 4,
+     "not_strict": 0,
+     "max_abs": 1.3877787807814457e-17,
+     "max_rel": 1.586783231484775e-16,
+     "kind": "float"
+    },
+    "records.[].parameterMSE": {
+     "not_exact": 898,
+     "not_strict": 0,
+     "max_abs": 5.551115123125783e-17,
+     "max_rel": 9.831944965058866e-15,
+     "kind": "float"
+    },
+    "records.[].beliefError": {
+     "not_exact": 247,
+     "not_strict": 0,
+     "max_abs": 1.1102230246251565e-16,
+     "max_rel": 1.720887821385823e-13,
+     "kind": "float"
+    },
+    "records.[].brier": {
+     "not_exact": 62,
+     "not_strict": 0,
+     "max_abs": 2.220446049250313e-16,
+     "max_rel": 3.767447162707215e-16,
+     "kind": "float"
+    }
+   },
+   "examples": []
+  },
+  "g34/optimized_search.mjs": {
+   "reference": "g34/optimized_search_results.json",
+   "exit": 0,
+   "seconds": 34.63,
+   "declared_timing_fields": [
+    "elapsedMs",
+    "meanMsPerCall",
+    "medianBatchMs"
+   ],
+   "status": "EXACT",
+   "scalars": 61207,
+   "exact": 61207,
+   "strict": 61207,
+   "timing_scalars": 126,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/robust_meta_pomdp.mjs": {
+   "reference": "g34/robust_meta_pomdp_results.json",
+   "exit": 0,
+   "seconds": 1.87,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 26607,
+   "exact": 26607,
+   "strict": 26607,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/robust_scalability.mjs": {
+   "reference": "g34/robust_scalability_results.json",
+   "exit": 0,
+   "seconds": 2.55,
+   "declared_timing_fields": [
+    "rootMs",
+    "totalMs"
+   ],
+   "status": "EXACT",
+   "scalars": 4409,
+   "exact": 4409,
+   "strict": 4409,
+   "timing_scalars": 432,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  },
+  "g34/sequential_monitor.mjs": {
+   "reference": "g34/sequential_monitor_summary.json",
+   "exit": 0,
+   "seconds": 1.45,
+   "declared_timing_fields": [],
+   "status": "STRUCTURE_DIFFERS/EXACT",
+   "scalars": 11208,
+   "exact": 11208,
+   "strict": 11208,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [
+    {
+     "path": [],
+     "missing": [],
+     "extra": [
+      "epochRecords"
+     ]
+    }
+   ],
+   "structure_count": 1,
+   "fields": {},
+   "examples": []
+  },
+  "g34/shadow_router.mjs": {
+   "reference": "g34/shadow_router_results.json",
+   "exit": 0,
+   "seconds": 8.34,
+   "declared_timing_fields": [],
+   "status": "EXACT",
+   "scalars": 8554,
+   "exact": 8554,
+   "strict": 8554,
+   "timing_scalars": 0,
+   "outside_strict": 0,
+   "structure": [],
+   "structure_count": 0,
+   "fields": {},
+   "examples": []
+  }
+ }
+}

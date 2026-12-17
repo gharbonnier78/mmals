@@ -1,0 +1,43 @@
+{
+ "rework3_parallel.B (5f.4d)": {
+  "substitutions": 15,
+  "not_found": [],
+  "multiple": []
+ },
+ "aef_next.A": {
+  "substitutions": 12,
+  "not_found": [],
+  "multiple": [
+   {
+    "pattern": "(.6+.8*f))) for f in np.linspace(.35,1,n)]",
+    "matches": 2
+   }
+  ]
+ },
+ "aef_next.E": {
+  "substitutions": 14,
+  "not_found": [],
+  "multiple": [
+   {
+    "pattern": "(_,b,c,q,_)",
+    "matches": 2
+   }
+  ]
+ },
+ "rework_e.py (E2)": {
+  "substitutions": 5,
+  "not_found": [],
+  "multiple": []
+ },
+ "extend_rework.py (github)": {
+  "substitutions": 22,
+  "not_found": [],
+  "multiple": []
+ },
+ "extend_rework.py (archive)": {
+  "substitutions": 22,
+  "not_found": [],
+  "multiple": []
+ },
+ "generated_supplement_identical_to_archived_rework3": true
+}

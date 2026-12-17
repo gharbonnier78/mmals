@@ -1,0 +1,1069 @@
+{
+ "kit": {
+  "file": "a8763072-GCG01_QUALIFICATION_KIT_2026-12-17.zip",
+  "bytes": 850767,
+  "sha256": "a2538d9d3d9f81967a3edc1dcabeec1f98c17c16382cd0619a29b0ea2427b58e",
+  "published_in_repo": true
+ },
+ "members": [
+  {
+   "path": "audit/import_evidence.py",
+   "depth": 1,
+   "bytes": 2171,
+   "sha256": "76119ee8852131e853b0217ee193e102c9736b907cdd7db06142ce4e76c14571",
+   "git_blob": "bc0187d1553e8ebe639e9decf07e85454dde63e4",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "qualification/import_evidence.py"
+   ]
+  },
+  {
+   "path": "audit/import_test.log",
+   "depth": 1,
+   "bytes": 1651,
+   "sha256": "61a4c6d64a3751af9ccca7921b808da77a941dfa03afe880f9afe5af2029135d",
+   "git_blob": "e06076466ec4952c893c9839f293d5ce787130b4",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "audit/replay_01.json",
+   "depth": 1,
+   "bytes": 5744,
+   "sha256": "acc1d13f65b35bf93ce385de58018772d4956a0511af5d4003bd1cff808e8431",
+   "git_blob": "1c5a0720cf400ab949672a073537715989309aa0",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": true,
+   "published_in": [
+    "qualification/evidence_status.json"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "results": 2
+   }
+  },
+  {
+   "path": "audit/replay_02.json",
+   "depth": 1,
+   "bytes": 2799,
+   "sha256": "60d527653a3fc45a601af177776a7979b82e3a91844904c00c4d6312219f0acc",
+   "git_blob": "a8f00b561eed83f4264e5ac8a462bae77a92107b",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": true,
+   "published_in": [
+    "qualification/evidence_status.json"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "results": 1
+   }
+  },
+  {
+   "path": "audit/replay_03.json",
+   "depth": 1,
+   "bytes": 3316,
+   "sha256": "32fd007c1fe5eee0529628be40ca692c18cba4cecb8672ba5743b8037f595bb0",
+   "git_blob": "c266ebe97aa8124836a5e66b2467e8df365fa57e",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": true,
+   "published_in": [
+    "qualification/evidence_status.json"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "results": 1
+   }
+  },
+  {
+   "path": "audit/replay_04.json",
+   "depth": 1,
+   "bytes": 4418,
+   "sha256": "c336743b1790134b33ca5d47264802d57799349031994a0a4e31960b57047776",
+   "git_blob": "24729ea50550dbece850d171acc563c2a7e73fff",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": true,
+   "published_in": [
+    "qualification/evidence_status.json"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "results": 1
+   }
+  },
+  {
+   "path": "audit/replay_archive.py",
+   "depth": 1,
+   "bytes": 4806,
+   "sha256": "c1562ed91ed79e6fc8c79c3c240a11a822ba4b7c8bfb7adf33ffe04c32b595ee",
+   "git_blob": "f26eaf12a5528c7f8f40b185105876f4ccb97cf8",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": true,
+   "published_in": [
+    "qualification/evidence_status.json"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "qualification/replay_archive.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip",
+   "depth": 1,
+   "bytes": 841540,
+   "sha256": "44e7ea2e6d844802a1283aca609033eded99ee092d9d70decc2fc8292c07a838",
+   "git_blob": "bb1447cb2d9d1f1d956ca9da005ac79b8c158256",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_QUALIFICATION_HOLD_2026-12-17.md",
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "qualification/evidence_status.json",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip",
+   "depth": 2,
+   "bytes": 212688,
+   "sha256": "3d3bfffbf55da6d0e6b570997a54495cd551b91bf79e4f589637d9b7f6ce3c86",
+   "git_blob": "636027443b774ee620a93b6345a8e8be660f0597",
+   "zip_mtime": "2026-12-17T08:01:02",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "g34/G34C5F3D_4D_SPECTRAL_SUPPLEMENT_REPORT.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!parallel_pilots.py",
+   "depth": 3,
+   "bytes": 9483,
+   "sha256": "7b81458597d6fcc949c1bca9b219d18ab9bfd3abb0b0d3643858d9afc1d7e5c5",
+   "git_blob": "f2da700ccea99b383efa4a788e3645f80321b512",
+   "zip_mtime": "2026-12-16T19:20:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/parallel_pilots.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!rework_parallel.py",
+   "depth": 3,
+   "bytes": 9224,
+   "sha256": "0106d6c9a1870334f41def064eddcce028017e6369867f2cedc9ebc7705d7aca",
+   "git_blob": "fcbd88a71938aba88edee8d708f9eff56f410db5",
+   "zip_mtime": "2026-12-16T19:28:34",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!rework2_parallel.py",
+   "depth": 3,
+   "bytes": 9654,
+   "sha256": "52e82756e4eb2503944ae8fc31668bb1361aec29528c7c74b44c658c092acb89",
+   "git_blob": "7a1ac808c345258ddfeb27b02bca097b58749bcb",
+   "zip_mtime": "2026-12-16T19:35:14",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework2_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!extend_rework.py",
+   "depth": 3,
+   "bytes": 4415,
+   "sha256": "59baf9cc006391d2fa7959834e572ef6b2b1e7dc887112066b95d1c2eb21c3a7",
+   "git_blob": "f633502b0a3d89d8c666fcc94a7e7082f11861cf",
+   "zip_mtime": "2026-12-17T07:44:34",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": true,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!rework3_parallel.py",
+   "depth": 3,
+   "bytes": 11378,
+   "sha256": "b9381480d8bcef27336abf9b272b13872c9a80937bf74e152ee761f613ba0012",
+   "git_blob": "60bca57fa84f80c5af2716899251ebf90ab4f280",
+   "zip_mtime": "2026-12-17T07:44:36",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": true,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!spectral_transfer.py",
+   "depth": 3,
+   "bytes": 5097,
+   "sha256": "b59a72701d3d69e0929af4f915faec6c77adfdc78ecdc5f37f74f3aa4fa54a2b",
+   "git_blob": "13a606bba4bb2a745650b2a32054991d3556e54b",
+   "zip_mtime": "2026-12-17T07:47:10",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/spectral_transfer_supplement.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!spectral_transfer_initial.py",
+   "depth": 3,
+   "bytes": 5076,
+   "sha256": "27474cea77b5b9d3e5933f16efd41a19b853f9fd7bb27780f946f399dbfa258f",
+   "git_blob": "b77f63a0ee3990f0adafffe8cfdcecf16fe78ea5",
+   "zip_mtime": "2026-12-17T07:47:10",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!5f_rework3_A.json",
+   "depth": 3,
+   "bytes": 893170,
+   "sha256": "781025f8c61c33f639312e447fdab12ad52b34388562d00bc4012540b9d5550f",
+   "git_blob": "26cbd40486fd1eb569b9a7570995cdcba7329c9c",
+   "zip_mtime": "2026-12-17T07:44:54",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "fits": 3,
+    "summary": 36,
+    "records": 2592
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!5f_rework3_B.json",
+   "depth": 3,
+   "bytes": 1529467,
+   "sha256": "d6d2a22d18e77d96c01f83e9b5f5f671362947007ba70a5acde26034de777b8d",
+   "git_blob": "6037166e2ff1c782bbf66978a4572bd2753ccd85",
+   "zip_mtime": "2026-12-17T07:45:54",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "fits": 18,
+    "summary": 24,
+    "diagnostic": 48,
+    "records": 3600,
+    "pairs": 4320
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!spectral_transfer_results.json",
+   "depth": 3,
+   "bytes": 90113,
+   "sha256": "ee7bc3b0350e209820b10cabaace5edd64567fff62c2a781266e0105c528d774",
+   "git_blob": "4f2a63d59a7cb7ef863d77855f5695274f2859ba",
+   "zip_mtime": "2026-12-17T07:47:12",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 400,
+    "summary": 40
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!rework3.log",
+   "depth": 3,
+   "bytes": 9870,
+   "sha256": "1aae49ca7b4f7469aa91d0f3aaafa8d10a2fe563250b3908e79ae9cc11908b3b",
+   "git_blob": "79f51974b51355d0d05bd41e76fdb9dea4eab186",
+   "zip_mtime": "2026-12-17T07:44:54",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!spectral.log",
+   "depth": 3,
+   "bytes": 6134,
+   "sha256": "afc1320ec2c2697e53bfe3e2639e769e2bad33b2ee0819d42bd4eded9a66139f",
+   "git_blob": "0e9d930818044cb967b44f6ccd1eec58dbacd878",
+   "zip_mtime": "2026-12-17T07:47:12",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip",
+   "depth": 2,
+   "bytes": 21055,
+   "sha256": "76e98291111236ba8c7946a32d7d4e9ac47ca2fcb7d1f182114292d2ec8d6157",
+   "git_blob": "bab10c9bf83465d5122c06d5056c378a7f3cbeac",
+   "zip_mtime": "2026-12-17T07:43:34",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip!parallel_pilots.py",
+   "depth": 3,
+   "bytes": 9483,
+   "sha256": "7b81458597d6fcc949c1bca9b219d18ab9bfd3abb0b0d3643858d9afc1d7e5c5",
+   "git_blob": "f2da700ccea99b383efa4a788e3645f80321b512",
+   "zip_mtime": "2026-12-16T19:20:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/parallel_pilots.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip!5f_parallel_A.json",
+   "depth": 3,
+   "bytes": 28245,
+   "sha256": "fcaedda1ea26d19dad5b8f7aa90bee911671892ac49a2151e018c5c674a7b252",
+   "git_blob": "38b7fb559eb061e08ccb4bcd7771f4beee5a500e",
+   "zip_mtime": "2026-12-16T19:21:04",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "summary": 20,
+    "records": 160
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip!5f_parallel_B.json",
+   "depth": 3,
+   "bytes": 122292,
+   "sha256": "39b8a294460b90b2b2cc1c5331b499c3f36cf87750e2647a03846a7580a23640",
+   "git_blob": "c27b292c85ffb4e1a1c20e1d973b44b2be55c95a",
+   "zip_mtime": "2026-12-16T19:21:06",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "summary": 7,
+    "records": 750
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip",
+   "depth": 2,
+   "bytes": 116029,
+   "sha256": "7ca144d822ad3bf0653928f272b702b498abb2c497611e5d29aaa6fc7f68e6c0",
+   "git_blob": "44cad6801b7a81f96397d63027d8035fd9a98cc1",
+   "zip_mtime": "2026-12-17T07:43:34",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!parallel_pilots.py",
+   "depth": 3,
+   "bytes": 9483,
+   "sha256": "7b81458597d6fcc949c1bca9b219d18ab9bfd3abb0b0d3643858d9afc1d7e5c5",
+   "git_blob": "f2da700ccea99b383efa4a788e3645f80321b512",
+   "zip_mtime": "2026-12-16T19:20:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/parallel_pilots.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!rework_parallel.py",
+   "depth": 3,
+   "bytes": 9224,
+   "sha256": "0106d6c9a1870334f41def064eddcce028017e6369867f2cedc9ebc7705d7aca",
+   "git_blob": "fcbd88a71938aba88edee8d708f9eff56f410db5",
+   "zip_mtime": "2026-12-16T19:28:34",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!rework2_parallel.py",
+   "depth": 3,
+   "bytes": 9654,
+   "sha256": "52e82756e4eb2503944ae8fc31668bb1361aec29528c7c74b44c658c092acb89",
+   "git_blob": "7a1ac808c345258ddfeb27b02bca097b58749bcb",
+   "zip_mtime": "2026-12-16T19:35:14",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework2_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!5f_rework2_A.json",
+   "depth": 3,
+   "bytes": 946747,
+   "sha256": "c47eae2344bc70b1a8fdf1e0f25723a992a8824a0e0f237a14b1ae920b1f0068",
+   "git_blob": "bd8826e5faedcec90d2aa0f0b7974e97def1f031",
+   "zip_mtime": "2026-12-16T19:35:42",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "fits": 3,
+    "summary": 52,
+    "records": 3744
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!5f_rework2_B.json",
+   "depth": 3,
+   "bytes": 574516,
+   "sha256": "8e515be75e52194c7b5ee6c2506082189a10831b881a90e6f3ec10a4ad158a88",
+   "git_blob": "c5796392199d2fb983d4d7aaf1bce839373a5299",
+   "zip_mtime": "2026-12-16T19:35:38",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "fits": 12,
+    "summary": 18,
+    "diagnostic": 12,
+    "records": 2520,
+    "pairs": 984
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!rework2.log",
+   "depth": 3,
+   "bytes": 14091,
+   "sha256": "a8aba8653c48e2091e2724cc5528dd2efc8e28b533439d4bcd6f0d04b86e752c",
+   "git_blob": "0b27af71edfd2b92632df8790fb574b36dab3105",
+   "zip_mtime": "2026-12-16T19:35:42",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip",
+   "depth": 2,
+   "bytes": 85126,
+   "sha256": "e37c07aadbefb85c1a173e19520f81adb31dbfddfbedea6ae6ad2ac8891cd401",
+   "git_blob": "7af38b464d90f491c29b42672d4d36082fcccce6",
+   "zip_mtime": "2026-12-17T07:43:34",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!parallel_pilots.py",
+   "depth": 3,
+   "bytes": 9483,
+   "sha256": "7b81458597d6fcc949c1bca9b219d18ab9bfd3abb0b0d3643858d9afc1d7e5c5",
+   "git_blob": "f2da700ccea99b383efa4a788e3645f80321b512",
+   "zip_mtime": "2026-12-16T19:20:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/parallel_pilots.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!rework_parallel.py",
+   "depth": 3,
+   "bytes": 9224,
+   "sha256": "0106d6c9a1870334f41def064eddcce028017e6369867f2cedc9ebc7705d7aca",
+   "git_blob": "fcbd88a71938aba88edee8d708f9eff56f410db5",
+   "zip_mtime": "2026-12-16T19:28:34",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!5f_rework_A.json",
+   "depth": 3,
+   "bytes": 146555,
+   "sha256": "8fc2157e7108b212282df803820c978ceb6fd75602e853b57d13756fabdb34e1",
+   "git_blob": "3687014c2807a4c1222d296eaab66c23029c3a33",
+   "zip_mtime": "2026-12-16T19:28:42",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "fits": 3,
+    "summary": 30,
+    "records": 720
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!5f_rework_B.json",
+   "depth": 3,
+   "bytes": 940313,
+   "sha256": "ba1c2e8b4b85a3f10895707eef097576d464dfe310fac8121714c36d64a1e479",
+   "git_blob": "b3d35e63d3b21a4533d8ca0b8d8c1e126aa9db69",
+   "zip_mtime": "2026-12-16T19:28:52",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "summary": 24,
+    "diagnostic": 10,
+    "records": 3240,
+    "pairs": 1500
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!rework.log",
+   "depth": 3,
+   "bytes": 7128,
+   "sha256": "6d5bf0d53b2298fb7b960a3a675e49d04ff002f00596ad7822a8713ac987f7ca",
+   "git_blob": "7af80bb60637ec9279009153b5269341d7281243",
+   "zip_mtime": "2026-12-16T19:28:52",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip",
+   "depth": 2,
+   "bytes": 157673,
+   "sha256": "9a1cfb5a67556dfd3a4d5610e7ddc82d51ee0f75668ca7c3fe2a7462c4decd4c",
+   "git_blob": "bebe7537af93ade11703a5f418e42043c66c1c86",
+   "zip_mtime": "2026-12-17T08:26:20",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!aef_next.py",
+   "depth": 3,
+   "bytes": 6361,
+   "sha256": "97f73fa598a7fe492a0cf2c25090947c9acc57717aeab873dcd22317be162822",
+   "git_blob": "d17748e01e1422c404a86f458d6432166d7b8c54",
+   "zip_mtime": "2026-12-17T08:18:52",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/aef_next.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!f_projection_control.py",
+   "depth": 3,
+   "bytes": 1286,
+   "sha256": "109e9edc7a56be4acd75475d3d263fdf57a3a88681113a367da64bb6a2dfb721",
+   "git_blob": "dac3b5b19ef6bf063ba8a701743782d992b2d881",
+   "zip_mtime": "2026-12-17T08:20:00",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/f_projection_control.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!parallel_pilots.py",
+   "depth": 3,
+   "bytes": 9483,
+   "sha256": "7b81458597d6fcc949c1bca9b219d18ab9bfd3abb0b0d3643858d9afc1d7e5c5",
+   "git_blob": "f2da700ccea99b383efa4a788e3645f80321b512",
+   "zip_mtime": "2026-12-17T08:18:52",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/parallel_pilots.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!rework2_parallel.py",
+   "depth": 3,
+   "bytes": 9654,
+   "sha256": "52e82756e4eb2503944ae8fc31668bb1361aec29528c7c74b44c658c092acb89",
+   "git_blob": "7a1ac808c345258ddfeb27b02bca097b58749bcb",
+   "zip_mtime": "2026-12-17T08:18:52",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework2_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!rework_parallel.py",
+   "depth": 3,
+   "bytes": 9224,
+   "sha256": "0106d6c9a1870334f41def064eddcce028017e6369867f2cedc9ebc7705d7aca",
+   "git_blob": "fcbd88a71938aba88edee8d708f9eff56f410db5",
+   "zip_mtime": "2026-12-17T08:18:52",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!spectral_factorial.py",
+   "depth": 3,
+   "bytes": 7255,
+   "sha256": "f5723abafb7da231f19614cb92b73faa9656b27b95daeb38e1fdf630142581df",
+   "git_blob": "1dfae1ad1d9e695267647e9d6095f43d904de565",
+   "zip_mtime": "2026-12-17T08:18:52",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/spectral_factorial.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!A_next.json",
+   "depth": 3,
+   "bytes": 148285,
+   "sha256": "850756d4aeedf1ac4f10ab5bacf9cd3505298469df53aedda6f40b194ff5f7f8",
+   "git_blob": "534976691e92139016c5b2450eb57f5180fd778b",
+   "zip_mtime": "2026-12-17T08:18:58",
+   "sha256_published": true,
+   "published_in": [
+    "g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 432,
+    "summary": 27
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!E_next.json",
+   "depth": 3,
+   "bytes": 2149689,
+   "sha256": "2fba97517ab54458e8d5ca8f5df6ba9809def782276ab53a9e4afffa91964244",
+   "git_blob": "9b9671ac9fe9acbfebb566754b041c67364fc6e2",
+   "zip_mtime": "2026-12-17T08:18:58",
+   "sha256_published": true,
+   "published_in": [
+    "g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 11520,
+    "spectra": 15,
+    "summary": 96
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!F_next.json",
+   "depth": 3,
+   "bytes": 870115,
+   "sha256": "e13824a4dc92726871a79e57439cb572e20be81e720a2952dff5cfbf5e1fc0bb",
+   "git_blob": "c345daa8848ba64f4b9a1651ed1d400f1fb8d57e",
+   "zip_mtime": "2026-12-17T08:19:00",
+   "sha256_published": true,
+   "published_in": [
+    "g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 2880,
+    "summary": 72
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!F_projection_control.json",
+   "depth": 3,
+   "bytes": 61715,
+   "sha256": "8a63de1894bd952d4d5f01df9dfddb6bdb64afeef0e55438a9a000c070e80860",
+   "git_blob": "8bf16792c6e23ba0db4c8c14db38cbe0a1f4b465",
+   "zip_mtime": "2026-12-17T08:20:02",
+   "sha256_published": true,
+   "published_in": [
+    "g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 400,
+    "summary": 10
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!run.log",
+   "depth": 3,
+   "bytes": 21,
+   "sha256": "1ef84c364e3e74cbaa7654a91390e1bcebf63562bd372fee3ce98edc64fe51e7",
+   "git_blob": "1d6b8a9f937064557bdf507d6517f5ceb69d5eac",
+   "zip_mtime": "2026-12-17T08:19:00",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip",
+   "depth": 2,
+   "bytes": 294396,
+   "sha256": "4b02995242cd2422496ef9d84ff19461b30889d170cec784f5b1d453709746ca",
+   "git_blob": "2328036327f163f75aeed706e6691a9156bc9158",
+   "zip_mtime": "2026-12-17T08:15:24",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!rework2_parallel.py",
+   "depth": 3,
+   "bytes": 9654,
+   "sha256": "52e82756e4eb2503944ae8fc31668bb1361aec29528c7c74b44c658c092acb89",
+   "git_blob": "7a1ac808c345258ddfeb27b02bca097b58749bcb",
+   "zip_mtime": "2026-12-17T08:04:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3C_4C_DECISION_GEOMETRY_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework2_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!rework_parallel.py",
+   "depth": 3,
+   "bytes": 9224,
+   "sha256": "0106d6c9a1870334f41def064eddcce028017e6369867f2cedc9ebc7705d7aca",
+   "git_blob": "fcbd88a71938aba88edee8d708f9eff56f410db5",
+   "zip_mtime": "2026-12-17T08:04:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3B_4B_REWORK_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/rework_parallel.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!spectral_factorial.py",
+   "depth": 3,
+   "bytes": 7255,
+   "sha256": "f5723abafb7da231f19614cb92b73faa9656b27b95daeb38e1fdf630142581df",
+   "git_blob": "1dfae1ad1d9e695267647e9d6095f43d904de565",
+   "zip_mtime": "2026-12-17T08:04:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/spectral_factorial.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!parallel_pilots.py",
+   "depth": 3,
+   "bytes": 9483,
+   "sha256": "7b81458597d6fcc949c1bca9b219d18ab9bfd3abb0b0d3643858d9afc1d7e5c5",
+   "git_blob": "f2da700ccea99b383efa4a788e3645f80321b512",
+   "zip_mtime": "2026-12-17T08:04:56",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F2_PARALLEL_PILOTS_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": [
+    "g34/parallel_pilots.py"
+   ]
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!rework_e.py",
+   "depth": 3,
+   "bytes": 498,
+   "sha256": "7603f25867cc0efd9cef05de2d28f77dc2ed5a0e64749d83d210240f3468e9a8",
+   "git_blob": "a2d84f3daec4262ff99993eed9e99cffbefb0d03",
+   "zip_mtime": "2026-12-17T08:06:16",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md"
+   ],
+   "git_blob_published": true,
+   "present_in_github_as": []
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!A_results.json",
+   "depth": 3,
+   "bytes": 202998,
+   "sha256": "a35dc99f9846522a170cb45955818e2b02f709264e661f451ac72f499175c71d",
+   "git_blob": "e08875ea1cc5cfba03881feeb739468a7b367ece",
+   "zip_mtime": "2026-12-17T08:05:02",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 648,
+    "summary": 27
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!E_rework_results.json",
+   "depth": 3,
+   "bytes": 4679812,
+   "sha256": "221b5e91aaebd3236badb3885e30ca87e3f6160aaa040a18c28d062a3214fba1",
+   "git_blob": "2489663f06e63e02cd3c7a09ead52530a05425a5",
+   "zip_mtime": "2026-12-17T08:06:22",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 25200,
+    "spectra": 25,
+    "summary": 84
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!E_results.json",
+   "depth": 3,
+   "bytes": 4684693,
+   "sha256": "49d7c566e652480445a11a33ad956f5644fd04bdd9d20aa5005823aeccfbdaa5",
+   "git_blob": "09267db2f5e66b037d6f25236a8eb075eb0ac2f0",
+   "zip_mtime": "2026-12-17T08:05:02",
+   "sha256_published": true,
+   "published_in": [
+    "g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "records": 25200,
+    "spectra": 25,
+    "summary": 84
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/milp_allocation_results.json",
+   "depth": 2,
+   "bytes": 24525,
+   "sha256": "e994c2190d9d2334691a2b7e95834c76b5d4bbded52936b0ec388203427e598b",
+   "git_blob": "249b17d69ba8114a1ebce19c91ef4d2ca02bbcc1",
+   "zip_mtime": "2026-12-17T07:43:34",
+   "sha256_published": true,
+   "published_in": [
+    "GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md",
+    "qualification/import_evidence.py"
+   ],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "summary": 15,
+    "records": 90
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!manifest.json",
+   "depth": 2,
+   "bytes": 1513,
+   "sha256": "fc9a71593abe07f099dac6b6f889a035b5435380389cebc593fbd5f8b81dd1ba",
+   "git_blob": "2d425535b57b4e52d08e2988e096e7263a4d45f6",
+   "zip_mtime": "2026-12-17T08:31:26",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {
+    "files": 7
+   }
+  },
+  {
+   "path": "GCG01_REPRO_EVIDENCE_2026-12-17.zip!README.txt",
+   "depth": 2,
+   "bytes": 366,
+   "sha256": "e2d5d219c276489a470973b65b53d656cbabaefe933f5d4e0676a637fbdc21f5",
+   "git_blob": "4ba086f0f4a74900aea2832c328c9cf29ae86d49",
+   "zip_mtime": "2026-12-17T08:31:26",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  },
+  {
+   "path": "qualification_manifest.json",
+   "depth": 1,
+   "bytes": 1091,
+   "sha256": "296be41ad0e8aa5209b318a5193dada18b403434dff3541e77fde197dedc94ca",
+   "git_blob": "ca674c9b86382f8f804be16e6c635d05bd76c794",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": [],
+   "json_ok": true,
+   "record_counts": {}
+  },
+  {
+   "path": "README.txt",
+   "depth": 1,
+   "bytes": 298,
+   "sha256": "b60694cc339410fe31d3af66a2db99c7a360fa7050299a7a854521e0cc3a0e58",
+   "git_blob": "6f33c3535b2c8ef4ea9f0bcb5f19bad7ffc526ff",
+   "zip_mtime": "2026-12-17T14:36:00",
+   "sha256_published": false,
+   "published_in": [],
+   "git_blob_published": false,
+   "present_in_github_as": []
+  }
+ ],
+ "nested": [],
+ "missing": [
+  {
+   "name": "GCG01_2026-12-17_spectral_and_rework.zip",
+   "expected_sha256": "3f8d455f495e9ccb5e6f02c9e435a59f2802a50b3c5816e40ee0e3e5d8e3da52",
+   "found_in_kit": false
+  }
+ ],
+ "github_blobs": {},
+ "summary": {
+  "kit_hash_matches_published": true,
+  "members_total": 64,
+  "members_with_published_sha256": 44,
+  "raw_json_members": 18,
+  "python_members": 26,
+  "python_members_identical_to_github": 22,
+  "python_members_absent_from_github": [
+   "extend_rework.py f633502b0a3d89d8c666fcc94a7e7082f11861cf",
+   "rework3_parallel.py 60bca57fa84f80c5af2716899251ebf90ab4f280",
+   "rework_e.py a2d84f3daec4262ff99993eed9e99cffbefb0d03",
+   "spectral_transfer_initial.py b77f63a0ee3990f0adafffe8cfdcecf16fe78ea5"
+  ],
+  "record_rows": 90875
+ }
+}

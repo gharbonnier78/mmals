@@ -1,0 +1,637 @@
+{
+  "python": "3.13.5 (main, Jul 23 2025, 00:37:22) [Clang 20.1.4 ]",
+  "results": [
+    {
+      "archive": "GCG01_5f_parallel_pilots.zip",
+      "scripts": [
+        {
+          "script": "parallel_pilots.py",
+          "exit": 0,
+          "stderr_tail": "/home/claude/venv313/lib/python3.13/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (30) reached and the optimization hasn't converged yet.\n  warnings.warn(\n",
+          "stdout_tail": "AW\", \"loss\": 0.9969062483501364, \"regret\": 0.11024931608362033, \"go\": 0.1566649048041419}, {\"mode\": \"PRED\", \"loss\": 1.0393872409769058, \"regret\": 0.15273030871039012, \"go\": 0.0777425966186993}, {\"mode\": \"Q\", \"loss\": 0.990068670653769, \"regret\": 0.10341173838725326, \"go\": 0.15827558510965314}, {\"mode\": \"JOINT\", \"loss\": 0.9809676153837378, \"regret\": 0.09431068311722157, \"go\": 0.17817331430416117}]}\n"
+        }
+      ],
+      "files": {
+        "5f_parallel_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 160,
+              "replay": 160,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_parallel_B.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 750,
+              "replay": 750,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        }
+      },
+      "sha256": "76e98291111236ba8c7946a32d7d4e9ac47ca2fcb7d1f182114292d2ec8d6157",
+      "status": "PASS",
+      "elapsed_s": 10.025993360999564
+    },
+    {
+      "archive": "GCG01_5f_rework_parallel.zip",
+      "scripts": [
+        {
+          "script": "rework_parallel.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "862}, {\"mode\": \"Q\", \"group\": \"targeted\", \"n\": 120, \"distinct\": 0.6916666666666667, \"both_optimal\": 0.375, \"distance\": 0.5582287090520064}, {\"mode\": \"JOINT\", \"group\": \"natural\", \"n\": 120, \"distinct\": 0.45, \"both_optimal\": 0.225, \"distance\": 0.40820614993572235}, {\"mode\": \"JOINT\", \"group\": \"targeted\", \"n\": 120, \"distinct\": 0.4, \"both_optimal\": 0.15833333333333333, \"distance\": 0.40311707767347493}]}\n"
+        }
+      ],
+      "files": {
+        "5f_rework_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 720,
+              "replay": 720,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_rework_B.json": {
+          "status": "FAIL",
+          "fields": {
+            "records": {
+              "original": 3240,
+              "replay": 3240,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "pairs": {
+              "original": 1500,
+              "replay": 1500,
+              "status": "FAIL",
+              "field_mismatches": 1019,
+              "by_field": {
+                "distance": 1019
+              },
+              "by_field_max": {
+                "distance": 5.960464477539062e-07
+              },
+              "distance_only_within_1e_6": 1019,
+              "max_absolute_numeric_difference": 5.960464477539062e-07,
+              "examples": [
+                {
+                  "row": 300,
+                  "field": "distance",
+                  "original": 0.5457982420921326,
+                  "replay": 0.5457981824874878
+                },
+                {
+                  "row": 301,
+                  "field": "distance",
+                  "original": 0.6003984212875366,
+                  "replay": 0.6003984808921814
+                },
+                {
+                  "row": 302,
+                  "field": "distance",
+                  "original": 0.6308597922325134,
+                  "replay": 0.6308599710464478
+                },
+                {
+                  "row": 303,
+                  "field": "distance",
+                  "original": 0.8164242506027222,
+                  "replay": 0.8164243102073669
+                },
+                {
+                  "row": 304,
+                  "field": "distance",
+                  "original": 0.7268051505088806,
+                  "replay": 0.7268052697181702
+                },
+                {
+                  "row": 305,
+                  "field": "distance",
+                  "original": 0.6567910313606262,
+                  "replay": 0.6567912101745605
+                },
+                {
+                  "row": 306,
+                  "field": "distance",
+                  "original": 0.5648794770240784,
+                  "replay": 0.5648795962333679
+                },
+                {
+                  "row": 307,
+                  "field": "distance",
+                  "original": 0.6718482375144958,
+                  "replay": 0.6718483567237854
+                },
+                {
+                  "row": 309,
+                  "field": "distance",
+                  "original": 0.7507383823394775,
+                  "replay": 0.7507385611534119
+                },
+                {
+                  "row": 310,
+                  "field": "distance",
+                  "original": 0.5450761914253235,
+                  "replay": 0.5450765490531921
+                }
+              ]
+            }
+          }
+        }
+      },
+      "sha256": "e37c07aadbefb85c1a173e19520f81adb31dbfddfbedea6ae6ad2ac8891cd401",
+      "status": "FAIL",
+      "elapsed_s": 17.069247176000317
+    },
+    {
+      "archive": "GCG01_5f_rework2_parallel.zip",
+      "scripts": [
+        {
+          "script": "rework2_parallel.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "optimal\": 1.0, \"nodes\": 621.0, \"ranking_nodes\": 0.0, \"ms\": 8.439290027808966}, {\"h\": 5, \"regime\": \"matched\", \"k\": 3, \"mode\": \"MPC1\", \"n\": 72, \"regret\": 0.0, \"optimal\": 1.0, \"nodes\": 625.0, \"ranking_nodes\": 4.0, \"ms\": 7.892441208317298}, {\"h\": 5, \"regime\": \"matched\", \"k\": 3, \"mode\": \"MPC2\", \"n\": 72, \"regret\": 0.0, \"optimal\": 1.0, \"nodes\": 640.875, \"ranking_nodes\": 19.875, \"ms\": 7.89926418058763}]}\n"
+        }
+      ],
+      "files": {
+        "5f_rework2_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 3744,
+              "replay": 3744,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_rework2_B.json": {
+          "status": "FAIL",
+          "fields": {
+            "records": {
+              "original": 2520,
+              "replay": 2520,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "pairs": {
+              "original": 984,
+              "replay": 984,
+              "status": "FAIL",
+              "field_mismatches": 575,
+              "by_field": {
+                "distance": 575
+              },
+              "by_field_max": {
+                "distance": 4.172325134277344e-07
+              },
+              "distance_only_within_1e_6": 575,
+              "max_absolute_numeric_difference": 4.172325134277344e-07,
+              "examples": [
+                {
+                  "row": 246,
+                  "field": "distance",
+                  "original": 0.44426244497299194,
+                  "replay": 0.44426247477531433
+                },
+                {
+                  "row": 247,
+                  "field": "distance",
+                  "original": 0.5432177186012268,
+                  "replay": 0.5432177782058716
+                },
+                {
+                  "row": 248,
+                  "field": "distance",
+                  "original": 0.5469862818717957,
+                  "replay": 0.5469862222671509
+                },
+                {
+                  "row": 250,
+                  "field": "distance",
+                  "original": 0.8098059296607971,
+                  "replay": 0.8098056316375732
+                },
+                {
+                  "row": 251,
+                  "field": "distance",
+                  "original": 0.7317405343055725,
+                  "replay": 0.731740415096283
+                },
+                {
+                  "row": 252,
+                  "field": "distance",
+                  "original": 0.6563097238540649,
+                  "replay": 0.6563098430633545
+                },
+                {
+                  "row": 253,
+                  "field": "distance",
+                  "original": 0.7878139019012451,
+                  "replay": 0.7878137230873108
+                },
+                {
+                  "row": 255,
+                  "field": "distance",
+                  "original": 0.6063570976257324,
+                  "replay": 0.6063573360443115
+                },
+                {
+                  "row": 257,
+                  "field": "distance",
+                  "original": 0.5882678031921387,
+                  "replay": 0.5882676839828491
+                },
+                {
+                  "row": 259,
+                  "field": "distance",
+                  "original": 0.7372488379478455,
+                  "replay": 0.7372487187385559
+                }
+              ]
+            }
+          }
+        }
+      },
+      "sha256": "7ca144d822ad3bf0653928f272b702b498abb2c497611e5d29aaa6fc7f68e6c0",
+      "status": "FAIL",
+      "elapsed_s": 21.920363942999757
+    },
+    {
+      "archive": "GCG01_2026-12-17_supplement.zip",
+      "scripts": [
+        {
+          "script": "rework3_parallel.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "al\": 0.3063063063063063, \"pair_regret\": 0.031323282579860987, \"distance\": 2.922531301910813}, {\"mode\": \"RAW\", \"kind\": \"reliability\", \"n\": 108, \"both_optimal\": 0.46296296296296297, \"pair_regret\": 0.018627608976781715, \"distance\": 2.685370922088623}, {\"mode\": \"RAW\", \"kind\": \"reliability_nonpositive\", \"n\": 72, \"both_optimal\": 0.5, \"pair_regret\": 0.012050722019730821, \"distance\": 2.685370922088623}]}\n"
+        },
+        {
+          "script": "spectral_transfer.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "stable\": true,\n  \"k\": 4,\n  \"mode\": \"RAW\",\n  \"goal\": 0,\n  \"regret\": [\n   0.004363636363636364,\n   0.0020366068365266143\n  ],\n  \"mse\": [\n   0.624806029680289,\n   0.02250462632205758\n  ],\n  \"recall\": null\n },\n {\n  \"stable\": true,\n  \"k\": 4,\n  \"mode\": \"RAW\",\n  \"goal\": 1,\n  \"regret\": [\n   0.0,\n   0.0\n  ],\n  \"mse\": [\n   0.624806029680289,\n   0.02250462632205758\n  ],\n  \"recall\": [\n   1.0,\n   0.0\n  ]\n }\n]\n"
+        }
+      ],
+      "files": {
+        "5f_rework3_A.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 2592,
+              "replay": 2592,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "5f_rework3_B.json": {
+          "status": "FAIL",
+          "fields": {
+            "records": {
+              "original": 3600,
+              "replay": 3600,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "pairs": {
+              "original": 4320,
+              "replay": 4320,
+              "status": "FAIL",
+              "field_mismatches": 2928,
+              "by_field": {
+                "distance": 2928
+              },
+              "by_field_max": {
+                "distance": 2.1457672119140625e-06
+              },
+              "distance_only_within_1e_6": 2909,
+              "max_absolute_numeric_difference": 2.1457672119140625e-06,
+              "examples": [
+                {
+                  "row": 720,
+                  "field": "distance",
+                  "original": 0.615429699420929,
+                  "replay": 0.6154299378395081
+                },
+                {
+                  "row": 722,
+                  "field": "distance",
+                  "original": 0.987109899520874,
+                  "replay": 0.9871107935905457
+                },
+                {
+                  "row": 723,
+                  "field": "distance",
+                  "original": 0.6733189225196838,
+                  "replay": 0.6733190417289734
+                },
+                {
+                  "row": 724,
+                  "field": "distance",
+                  "original": 0.4336862862110138,
+                  "replay": 0.43368637561798096
+                },
+                {
+                  "row": 725,
+                  "field": "distance",
+                  "original": 0.34322232007980347,
+                  "replay": 0.3432222008705139
+                },
+                {
+                  "row": 726,
+                  "field": "distance",
+                  "original": 0.82361900806427,
+                  "replay": 0.8236207365989685
+                },
+                {
+                  "row": 728,
+                  "field": "distance",
+                  "original": 0.5019158720970154,
+                  "replay": 0.5019157528877258
+                },
+                {
+                  "row": 729,
+                  "field": "distance",
+                  "original": 0.5198127627372742,
+                  "replay": 0.5198124647140503
+                },
+                {
+                  "row": 730,
+                  "field": "distance",
+                  "original": 0.7822921872138977,
+                  "replay": 0.7822923064231873
+                },
+                {
+                  "row": 731,
+                  "field": "distance",
+                  "original": 0.39922794699668884,
+                  "replay": 0.39922797679901123
+                }
+              ]
+            }
+          }
+        },
+        "spectral_transfer_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 400,
+              "replay": 400,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          },
+          "analytic_exact": true
+        }
+      },
+      "sha256": "3d3bfffbf55da6d0e6b570997a54495cd551b91bf79e4f589637d9b7f6ce3c86",
+      "status": "FAIL",
+      "elapsed_s": 35.70626244899995
+    },
+    {
+      "archive": "GCG01_E1_parallel_2026-12-17.zip",
+      "scripts": [
+        {
+          "script": "spectral_factorial.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "E complete 25200\nA complete 648\n"
+        },
+        {
+          "script": "rework_e.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "E_REWORK 25200\n"
+        }
+      ],
+      "files": {
+        "A_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 648,
+              "replay": 648,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "E_rework_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 25200,
+              "replay": 25200,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "spectra": {
+              "original": 25,
+              "replay": 25,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "E_results.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 25200,
+              "replay": 25200,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "spectra": {
+              "original": 25,
+              "replay": 25,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        }
+      },
+      "sha256": "4b02995242cd2422496ef9d84ff19461b30889d170cec784f5b1d453709746ca",
+      "status": "PASS",
+      "elapsed_s": 10.22524796000016
+    },
+    {
+      "archive": "GCG01_AEF_2026-12-17.zip",
+      "scripts": [
+        {
+          "script": "aef_next.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "E 11520\nA 432\nF 2880\n"
+        },
+        {
+          "script": "f_projection_control.py",
+          "exit": 0,
+          "stderr_tail": "",
+          "stdout_tail": "397812\n  },\n  {\n    \"k\": 64,\n    \"noisy\": true,\n    \"rmse\": 0.025540272284935717,\n    \"regret\": 0.0841796875,\n    \"recall\": 0.9513004219863034\n  },\n  {\n    \"k\": 128,\n    \"noisy\": false,\n    \"rmse\": 4.474954698508773e-15,\n    \"regret\": 0.0,\n    \"recall\": 1.0\n  },\n  {\n    \"k\": 128,\n    \"noisy\": true,\n    \"rmse\": 0.03482005559159553,\n    \"regret\": 0.0970703125,\n    \"recall\": 0.9308162189006804\n  }\n]\n"
+        }
+      ],
+      "files": {
+        "A_next.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 432,
+              "replay": 432,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "E_next.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 11520,
+              "replay": 11520,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            },
+            "spectra": {
+              "original": 15,
+              "replay": 15,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "F_next.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 2880,
+              "replay": 2880,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        },
+        "F_projection_control.json": {
+          "status": "PASS",
+          "fields": {
+            "records": {
+              "original": 400,
+              "replay": 400,
+              "status": "PASS",
+              "field_mismatches": 0,
+              "by_field": {},
+              "by_field_max": {},
+              "distance_only_within_1e_6": 0,
+              "max_absolute_numeric_difference": 0.0,
+              "examples": []
+            }
+          }
+        }
+      },
+      "sha256": "9a1cfb5a67556dfd3a4d5610e7ddc82d51ee0f75668ca7c3fe2a7462c4decd4c",
+      "status": "PASS",
+      "elapsed_s": 6.364957339999819
+    }
+  ]
+}

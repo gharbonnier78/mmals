@@ -1,0 +1,46 @@
+$ VENV_REVIEW/bin/python -I tools/verify_archives.py /mnt/user-data/uploads/a8763072-GCG01_QUALIFICATION_KIT_2026-12-17.zip CHECKOUT/experiments/gcg01 results/Q1_archive_verification.json
+{
+ "kit_hash_matches_published": true,
+ "members_total": 64,
+ "members_with_published_sha256": 44,
+ "raw_json_members": 18,
+ "python_members": 26,
+ "python_members_identical_to_github": 22,
+ "python_members_absent_from_github": [
+  "extend_rework.py f633502b0a3d89d8c666fcc94a7e7082f11861cf",
+  "rework3_parallel.py 60bca57fa84f80c5af2716899251ebf90ab4f280",
+  "rework_e.py a2d84f3daec4262ff99993eed9e99cffbefb0d03",
+  "spectral_transfer_initial.py b77f63a0ee3990f0adafffe8cfdcecf16fe78ea5"
+ ],
+ "record_rows": 90875
+}
+PUBLISHED  acc1d13f65b35bf9 audit/replay_01.json {'results': 2}
+PUBLISHED  60d527653a3fc45a audit/replay_02.json {'results': 1}
+PUBLISHED  32fd007c1fe5eee0 audit/replay_03.json {'results': 1}
+PUBLISHED  c336743b1790134b audit/replay_04.json {'results': 1}
+PUBLISHED  44e7ea2e6d844802 GCG01_REPRO_EVIDENCE_2026-12-17.zip 
+PUBLISHED  3d3bfffbf55da6d0 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip 
+unpublished 781025f8c61c33f6 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!5f_rework3_A.json {'fits': 3, 'summary': 36, 'records': 2592}
+unpublished d6d2a22d18e77d96 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!5f_rework3_B.json {'fits': 18, 'summary': 24, 'diagnostic': 48, 'records': 3600, 'pairs': 4320}
+unpublished ee7bc3b0350e2098 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_2026-12-17_supplement.zip!spectral_transfer_results.json {'records': 400, 'summary': 40}
+PUBLISHED  76e98291111236ba GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip 
+PUBLISHED  fcaedda1ea26d19d GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip!5f_parallel_A.json {'summary': 20, 'records': 160}
+PUBLISHED  39b8a294460b90b2 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_parallel_pilots.zip!5f_parallel_B.json {'summary': 7, 'records': 750}
+PUBLISHED  7ca144d822ad3bf0 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip 
+PUBLISHED  c47eae2344bc70b1 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!5f_rework2_A.json {'fits': 3, 'summary': 52, 'records': 3744}
+PUBLISHED  8e515be75e52194c GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework2_parallel.zip!5f_rework2_B.json {'fits': 12, 'summary': 18, 'diagnostic': 12, 'records': 2520, 'pairs': 984}
+PUBLISHED  e37c07aadbefb85c GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip 
+PUBLISHED  8fc2157e7108b212 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!5f_rework_A.json {'fits': 3, 'summary': 30, 'records': 720}
+PUBLISHED  ba1c2e8b4b85a3f1 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_5f_rework_parallel.zip!5f_rework_B.json {'summary': 24, 'diagnostic': 10, 'records': 3240, 'pairs': 1500}
+PUBLISHED  9a1cfb5a67556dfd GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip 
+PUBLISHED  850756d4aeedf1ac GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!A_next.json {'records': 432, 'summary': 27}
+PUBLISHED  2fba97517ab54458 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!E_next.json {'records': 11520, 'spectra': 15, 'summary': 96}
+PUBLISHED  e13824a4dc927268 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!F_next.json {'records': 2880, 'summary': 72}
+PUBLISHED  8a63de1894bd952d GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_AEF_2026-12-17.zip!F_projection_control.json {'records': 400, 'summary': 10}
+PUBLISHED  4b02995242cd2422 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip 
+PUBLISHED  a35dc99f9846522a GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!A_results.json {'records': 648, 'summary': 27}
+PUBLISHED  221b5e91aaebd323 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!E_rework_results.json {'records': 25200, 'spectra': 25, 'summary': 84}
+PUBLISHED  49d7c566e6524804 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/GCG01_E1_parallel_2026-12-17.zip!E_results.json {'records': 25200, 'spectra': 25, 'summary': 84}
+PUBLISHED  e994c2190d9d2334 GCG01_REPRO_EVIDENCE_2026-12-17.zip!evidence/milp_allocation_results.json {'summary': 15, 'records': 90}
+unpublished fc9a71593abe07f0 GCG01_REPRO_EVIDENCE_2026-12-17.zip!manifest.json {'files': 7}
+unpublished 296be41ad0e8aa52 qualification_manifest.json {}

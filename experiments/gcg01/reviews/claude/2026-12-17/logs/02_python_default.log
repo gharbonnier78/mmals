@@ -1,0 +1,33 @@
+$ VENV_PINNED/bin/python tools/replay_python.py CHECKOUT/experiments/gcg01 OUT/evidence_extracted raw/python_default
+[5f2_parallel_pilots] parallel_pilots.py exit=0 11.2s
+    5f_parallel_A.json EXACT {'summary': 'EXACT', 'records': 'EXACT'} 
+    5f_parallel_B.json EXACT {'params': 'EXACT', 'summary': 'EXACT', 'records': 'EXACT'} 
+[5f3b4b_rework] rework_parallel.py exit=0 17.5s
+    5f_rework_A.json EXACT {'fits': 'EXACT', 'summary': 'EXACT', 'records': 'EXACT'} 
+    5f_rework_B.json OUTSIDE_STRICT {'params': 'EXACT', 'summary': 'EXACT', 'diagnostic': 'OUTSIDE_STRICT', 'records': 'EXACT', 'pairs': 'OUTSIDE_STRICT'} 
+[5f3c4c_rework2] rework2_parallel.py exit=0 21.5s
+    5f_rework2_A.json OUTSIDE_STRICT {'fits': 'OUTSIDE_STRICT', 'summary': 'EXACT', 'records': 'EXACT'} 
+    5f_rework2_B.json OUTSIDE_STRICT {'positive_test_pairs': 'EXACT', 'fits': 'EXACT', 'summary': 'EXACT', 'diagnostic': 'OUTSIDE_STRICT', 'records': 'EXACT', 'pairs': 'OUTSIDE_STRICT'} 
+[S1_primary_spectral] spectral_transfer.py exit=0 2.6s
+    spectral_transfer.json BYTE_IDENTICAL_TO_PUBLISHED_HASH {} 
+[5f3d4d_primary_rework3] rework3_parallel.py exit=0 29.9s
+    5f_rework3_A.json HASH_DIFFERS_NO_ORIGINAL_TO_COMPARE {} 
+    5f_rework3_B.json HASH_DIFFERS_NO_ORIGINAL_TO_COMPARE {} 
+[supplement_spectral] spectral_transfer.py exit=0 1.1s
+    spectral_transfer_results.json EXACT {'analytic': 'EXACT', 'records': 'EXACT', 'summary': 'EXACT'} byte_identical
+[supplement_rework3] rework3_parallel.py exit=0 34.3s
+    5f_rework3_A.json OUTSIDE_STRICT {'fits': 'OUTSIDE_STRICT', 'summary': 'EXACT', 'records': 'EXACT'} 
+    5f_rework3_B.json OUTSIDE_STRICT {'positive_test_pairs': 'EXACT', 'fits': 'EXACT', 'summary': 'EXACT', 'diagnostic': 'OUTSIDE_STRICT', 'records': 'EXACT', 'pairs': 'OUTSIDE_STRICT'} 
+[E1_E2_factorial] spectral_factorial.py exit=0 4.3s
+[E1_E2_factorial] rework_e.py exit=0 5.2s
+    A_results.json EXACT {'records': 'EXACT', 'summary': 'EXACT'} 
+    E_results.json EXACT {'records': 'EXACT', 'spectra': 'EXACT', 'summary': 'EXACT'} byte_identical
+    E_rework_results.json EXACT {'records': 'EXACT', 'spectra': 'EXACT', 'summary': 'EXACT'} byte_identical
+[AEF_next] aef_next.py exit=0 6.4s
+[AEF_next] f_projection_control.py exit=0 0.1s
+    A_next.json EXACT {'records': 'EXACT', 'summary': 'EXACT'} 
+    E_next.json EXACT {'records': 'EXACT', 'spectra': 'EXACT', 'summary': 'EXACT'} byte_identical
+    F_next.json EXACT {'records': 'EXACT', 'summary': 'EXACT'} byte_identical
+    F_projection_control.json EXACT {'records': 'EXACT', 'summary': 'EXACT'} byte_identical
+[5f1c_milp] milp_allocation.py exit=0 6.0s
+    milp_allocation_results.json EXACT {'summary': 'EXACT', 'records': 'EXACT'} 

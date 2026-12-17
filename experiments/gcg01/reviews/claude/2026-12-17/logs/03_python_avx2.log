@@ -1,0 +1,33 @@
+$ VENV_PINNED/bin/python tools/replay_python.py CHECKOUT/experiments/gcg01 OUT/evidence_extracted raw/python_avx2
+[5f2_parallel_pilots] parallel_pilots.py exit=0 9.7s
+    5f_parallel_A.json STRICT {'summary': 'STRICT', 'records': 'STRICT'} 
+    5f_parallel_B.json STRICT {'params': 'EXACT', 'summary': 'STRICT', 'records': 'STRICT'} 
+[5f3b4b_rework] rework_parallel.py exit=0 17.3s
+    5f_rework_A.json STRICT {'fits': 'EXACT', 'summary': 'STRICT', 'records': 'STRICT'} 
+    5f_rework_B.json OUTSIDE_STRICT {'params': 'EXACT', 'summary': 'STRICT', 'diagnostic': 'OUTSIDE_STRICT', 'records': 'STRICT', 'pairs': 'OUTSIDE_STRICT'} 
+[5f3c4c_rework2] rework2_parallel.py exit=0 20.9s
+    5f_rework2_A.json OUTSIDE_STRICT {'fits': 'OUTSIDE_STRICT', 'summary': 'OUTSIDE_STRICT', 'records': 'OUTSIDE_STRICT'} 
+    5f_rework2_B.json OUTSIDE_STRICT {'positive_test_pairs': 'EXACT', 'fits': 'EXACT', 'summary': 'STRICT', 'diagnostic': 'OUTSIDE_STRICT', 'records': 'STRICT', 'pairs': 'OUTSIDE_STRICT'} 
+[S1_primary_spectral] spectral_transfer.py exit=0 2.8s
+    spectral_transfer.json HASH_DIFFERS_NO_ORIGINAL_TO_COMPARE {} 
+[5f3d4d_primary_rework3] rework3_parallel.py exit=0 28.9s
+    5f_rework3_A.json HASH_DIFFERS_NO_ORIGINAL_TO_COMPARE {} 
+    5f_rework3_B.json HASH_DIFFERS_NO_ORIGINAL_TO_COMPARE {} 
+[supplement_spectral] spectral_transfer.py exit=0 1.2s
+    spectral_transfer_results.json OUTSIDE_STRICT {'analytic': 'STRICT', 'records': 'OUTSIDE_STRICT', 'summary': 'OUTSIDE_STRICT'} 
+[supplement_rework3] rework3_parallel.py exit=0 31.4s
+    5f_rework3_A.json OUTSIDE_STRICT {'fits': 'OUTSIDE_STRICT', 'summary': 'OUTSIDE_STRICT', 'records': 'OUTSIDE_STRICT'} 
+    5f_rework3_B.json OUTSIDE_STRICT {'positive_test_pairs': 'EXACT', 'fits': 'EXACT', 'summary': 'STRICT', 'diagnostic': 'OUTSIDE_STRICT', 'records': 'STRICT', 'pairs': 'OUTSIDE_STRICT'} 
+[E1_E2_factorial] spectral_factorial.py exit=0 4.6s
+[E1_E2_factorial] rework_e.py exit=0 4.3s
+    A_results.json OUTSIDE_STRICT {'records': 'OUTSIDE_STRICT', 'summary': 'OUTSIDE_STRICT'} 
+    E_results.json STRICT {'records': 'STRICT', 'spectra': 'STRICT', 'summary': 'STRICT'} 
+    E_rework_results.json STRICT {'records': 'STRICT', 'spectra': 'STRICT', 'summary': 'STRICT'} 
+[AEF_next] aef_next.py exit=0 6.6s
+[AEF_next] f_projection_control.py exit=0 0.1s
+    A_next.json OUTSIDE_STRICT {'records': 'OUTSIDE_STRICT', 'summary': 'OUTSIDE_STRICT'} 
+    E_next.json STRICT {'records': 'STRICT', 'spectra': 'STRICT', 'summary': 'STRICT'} 
+    F_next.json OUTSIDE_STRICT {'records': 'OUTSIDE_STRICT', 'summary': 'OUTSIDE_STRICT'} 
+    F_projection_control.json STRICT {'records': 'STRICT', 'summary': 'STRICT'} 
+[5f1c_milp] milp_allocation.py exit=0 6.0s
+    milp_allocation_results.json STRICT {'summary': 'STRICT', 'records': 'STRICT'} 

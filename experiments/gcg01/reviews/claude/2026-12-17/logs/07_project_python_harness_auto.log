@@ -1,0 +1,7 @@
+$ VENV_PINNED/bin/python CHECKOUT/experiments/gcg01/qualification/replay_archive.py project_evidence --out results/project_python_harness_auto.json --workers 1 --timeout 600
+GCG01_5f_parallel_pilots.zip PASS 11.3
+GCG01_5f_rework_parallel.zip FAIL 16.48
+GCG01_5f_rework2_parallel.zip FAIL 21.3
+GCG01_2026-12-17_supplement.zip FAIL 37.01
+GCG01_E1_parallel_2026-12-17.zip PASS 10.23
+GCG01_AEF_2026-12-17.zip PASS 6.23

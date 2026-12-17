@@ -1,0 +1,490 @@
+{
+ "5f1c_milp/milp_allocation_results.json": {
+  "records: decision": {
+   "values": 90,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 35,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "5f2_parallel_pilots/5f_parallel_A.json": {
+  "records: decision": {
+   "values": 320,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 20,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "5f2_parallel_pilots/5f_parallel_B.json": {
+  "records: decision": {
+   "values": 2250,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 21,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "5f3b4b_rework/5f_rework_A.json": {
+  "records: decision": {
+   "values": 1440,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 60,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "5f3b4b_rework/5f_rework_B.json": {
+  "records: decision": {
+   "values": 6480,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: latent distance": {
+   "values": 1500,
+   "outside_strict": 1027,
+   "rows": 1027,
+   "max_relative_change": 1.25229522233719e-06,
+   "max_absolute_change": 5.960464477539062e-07
+  },
+  "summary: decision": {
+   "values": 24,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "5f3c4c_rework2/5f_rework2_A.json": {
+  "records: decision": {
+   "values": 7488,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: search effort": {
+   "values": 7488,
+   "outside_strict": 3076,
+   "rows": 3022,
+   "max_relative_change": 0.0846774193548387,
+   "max_absolute_change": 22
+  },
+  "summary: decision": {
+   "values": 104,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: search effort": {
+   "values": 104,
+   "outside_strict": 58,
+   "rows": 52,
+   "max_relative_change": 0.008623494956068914,
+   "max_absolute_change": 2.2083333333333712
+  }
+ },
+ "5f3c4c_rework2/5f_rework2_B.json": {
+  "records: decision": {
+   "values": 2520,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: decision": {
+   "values": 1968,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: latent distance": {
+   "values": 984,
+   "outside_strict": 586,
+   "rows": 586,
+   "max_relative_change": 1.413927325549394e-06,
+   "max_absolute_change": 4.76837158203125e-07
+  },
+  "summary: decision": {
+   "values": 18,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "5f3d4d_primary_rework3/5f_rework3_A.json": {
+  "records: decision": {
+   "values": 1152,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: search effort": {
+   "values": 1728,
+   "outside_strict": 238,
+   "rows": 198,
+   "max_relative_change": 0.16666666666666666,
+   "max_absolute_change": 11.0
+  },
+  "summary: decision": {
+   "values": 48,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: search effort": {
+   "values": 48,
+   "outside_strict": 17,
+   "rows": 17,
+   "max_relative_change": 0.0030101542422537745,
+   "max_absolute_change": 1.4122630085360015
+  }
+ },
+ "5f3d4d_primary_rework3/5f_rework3_B.json": {
+  "records: decision": {
+   "values": 3060,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: decision": {
+   "values": 7200,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: latent distance": {
+   "values": 3600,
+   "outside_strict": 2322,
+   "rows": 2322,
+   "max_relative_change": 2.218228685676669e-06,
+   "max_absolute_change": 1.0728836059570312e-06
+  },
+  "summary: decision": {
+   "values": 21,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "AEF_next/A_next.json": {
+  "records: decision": {
+   "values": 1728,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: search effort": {
+   "values": 1728,
+   "outside_strict": 353,
+   "rows": 244,
+   "max_relative_change": 0.05,
+   "max_absolute_change": 7
+  },
+  "summary: decision": {
+   "values": 108,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: search effort": {
+   "values": 54,
+   "outside_strict": 16,
+   "rows": 13,
+   "max_relative_change": 0.003125,
+   "max_absolute_change": 1.625
+  }
+ },
+ "AEF_next/E_next.json": {
+  "records: decision": {
+   "values": 23040,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 192,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "AEF_next/F_next.json": {
+  "records: decision": {
+   "values": 7344,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: reconstruction error": {
+   "values": 2880,
+   "outside_strict": 24,
+   "rows": 24,
+   "max_relative_change": 0.0002682913970343814,
+   "max_absolute_change": 5826408.864559174
+  },
+  "records: conditioning": {
+   "values": 2880,
+   "outside_strict": 24,
+   "rows": 24,
+   "max_relative_change": 0.08389430927978937,
+   "max_absolute_change": 564669770323298.0
+  },
+  "summary: decision": {
+   "values": 216,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: reconstruction error": {
+   "values": 72,
+   "outside_strict": 4,
+   "rows": 4,
+   "max_relative_change": 0.00016551191739076155,
+   "max_absolute_change": 134844.01810133457
+  },
+  "summary: conditioning": {
+   "values": 72,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "AEF_next/F_projection_control.json": {
+  "records: decision": {
+   "values": 690,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: reconstruction error": {
+   "values": 400,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 20,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: reconstruction error": {
+   "values": 10,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "E1_E2_factorial/A_results.json": {
+  "records: decision": {
+   "values": 2592,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: search effort": {
+   "values": 2592,
+   "outside_strict": 740,
+   "rows": 426,
+   "max_relative_change": 0.08333333333333333,
+   "max_absolute_change": 7
+  },
+  "summary: decision": {
+   "values": 108,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: search effort": {
+   "values": 54,
+   "outside_strict": 26,
+   "rows": 23,
+   "max_relative_change": 0.004659832246039195,
+   "max_absolute_change": 0.5
+  }
+ },
+ "E1_E2_factorial/E_results.json": {
+  "records: decision": {
+   "values": 50400,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 168,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "E1_E2_factorial/E_rework_results.json": {
+  "records: decision": {
+   "values": 50400,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: decision": {
+   "values": 168,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "S1_primary_spectral/spectral_transfer.json": {
+  "records: decision": {
+   "values": 1200,
+   "outside_strict": 35,
+   "rows": 24,
+   "max_relative_change": 1.0,
+   "max_absolute_change": 1.0,
+   "where": [
+    "{'method': 'VALUE_SHARED', 'k': 1, 'goal': 0}",
+    "{'method': 'VALUE_SHARED', 'k': 1, 'goal': 1}"
+   ]
+  },
+  "records: reconstruction error": {
+   "values": 1600,
+   "outside_strict": 48,
+   "rows": 24,
+   "max_relative_change": 1.0014212697352909,
+   "max_absolute_change": 1.0014185082184923
+  }
+ },
+ "supplement_rework3/5f_rework3_A.json": {
+  "records: decision": {
+   "values": 10368,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "records: search effort": {
+   "values": 7776,
+   "outside_strict": 1928,
+   "rows": 1892,
+   "max_relative_change": 0.088,
+   "max_absolute_change": 23
+  },
+  "summary: decision": {
+   "values": 144,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "summary: search effort": {
+   "values": 108,
+   "outside_strict": 40,
+   "rows": 36,
+   "max_relative_change": 0.00625,
+   "max_absolute_change": 1.625
+  }
+ },
+ "supplement_rework3/5f_rework3_B.json": {
+  "records: decision": {
+   "values": 3600,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: decision": {
+   "values": 8640,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  },
+  "pairs: latent distance": {
+   "values": 4320,
+   "outside_strict": 2927,
+   "rows": 2927,
+   "max_relative_change": 2.481285832093621e-06,
+   "max_absolute_change": 1.3709068298339844e-06
+  },
+  "summary: decision": {
+   "values": 24,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ },
+ "supplement_spectral/spectral_transfer_results.json": {
+  "records: decision": {
+   "values": 600,
+   "outside_strict": 1,
+   "rows": 1,
+   "max_relative_change": 0.011882426516572933,
+   "max_absolute_change": 0.005757575757575795,
+   "where": [
+    "{'mode': 'GOAL_MULTI', 'k': 1, 'goal': 0}"
+   ]
+  },
+  "records: reconstruction error": {
+   "values": 400,
+   "outside_strict": 0,
+   "rows": 0,
+   "max_relative_change": 0.0,
+   "max_absolute_change": 0.0
+  }
+ }
+}

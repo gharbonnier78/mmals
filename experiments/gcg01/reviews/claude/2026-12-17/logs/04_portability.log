@@ -1,0 +1,52 @@
+$ VENV_REVIEW/bin/python tools/portability_summary.py raw/python_default raw/python_avx2 results/portability_summary.json
+5f1c_milp/milp_allocation_results.json
+      no value outside the strict tolerance
+5f2_parallel_pilots/5f_parallel_A.json
+      no value outside the strict tolerance
+5f2_parallel_pilots/5f_parallel_B.json
+      no value outside the strict tolerance
+5f3b4b_rework/5f_rework_A.json
+      no value outside the strict tolerance
+5f3b4b_rework/5f_rework_B.json
+      pairs: latent distance            1027 of  1500 values, 1027 rows, max relative 1.25e-06, max absolute 5.96e-07 
+5f3c4c_rework2/5f_rework2_A.json
+      records: search effort            3076 of  7488 values, 3022 rows, max relative 0.0847, max absolute 22 
+      summary: search effort              58 of   104 values,   52 rows, max relative 0.00862, max absolute 2.21 
+5f3c4c_rework2/5f_rework2_B.json
+      pairs: latent distance             586 of   984 values,  586 rows, max relative 1.41e-06, max absolute 4.77e-07 
+5f3d4d_primary_rework3/5f_rework3_A.json
+      records: search effort             238 of  1728 values,  198 rows, max relative 0.167, max absolute 11 
+      summary: search effort              17 of    48 values,   17 rows, max relative 0.00301, max absolute 1.41 
+5f3d4d_primary_rework3/5f_rework3_B.json
+      pairs: latent distance            2322 of  3600 values, 2322 rows, max relative 2.22e-06, max absolute 1.07e-06 
+AEF_next/A_next.json
+      records: search effort             353 of  1728 values,  244 rows, max relative 0.05, max absolute 7 
+      summary: search effort              16 of    54 values,   13 rows, max relative 0.00313, max absolute 1.62 
+AEF_next/E_next.json
+      no value outside the strict tolerance
+AEF_next/F_next.json
+      records: reconstruction error       24 of  2880 values,   24 rows, max relative 0.000268, max absolute 5.83e+06 
+      records: conditioning               24 of  2880 values,   24 rows, max relative 0.0839, max absolute 5.65e+14 
+      summary: reconstruction error        4 of    72 values,    4 rows, max relative 0.000166, max absolute 1.35e+05 
+AEF_next/F_projection_control.json
+      no value outside the strict tolerance
+E1_E2_factorial/A_results.json
+      records: search effort             740 of  2592 values,  426 rows, max relative 0.0833, max absolute 7 
+      summary: search effort              26 of    54 values,   23 rows, max relative 0.00466, max absolute 0.5 
+E1_E2_factorial/E_results.json
+      no value outside the strict tolerance
+E1_E2_factorial/E_rework_results.json
+      no value outside the strict tolerance
+S1_primary_spectral/spectral_transfer.json
+      records: decision                   35 of  1200 values,   24 rows, max relative 1, max absolute 1 only in {'method': 'VALUE_SHARED', 'k': 1, 'goal': 0}; {'method': 'VALUE_SHARED', 'k': 1, 'goal': 1}
+      records: reconstruction error       48 of  1600 values,   24 rows, max relative 1, max absolute 1 
+supplement_rework3/5f_rework3_A.json
+      records: search effort            1928 of  7776 values, 1892 rows, max relative 0.088, max absolute 23 
+      summary: search effort              40 of   108 values,   36 rows, max relative 0.00625, max absolute 1.62 
+supplement_rework3/5f_rework3_B.json
+      pairs: latent distance            2927 of  4320 values, 2927 rows, max relative 2.48e-06, max absolute 1.37e-06 
+supplement_spectral/spectral_transfer_results.json
+      records: decision                    1 of   600 values,    1 rows, max relative 0.0119, max absolute 0.00576 only in {'mode': 'GOAL_MULTI', 'k': 1, 'goal': 0}
+
+largest relative change of a published mean of search effort: 0.86%
+rows whose decision or regret changes: {'S1_primary_spectral/spectral_transfer.json': 24, 'supplement_spectral/spectral_transfer_results.json': 1}

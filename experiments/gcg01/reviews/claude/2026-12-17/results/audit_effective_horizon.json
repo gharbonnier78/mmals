@@ -1,0 +1,103 @@
+{
+ "5f.3d matched cap=64 published H=4": {
+  "published": {
+   "regret": 0.13653110501763133,
+   "nodes": 66.73180238951817,
+   "certified": 0.0562974637323555
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 70.57255342215474,
+   "certified": 0.48630622879951074
+  }
+ },
+ "5f.3d matched cap=64 published H=5": {
+  "published": {
+   "regret": 0.019736148584788935,
+   "nodes": 64.0,
+   "certified": 0.0
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 59.8485889583068,
+   "certified": 0.6632555616066472
+  }
+ },
+ "5f.3d matched cap=256 published H=4": {
+  "published": {
+   "regret": 0.0,
+   "nodes": 244.4247410291152,
+   "certified": 1.0
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 82.4892200888214,
+   "certified": 1.0
+  }
+ },
+ "5f.3d matched cap=256 published H=5": {
+  "published": {
+   "regret": 0.004535768551976164,
+   "nodes": 257.6342325154617,
+   "certified": 0.5145402429078109
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 68.68192229164013,
+   "certified": 1.0
+  }
+ },
+ "5f.3d goal_shift cap=64 published H=4": {
+  "published": {
+   "regret": 0.025685311591079413,
+   "nodes": 68.38369728086957,
+   "certified": 0.06204675639540108
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 56.89441325798668,
+   "certified": 0.5216889675717117
+  }
+ },
+ "5f.3d goal_shift cap=64 published H=5": {
+  "published": {
+   "regret": 0.01481699783044684,
+   "nodes": 64.0,
+   "certified": 0.0
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 49.73177930786673,
+   "certified": 0.5833333333333334
+  }
+ },
+ "5f.3d goal_shift cap=256 published H=4": {
+  "published": {
+   "regret": 0.0,
+   "nodes": 190.82331055994678,
+   "certified": 0.9166666666666666
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 65.81107992465334,
+   "certified": 1.0
+  }
+ },
+ "5f.3d goal_shift cap=256 published H=5": {
+  "published": {
+   "regret": 0.01481699783044684,
+   "nodes": 214.66666666666666,
+   "certified": 0.5
+  },
+  "at_effective_horizon_3": {
+   "regret": 0.0,
+   "nodes": 57.148445974533395,
+   "certified": 1.0
+  }
+ },
+ "5f.3c exact planner, mean memo states (24 H5 families)": {
+  "H=3": 83.08333333333333,
+  "H=4": 254.79166666666666,
+  "H=5": 621.0
+ }
+}

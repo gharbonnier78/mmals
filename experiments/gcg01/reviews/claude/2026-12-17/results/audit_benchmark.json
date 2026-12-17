@@ -1,0 +1,111 @@
+{
+ "oracle_cross_check": {
+  "families": 170,
+  "action_values": 739,
+  "max_abs_difference": 4.440892098500626e-16,
+  "different_optimal_action": 0
+ },
+ "wait_action": {
+  "decision_nodes_with_h_ge_1": 18240,
+  "nodes_where_WAIT_is_optimal_or_tied": 0,
+  "smallest_margin_WAIT_minus_best": 0.02499999999999991,
+  "WAIT_cost": 0.025
+ },
+ "horizon_beyond_budget_changes_nothing": {
+  "5f3c_A_rework2": {
+   "cases": 96,
+   "tested_horizons": [
+    4,
+    5
+   ],
+   "budget": 3,
+   "max_abs_V_H_minus_V_B": 0.0,
+   "max_abs_Q_difference_on_GO_HOLD_AUDIT_MITIGATE": 0.0,
+   "same_optimal_action": 96
+  },
+  "supplement_A": {
+   "cases": 96,
+   "tested_horizons": [
+    4,
+    5
+   ],
+   "budget": 3,
+   "max_abs_V_H_minus_V_B": 0.0,
+   "max_abs_Q_difference_on_GO_HOLD_AUDIT_MITIGATE": 0.0,
+   "same_optimal_action": 96
+  },
+  "5f3d_A_rework3": {
+   "cases": 48,
+   "tested_horizons": [
+    4,
+    5
+   ],
+   "budget": 3,
+   "max_abs_V_H_minus_V_B": 0.0,
+   "max_abs_Q_difference_on_GO_HOLD_AUDIT_MITIGATE": 0.0,
+   "same_optimal_action": 48
+  }
+ },
+ "E1_MPC1": {
+  "H": 2,
+  "B": 1,
+  "look_ahead": 1,
+  "cases": 900,
+  "look_ahead_action_is_exactly_optimal": 900,
+  "max_regret": 0.0
+ },
+ "E2_MPC1": {
+  "H": 3,
+  "B": 2,
+  "look_ahead": 1,
+  "cases": 900,
+  "look_ahead_action_is_exactly_optimal": 852,
+  "max_regret": 0.41402034297943535
+ },
+ "E2_MPC2_not_reported_by_project": {
+  "H": 3,
+  "B": 2,
+  "look_ahead": 2,
+  "cases": 900,
+  "look_ahead_action_is_exactly_optimal": 900,
+  "max_regret": 0.0
+ },
+ "catalogue_MPC2_ranking_is_exact_solution": {
+  "E1_A_results (24 families) n=1 (3 actions)": {
+   "max_abs_Q3_minus_Q2_on_budgeted_actions": 0.0,
+   "families_where_WAIT_optimal": 0,
+   "families_where_MPC2_ranking_already_gives_optimal_value": 24,
+   "families": 24
+  },
+  "E1_A_results (24 families) n=3 (7 actions)": {
+   "max_abs_Q3_minus_Q2_on_budgeted_actions": 0.0,
+   "families_where_WAIT_optimal": 0,
+   "families_where_MPC2_ranking_already_gives_optimal_value": 24,
+   "families": 24
+  },
+  "E1_A_results (24 families) n=5 (11 actions)": {
+   "max_abs_Q3_minus_Q2_on_budgeted_actions": 0.0,
+   "families_where_WAIT_optimal": 0,
+   "families_where_MPC2_ranking_already_gives_optimal_value": 24,
+   "families": 24
+  },
+  "A_next (16 families) n=1 (3 actions)": {
+   "max_abs_Q3_minus_Q2_on_budgeted_actions": 0.0,
+   "families_where_WAIT_optimal": 0,
+   "families_where_MPC2_ranking_already_gives_optimal_value": 16,
+   "families": 16
+  },
+  "A_next (16 families) n=3 (7 actions)": {
+   "max_abs_Q3_minus_Q2_on_budgeted_actions": 0.0,
+   "families_where_WAIT_optimal": 0,
+   "families_where_MPC2_ranking_already_gives_optimal_value": 16,
+   "families": 16
+  },
+  "A_next (16 families) n=5 (11 actions)": {
+   "max_abs_Q3_minus_Q2_on_budgeted_actions": 0.0,
+   "families_where_WAIT_optimal": 0,
+   "families_where_MPC2_ranking_already_gives_optimal_value": 16,
+   "families": 16
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "primary_rows_replayed": {
+  "5f.1c MILP": 90,
+  "5f.2 / 5f.3a / 5f.4a": 910,
+  "5f.3b / 5f.4b": 3960,
+  "5f.3c / 5f.4c": 6264,
+  "S-A/B/C primary": 800,
+  "5f.3d / 5f.4d primary": 3636,
+  "Supplement, spectral": 400,
+  "Supplement, A and B": 6192,
+  "E1, E2 and catalogue": 51048,
+  "A/E/F and projection": 15232
+ },
+ "primary_rows_replayed_total": 88532,
+ "primary_rows_per_file": {
+  "5f.1c MILP": {
+   "milp_allocation_results.json": 90
+  },
+  "5f.2 / 5f.3a / 5f.4a": {
+   "5f_parallel_A.json": 160,
+   "5f_parallel_B.json": 750
+  },
+  "5f.3b / 5f.4b": {
+   "5f_rework_A.json": 720,
+   "5f_rework_B.json": 3240
+  },
+  "5f.3c / 5f.4c": {
+   "5f_rework2_A.json": 3744,
+   "5f_rework2_B.json": 2520
+  },
+  "S-A/B/C primary": {
+   "spectral_transfer.json": 800
+  },
+  "5f.3d / 5f.4d primary": {
+   "5f_rework3_A.json": 576,
+   "5f_rework3_B.json": 3060
+  },
+  "Supplement, spectral": {
+   "spectral_transfer_results.json": 400
+  },
+  "Supplement, A and B": {
+   "5f_rework3_A.json": 2592,
+   "5f_rework3_B.json": 3600
+  },
+  "E1, E2 and catalogue": {
+   "A_results.json": 648,
+   "E_results.json": 25200,
+   "E_rework_results.json": 25200
+  },
+  "A/E/F and projection": {
+   "A_next.json": 432,
+   "E_next.json": 11520,
+   "F_next.json": 2880,
+   "F_projection_control.json": 400
+  }
+ },
+ "original_zip_files": {
+  "files": 6,
+  "records": 84006,
+  "pairs": 6804,
+  "spectra": 65,
+  "records_and_pairs": 90810
+ },
+ "node": {
+  "scripts": 25,
+  "values": 582621,
+  "outside_strict": 0,
+  "timing_values": 2290
+ },
+ "documentation": {
+  "markdown_files": 46,
+  "words": 43657,
+  "relative_links": 140,
+  "broken": [],
+  "longest_one_line_paragraph_words": 355
+ },
+ "code_py": {
+  "files": 14,
+  "lines": 1074,
+  "longest_line": 506,
+  "share_over_120": 0.173,
+  "comment_lines": 10
+ },
+ "code_mjs": {
+  "files": 25,
+  "lines": 3612,
+  "longest_line": 1061,
+  "share_over_120": 0.149,
+  "comment_lines": 191
+ },
+ "test_files": [],
+ "ci_workflows_mentioning_gcg01": [],
+ "timeline": {
+  "charter": "c765a7f 2026-12-15 18:05:11 -0500",
+  "reference": "d5e1a5a 2026-12-17 09:36:38 -0500",
+  "commits_charter_to_reference": "157"
+ },
+ "figure_5f4c_goal_label": {
+  "printed": "62.8 %",
+  "recomputed_percent": 62.745098039215684,
+  "rows": 51
+ }
+}
