@@ -19,3 +19,6 @@ Read the register and the newest handover entry before choosing a branch. Keep h
 
 ## Audit status
 At source snapshot 246565a5ae81b76659c180559c21d856e1398221, 117 changed files and all 47 relative links in the comparative index were found. Six scripts for latest A/E/F exactly match the locally executed bundle. The complete latest A/E/F numerical rerun plus F projection control (15,232 records) matched locally excluding measured runtime. This was in the same software environment and is NOT an independent clean-install replication. Several historical raw archives are not in GitHub yet. See the audit for precise inventory and missing evidence. Do not claim repository-only reproducibility of every historical run.
+
+## Current priority — qualification hold
+The maintainer requested completing the four reproducibility/archival gates before new scientific experimentation. Start with [qualification hold](GCG01_QUALIFICATION_HOLD_2026-12-17.md), [historical replay checkpoint](GCG01_HISTORICAL_REPLAY_CHECKPOINT_2026-12-17.md), and [qualification transfer and replay instructions](qualification/README.md). No new scientific runs while the hold remains. Local replay verified 77,414 primary records, but strict pair diagnostics, raw transfer, clean environment and independent review remain open.
