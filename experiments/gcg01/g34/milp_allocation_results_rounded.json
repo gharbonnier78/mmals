@@ -1,0 +1,1029 @@
+{
+  "seed": 202612183,
+  "scipy": "1.17.0",
+  "provenance": "Transcribed measured per-family output from local Python run; losses rounded to 9 decimal places, times to 4 decimal places in ms; full precision obtained by rerunning code (timings vary). All 30 MILP statuses optimal, reported MIP gap zero. No outside-box evaluation in this increment.",
+  "summary": [
+    {
+      "n": 8,
+      "b": 2,
+      "method": "MILP",
+      "mean_loss": 0.8020621846666667,
+      "median_ms": 8.0535,
+      "max_ms": 11.2711
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "method": "GREEDY",
+      "mean_loss": 0.803014054,
+      "median_ms": 0.13745000000000002,
+      "max_ms": 0.174
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "method": "BEAM8",
+      "mean_loss": 0.8020621846666667,
+      "median_ms": 0.369,
+      "max_ms": 0.46
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "method": "MILP",
+      "mean_loss": 0.7801440125,
+      "median_ms": 9.59075,
+      "max_ms": 62.3147
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "method": "GREEDY",
+      "mean_loss": 0.7824075168333332,
+      "median_ms": 0.42005000000000003,
+      "max_ms": 0.4801
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "method": "BEAM8",
+      "mean_loss": 0.7801440125,
+      "median_ms": 1.60445,
+      "max_ms": 1.7063
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "method": "MILP",
+      "mean_loss": 0.7636554608333332,
+      "median_ms": 25.1087,
+      "max_ms": 444.7806
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "method": "GREEDY",
+      "mean_loss": 0.7724561218333333,
+      "median_ms": 1.8328,
+      "max_ms": 2.0557
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "method": "BEAM8",
+      "mean_loss": 0.7638318165000001,
+      "median_ms": 9.3899,
+      "max_ms": 11.4401
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "method": "MILP",
+      "mean_loss": 0.7721803661666667,
+      "median_ms": 98.88565,
+      "max_ms": 334.4526
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "method": "GREEDY",
+      "mean_loss": 0.7759749898333334,
+      "median_ms": 3.6234,
+      "max_ms": 4.7557
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "method": "BEAM8",
+      "mean_loss": 0.773290453,
+      "median_ms": 24.0479,
+      "max_ms": 28.9695
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "method": "MILP",
+      "mean_loss": 0.757234163,
+      "median_ms": 381.353,
+      "max_ms": 1726.5253
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "method": "GREEDY",
+      "mean_loss": 0.7646466358333334,
+      "median_ms": 15.44165,
+      "max_ms": 18.4219
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "method": "BEAM8",
+      "mean_loss": 0.7599789333333332,
+      "median_ms": 116.82804999999999,
+      "max_ms": 144.8463
+    }
+  ],
+  "records": [
+    {
+      "n": 8,
+      "b": 2,
+      "f": 0,
+      "method": "GREEDY",
+      "loss": 0.738654776,
+      "ms": 0.1456,
+      "subsets": 15
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 0,
+      "method": "BEAM8",
+      "loss": 0.738654776,
+      "ms": 0.3795,
+      "subsets": 36
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 0,
+      "method": "MILP",
+      "loss": 0.738654776,
+      "ms": 9.8153,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 22
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 1,
+      "method": "GREEDY",
+      "loss": 0.796959999,
+      "ms": 0.0845,
+      "subsets": 15
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 1,
+      "method": "BEAM8",
+      "loss": 0.796959999,
+      "ms": 0.4057,
+      "subsets": 36
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 1,
+      "method": "MILP",
+      "loss": 0.796959999,
+      "ms": 6.4061,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 23
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 2,
+      "method": "GREEDY",
+      "loss": 0.88971246,
+      "ms": 0.0869,
+      "subsets": 15
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 2,
+      "method": "BEAM8",
+      "loss": 0.885565153,
+      "ms": 0.2626,
+      "subsets": 36
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 2,
+      "method": "MILP",
+      "loss": 0.885565153,
+      "ms": 11.2711,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 22
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 3,
+      "method": "GREEDY",
+      "loss": 0.861444518,
+      "ms": 0.1625,
+      "subsets": 15
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 3,
+      "method": "BEAM8",
+      "loss": 0.859880609,
+      "ms": 0.46,
+      "subsets": 36
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 3,
+      "method": "MILP",
+      "loss": 0.859880609,
+      "ms": 9.7009,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 21
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 4,
+      "method": "GREEDY",
+      "loss": 0.752101798,
+      "ms": 0.1293,
+      "subsets": 15
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 4,
+      "method": "BEAM8",
+      "loss": 0.752101798,
+      "ms": 0.3514,
+      "subsets": 36
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 4,
+      "method": "MILP",
+      "loss": 0.752101798,
+      "ms": 3.2304,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 22
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 5,
+      "method": "GREEDY",
+      "loss": 0.779210773,
+      "ms": 0.174,
+      "subsets": 15
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 5,
+      "method": "BEAM8",
+      "loss": 0.779210773,
+      "ms": 0.3585,
+      "subsets": 36
+    },
+    {
+      "n": 8,
+      "b": 2,
+      "f": 5,
+      "method": "MILP",
+      "loss": 0.779210773,
+      "ms": 4.6266,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 20
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 0,
+      "method": "GREEDY",
+      "loss": 0.763005878,
+      "ms": 0.4294,
+      "subsets": 58
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 0,
+      "method": "BEAM8",
+      "loss": 0.758514882,
+      "ms": 1.7063,
+      "subsets": 294
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 0,
+      "method": "MILP",
+      "loss": 0.758514882,
+      "ms": 9.5159,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 46
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 1,
+      "method": "GREEDY",
+      "loss": 0.820457164,
+      "ms": 0.4801,
+      "subsets": 58
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 1,
+      "method": "BEAM8",
+      "loss": 0.820457164,
+      "ms": 1.6352,
+      "subsets": 289
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 1,
+      "method": "MILP",
+      "loss": 0.820457164,
+      "ms": 9.6656,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 45
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 2,
+      "method": "GREEDY",
+      "loss": 0.791014341,
+      "ms": 0.4339,
+      "subsets": 58
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 2,
+      "method": "BEAM8",
+      "loss": 0.791014341,
+      "ms": 1.6191,
+      "subsets": 310
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 2,
+      "method": "MILP",
+      "loss": 0.791014341,
+      "ms": 62.3147,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 45
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 3,
+      "method": "GREEDY",
+      "loss": 0.805511583,
+      "ms": 0.4107,
+      "subsets": 58
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 3,
+      "method": "BEAM8",
+      "loss": 0.796421553,
+      "ms": 1.5241,
+      "subsets": 294
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 3,
+      "method": "MILP",
+      "loss": 0.796421553,
+      "ms": 11.3106,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 46
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 4,
+      "method": "GREEDY",
+      "loss": 0.745633817,
+      "ms": 0.3729,
+      "subsets": 58
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 4,
+      "method": "BEAM8",
+      "loss": 0.745633817,
+      "ms": 1.5898,
+      "subsets": 292
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 4,
+      "method": "MILP",
+      "loss": 0.745633817,
+      "ms": 2.0602,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 44
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 5,
+      "method": "GREEDY",
+      "loss": 0.768822318,
+      "ms": 0.4063,
+      "subsets": 58
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 5,
+      "method": "BEAM8",
+      "loss": 0.768822318,
+      "ms": 1.5399,
+      "subsets": 301
+    },
+    {
+      "n": 16,
+      "b": 4,
+      "f": 5,
+      "method": "MILP",
+      "loss": 0.768822318,
+      "ms": 2.2884,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 45
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 0,
+      "method": "GREEDY",
+      "loss": 0.772722397,
+      "ms": 1.4474,
+      "subsets": 228
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 0,
+      "method": "BEAM8",
+      "loss": 0.766253439,
+      "ms": 9.784,
+      "subsets": 1495
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 0,
+      "method": "MILP",
+      "loss": 0.765195305,
+      "ms": 47.8709,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 93
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 1,
+      "method": "GREEDY",
+      "loss": 0.751715254,
+      "ms": 1.8956,
+      "subsets": 228
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 1,
+      "method": "BEAM8",
+      "loss": 0.749085639,
+      "ms": 8.9194,
+      "subsets": 1490
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 1,
+      "method": "MILP",
+      "loss": 0.749085639,
+      "ms": 38.8638,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 94
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 2,
+      "method": "GREEDY",
+      "loss": 0.724849803,
+      "ms": 2.0557,
+      "subsets": 228
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 2,
+      "method": "BEAM8",
+      "loss": 0.723020743,
+      "ms": 9.6554,
+      "subsets": 1519
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 2,
+      "method": "MILP",
+      "loss": 0.723020743,
+      "ms": 2.7689,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 91
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 3,
+      "method": "GREEDY",
+      "loss": 0.770097255,
+      "ms": 1.82,
+      "subsets": 228
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 3,
+      "method": "BEAM8",
+      "loss": 0.763584732,
+      "ms": 11.4401,
+      "subsets": 1521
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 3,
+      "method": "MILP",
+      "loss": 0.763584732,
+      "ms": 11.3536,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 94
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 4,
+      "method": "GREEDY",
+      "loss": 0.799464433,
+      "ms": 1.4345,
+      "subsets": 228
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 4,
+      "method": "BEAM8",
+      "loss": 0.792705206,
+      "ms": 8.6654,
+      "subsets": 1499
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 4,
+      "method": "MILP",
+      "loss": 0.792705206,
+      "ms": 444.7806,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 3,
+      "variables": 93
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 5,
+      "method": "GREEDY",
+      "loss": 0.815887589,
+      "ms": 1.8456,
+      "subsets": 228
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 5,
+      "method": "BEAM8",
+      "loss": 0.78834114,
+      "ms": 9.1244,
+      "subsets": 1490
+    },
+    {
+      "n": 32,
+      "b": 8,
+      "f": 5,
+      "method": "MILP",
+      "loss": 0.78834114,
+      "ms": 8.7115,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 93
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 0,
+      "method": "GREEDY",
+      "loss": 0.77549262,
+      "ms": 3.2243,
+      "subsets": 510
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 0,
+      "method": "BEAM8",
+      "loss": 0.77299124,
+      "ms": 23.8418,
+      "subsets": 3602
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 0,
+      "method": "MILP",
+      "loss": 0.768958711,
+      "ms": 188.0842,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 141
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 1,
+      "method": "GREEDY",
+      "loss": 0.763071635,
+      "ms": 4.7557,
+      "subsets": 510
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 1,
+      "method": "BEAM8",
+      "loss": 0.758927012,
+      "ms": 24.5976,
+      "subsets": 3581
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 1,
+      "method": "MILP",
+      "loss": 0.758927012,
+      "ms": 16.4258,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 141
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 2,
+      "method": "GREEDY",
+      "loss": 0.751701509,
+      "ms": 4.0225,
+      "subsets": 510
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 2,
+      "method": "BEAM8",
+      "loss": 0.748978978,
+      "ms": 21.5028,
+      "subsets": 3566
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 2,
+      "method": "MILP",
+      "loss": 0.748978978,
+      "ms": 42.3114,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 140
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 3,
+      "method": "GREEDY",
+      "loss": 0.791283151,
+      "ms": 3.1057,
+      "subsets": 510
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 3,
+      "method": "BEAM8",
+      "loss": 0.789189473,
+      "ms": 24.254,
+      "subsets": 3608
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 3,
+      "method": "MILP",
+      "loss": 0.788971309,
+      "ms": 155.4599,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 142
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 4,
+      "method": "GREEDY",
+      "loss": 0.770266356,
+      "ms": 2.9673,
+      "subsets": 510
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 4,
+      "method": "BEAM8",
+      "loss": 0.772676184,
+      "ms": 20.8678,
+      "subsets": 3589
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 4,
+      "method": "MILP",
+      "loss": 0.770266356,
+      "ms": 334.4526,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 142
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 5,
+      "method": "GREEDY",
+      "loss": 0.804034668,
+      "ms": 4.033,
+      "subsets": 510
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 5,
+      "method": "BEAM8",
+      "loss": 0.796979831,
+      "ms": 28.9695,
+      "subsets": 3620
+    },
+    {
+      "n": 48,
+      "b": 12,
+      "f": 5,
+      "method": "MILP",
+      "loss": 0.796979831,
+      "ms": 21.1677,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 142
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 0,
+      "method": "GREEDY",
+      "loss": 0.772986825,
+      "ms": 16.0069,
+      "subsets": 2028
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 0,
+      "method": "BEAM8",
+      "loss": 0.769675235,
+      "ms": 117.9808,
+      "subsets": 15224
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 0,
+      "method": "MILP",
+      "loss": 0.766970427,
+      "ms": 87.8709,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 280
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 1,
+      "method": "GREEDY",
+      "loss": 0.781407251,
+      "ms": 15.0841,
+      "subsets": 2028
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 1,
+      "method": "BEAM8",
+      "loss": 0.766190548,
+      "ms": 115.5108,
+      "subsets": 15142
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 1,
+      "method": "MILP",
+      "loss": 0.76583126,
+      "ms": 1726.5253,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 3,
+      "variables": 286
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 2,
+      "method": "GREEDY",
+      "loss": 0.783957623,
+      "ms": 14.153,
+      "subsets": 2028
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 2,
+      "method": "BEAM8",
+      "loss": 0.77934686,
+      "ms": 113.2568,
+      "subsets": 15158
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 2,
+      "method": "MILP",
+      "loss": 0.77934686,
+      "ms": 108.6203,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 283
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 3,
+      "method": "GREEDY",
+      "loss": 0.771438742,
+      "ms": 18.4219,
+      "subsets": 2028
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 3,
+      "method": "BEAM8",
+      "loss": 0.769925239,
+      "ms": 118.5644,
+      "subsets": 15162
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 3,
+      "method": "MILP",
+      "loss": 0.767827177,
+      "ms": 102.1188,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 288
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 4,
+      "method": "GREEDY",
+      "loss": 0.742958303,
+      "ms": 15.7992,
+      "subsets": 2028
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 4,
+      "method": "BEAM8",
+      "loss": 0.742014754,
+      "ms": 115.6753,
+      "subsets": 15191
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 4,
+      "method": "MILP",
+      "loss": 0.73533683,
+      "ms": 654.0857,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 284
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 5,
+      "method": "GREEDY",
+      "loss": 0.735131071,
+      "ms": 13.8585,
+      "subsets": 2028
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 5,
+      "method": "BEAM8",
+      "loss": 0.732720964,
+      "ms": 144.8463,
+      "subsets": 15274
+    },
+    {
+      "n": 96,
+      "b": 24,
+      "f": 5,
+      "method": "MILP",
+      "loss": 0.728092424,
+      "ms": 777.9195,
+      "status": 0,
+      "mip_gap": 0,
+      "branch_nodes": 1,
+      "variables": 285
+    }
+  ]
+}

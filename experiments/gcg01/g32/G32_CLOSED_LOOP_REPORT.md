@@ -1,0 +1,23 @@
+# G3.2 — Closed-loop pilot, 2026-12-16
+
+Status EXPLORATORY_CLOSED_LOOP, no new confirmatory claims. Run node experiments/gcg01/g32/closed_loop.mjs. Executed exact function source in V8 before commit; Node CLI and independent CI pending. G1 bounded review remains complete for development, publication-grade and official INTACT reproduction pending.
+
+## Design
+130 new synthetic environment families generated using seed 202612163: 80 train, 20 validation, 30 cost-shift families. Separate sampled training histories seed 731829. Each family has three root beliefs (known reliable, known degraded, pooled quality), same health marginal. Root plus two sampled reachable histories at each depth, 1680 rows in total (duplicates possible); random nonterminal actions and observations sampled from the model. All learning models use the same labels, mask and public goal/model/horizon features; 606 nominal parameters, tanh MLP width 24, 45 epochs, Adam 0.003, batch 32, seeds 67231/2/3. Risk-only zeros the four full-belief coordinates; effective input dimensionality differs. B1/B2 classify oracle action; B3a/B3 regress log1p admissible oracle Q. Within each supervision type targets match; across classification and Q regression supervision differs. Full Bayesian filtering is available to every model, including risk-only, so this is not yet a comparison of learned history representations.
+
+Train/validation cheap cost U(.02,.25), expensive U(.15,.9); shift cheap U(.25,.55), expensive U(.08,.35), other distributions unchanged. Shift families are novel but inspected now, never confirmatory. No training on shift/validation. Split index blocks from one random stream; no independence claim for seeds sharing environments. Three equally weighted root contexts per family, then equal family and training-seed means; not an industrial distribution. Exact model expected loss of each recursively executed policy (every reachable observation branch, all admissible actions filtered at every step), compared to exact optimal oracle, not first action regret. 11888 assertions (reachability, guard and oracle lower bound) passed; shared transition/observation kernels, not independent validation. No timing or Monte Carlo measurement in this increment.
+
+## Results
+| Model | validation regret | shift regret | shift total loss | shift unsafe GO probability | shift action cost | shift raw inadmissible per decision |
+|---|---:|---:|---:|---:|---:|---:|
+| ORACLE | 0 | 0 | .430949 | .013294 | .211852 | n/a |
+| B0 terminal heuristic | .183653 | .351892 | .782841 | .006476 | 0 | 0 |
+| B1 risk classification | .071587 | .075042 | .505991 | .011192 | .235626 | .008465 |
+| B2 belief classification | .042905 | .152778 | .583727 | .005939 | .284511 | .015004 |
+| B3a risk Q regression | .064952 | .042291 | .473240 | .012748 | .195837 | .055099 |
+| B3 belief Q regression | .038863 | .038517 | .469466 | .009421 | .221229 | .048703 |
+
+B2 vs B1: 40.1% lower validation regret, 103.6% higher shift regret. Direction reverses in all three matched seeds. This challenges an unconditional benefit of richer belief features. B3 vs B3a: 40.2% lower validation regret, 8.9% lower mean shift regret; shift seed results mixed (B3 worse for seed 67231, better for two others). No inference of statistical significance or robustness. B3/B3a shift comparison far narrower than prior comparison with different supervision. B2 shift higher acquisition/intervention cost and lower GO frequency than B1; possible over-acquisition/conservatism, not proven mechanism. Unsafe GO probability unconditional per episode, not conditional on GO; lower rates may reflect fewer releases (B0 GO probability .0333 vs B3 .3674). A posterior eligibility mask cannot enforce actual safety in misspecified models. Q regression's forbidden scores unconstrained by loss; raw inadmissible rates do not establish intrinsic safety differences. No new empirical results about INTACT, JEPA, MMALS, or real systems.
+
+## Decision
+CONTINUE with REWORK of generalization assumptions. Preserve negative B2 result. Next: per-family cost-shift mechanism diagnosis and new exploratory cost/goal support families; compare matched masked action-value objectives and simple exact-model top-k proposal verification including actual computation budget and latency on a pinned runtime. Avoid tuning on this shift set; generate another independent development split. Separately construct trajectory dataset and define epistemic intent semantics (belief target/predicate versus physical future goal), train forward/inverse/shared operators with matched data; INTACT upstream NB01 still not executed. No automatic progression to confirmation. GCG-H1–H4 remain unconfirmed; project registry unchanged. 
