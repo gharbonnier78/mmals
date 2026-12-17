@@ -37,3 +37,6 @@ A/B source verified byte-identical to executed local Python: Git blob f2da700cce
 
 ## 2026-12-17 — E1/E2 and expanded action catalogue
 [Source](g34/spectral_factorial.py), [report](g34/G34C5F3E_E1_SPECTRAL_FACTORIAL_REPORT.md), [figure](explain/gcg01_e2_geometry_factorial.svg). A: action-descriptor kernel ridge, 3/7/11 nonterminal actions, same exact verifier, LOWER/MPC1/MPC2/FULL controls. E: five PSD kernel target geometries, same observable history encoder and common decoder, DIRECT vs VERIFY1, raw/belief/context controls, 2/6 dimensions. E1 easy MPC1 ceiling; E2 fresh horizon/budget rework. Exact source verified, local ZIP with all raw records and E2 transformation (GitHub transfer of transformation and raw results incomplete). Prior tools retained, no mandatory integration.
+
+## 2026-12-17 — A/E/F parallel pilots
+[Report](g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md), [parallel source](g34/aef_next.py), [full-projection control](g34/f_projection_control.py), [vector figure](explain/gcg01_f_sampling_projection.svg). Adds matched root memo-state caps, temporal CCA, graph spectral sampling with QR/leverage/adaptive selection and explicit truncation/noise control. All prior tools retained. Exact source blobs verified; raw ZIP GCG01_AEF_2026-12-17.zip, raw transfer pending. No mandatory integration.
