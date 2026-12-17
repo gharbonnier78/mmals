@@ -19,7 +19,7 @@ def A():
  def plan(b,c,h,bu,mode,cap,net):
   @lru_cache(None)
   def mdp(x,h,bu):
-   v=min(x*c[4],c[5]);
+   v=min(x*c[4],c[5])
    if h:
     for a in (2,4):
      if a==4 and not bu:continue
