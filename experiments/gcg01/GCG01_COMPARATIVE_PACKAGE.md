@@ -40,3 +40,6 @@ A/B source verified byte-identical to executed local Python: Git blob f2da700cce
 
 ## 2026-12-17 — A/E/F parallel pilots
 [Report](g34/GCG01_AEF_PARALLEL_REPORT_2026-12-17.md), [parallel source](g34/aef_next.py), [full-projection control](g34/f_projection_control.py), [vector figure](explain/gcg01_f_sampling_projection.svg). Adds matched root memo-state caps, temporal CCA, graph spectral sampling with QR/leverage/adaptive selection and explicit truncation/noise control. All prior tools retained. Exact source blobs verified; raw ZIP GCG01_AEF_2026-12-17.zip, raw transfer pending. No mandatory integration.
+
+## Takeover and reproducibility audit — 2026-12-17
+[Start guide](README.md), [experiment register](GCG01_EXPERIMENT_REGISTER.md), [reproducibility audit](GCG01_REPRODUCIBILITY_AUDIT_2026-12-17.md), [observed CPU dependencies](requirements-repro.txt). At pinned snapshot 246565a all 47 index links exist; 6 A/E/F source blobs match local ZIP, rerun 15,232 records exact outside timing. Same environment only, independent reproduction pending. Six local raw bundles consolidated and hash verified, NOT uploaded to GitHub; primary S1 raw archive missing in current mount. Explicit archival gaps and closure criteria in audit.
